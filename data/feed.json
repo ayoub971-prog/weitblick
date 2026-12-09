@@ -1,12 +1,397 @@
 {
-"updated": "2026-12-08T18:37:45+00:00",
+"updated": "2026-12-09T04:49:57+00:00",
 "ai": false,
 "errors": [],
 "items": [
 {
-"id": "6cd23f2c6f1d",
-"title": "Regierung in Sachsen-Anhalt – Merz: Parteiausschluss von CDU-Politiker in AfD-Regierung",
-"link": "https://www.srf.ch/news/international/regierung-in-sachsen-anhalt-merz-parteiausschluss-von-cdu-politiker-in-afd-regierung",
+"id": "34f0d442db1e",
+"title": "Liveblog Sachsen-Anhalt: ++ Siegmund kündigt Streichung eines Ministeriums an ++",
+"link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+"text": "Die AfD hat keine eigene Mehrheit im Parlament, keine andere Partei will mit ihr koalieren. Neuer Regierungschef Sachsen-Anhalts, Siegmund, kündigte nach der ersten Kabinettssitzung an, ein Ministerium zu streichen.",
+"img": "https://images.tagesschau.de/image/1608ae47-f9c3-469c-a321-00d1f4ece300/AAABoliu8QE/AAABnSSvrFg/16x9-big/siegmund-270.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-09T04:38:59+00:00",
+"sum": "Die AfD hat keine eigene Mehrheit im Parlament, keine andere Partei will mit ihr koalieren. Neuer Regierungschef Sachsen-Anhalts, Siegmund, kündigte nach der ersten Kabinettssitzung an, ein Ministerium zu streichen."
+},
+{
+"id": "576996c6829f",
+"title": "Philipp Hildebrand: «In Europa mangelt es an Innovation, an grossen Unternehmen und an einem funktionierenden Kapitalmarkt»",
+"link": "https://www.nzz.ch/wirtschaft/blackrock-vize-philipp-hildebrand-kritisiert-hohe-inflationsraten-das-ist-eigentlich-nicht-akzeptabel-ld.10086173",
+"text": "Der frühere Nationalbankchef fordert Reformen in Europa, um den Rückstand im Technologiebereich aufzuholen. Die Welt sei für kleinere Länder wie die Schweiz ungemütlicher geworden, sagt er im Interview.",
+"img": "https://img-msp-prod.nzz.ch/2026/11/01/e10bbd14-b51e-4120-b7da-59eb05aef96b.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1345,1345,x786,y386",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-09T04:30:00+00:00",
+"sum": "Der frühere Nationalbankchef fordert Reformen in Europa, um den Rückstand im Technologiebereich aufzuholen. Die Welt sei für kleinere Länder wie die Schweiz ungemütlicher geworden, sagt er im Interview."
+},
+{
+"id": "72f2551d7907",
+"title": "Ein Milliardenbetrug in der Türkei bringt den Kleinanleger Üzeyir um sein Erspartes: Er verliert seine Lebenslust und das Vertrauen in die Regierung",
+"link": "https://www.nzz.ch/wirtschaft/ein-milliardenbetrug-in-der-tuerkei-bringt-den-kleinanleger-uezeyir-um-sein-erspartes-er-verliert-seine-lebenslust-und-das-vertrauen-in-die-regierung-ld.10075333",
+"text": "Ein Börsenskandal hält die Türkei seit Wochen in Atem. Eine halbe Million Kleinanleger wurde geprellt, während sich ein Teil der politischen Elite bereicherte. Zwei Betroffene erzählen.",
+"img": "https://img-msp-prod.nzz.ch/2026/11/26/ee71be80-85c2-46b6-a706-a5702ff8a237.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3724,3724,x931,y0",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-09T04:30:00+00:00",
+"sum": "Ein Börsenskandal hält die Türkei seit Wochen in Atem. Eine halbe Million Kleinanleger wurde geprellt, während sich ein Teil der politischen Elite bereicherte. Zwei Betroffene erzählen."
+},
+{
+"id": "80f2bd9c7804",
+"title": "Ein KI-Erdbeben bedroht die Privatsphäre im Internet. Was ist nun sicher?",
+"link": "https://www.nzz.ch/technologie/ein-ki-erdbeben-bedroht-die-privatsphaere-im-internet-was-ist-nun-sicher-ld.10081150",
+"text": "Die althergebrachte Verschlüsselung unserer Online-Kommunikation gerät unter Druck. Der Geheimdienst NSA rät dringend zum Umstieg auf moderne Alternativen. Welche Folgen hat der Umbruch für Regierungen, Unternehmen und die Tech-Branche?",
+"img": "https://img-msp-prod.nzz.ch/2026/10/31/a9683dae-ced9-44d7-ba10-3555c1aee667.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1973,1973,x493,y0",
+"source": "NZZ",
+"topic": "Tech",
+"date": "2026-12-09T04:30:00+00:00",
+"sum": "Die althergebrachte Verschlüsselung unserer Online-Kommunikation gerät unter Druck. Der Geheimdienst NSA rät dringend zum Umstieg auf moderne Alternativen. Welche Folgen hat der Umbruch für Regierungen, Unternehmen und die Tech-Branche?"
+},
+{
+"id": "93106aa279c2",
+"title": "PODCAST «NZZ AKZENT» - Trotz Feueralarm und Brandmauer: Die AfD führt ein deutsches Bundesland",
+"link": "https://www.nzz.ch/podcast/akzent/trotz-feueralarm-und-brandmauer-die-afd-fuehrt-ein-deutsches-bundesland-ld.10086608",
+"text": "Der neue Ministerpräsident von Sachsen-Anhalt heisst Ulrich Siegmund, seine Wahl wurde begleitet von Störungen und Gegendemonstrationen. Doch am Ende steht sein rein männliches Kabinett früher als erwartet – auch mit einem Ex-CDU-Politiker.",
+"img": "https://img-msp-prod.nzz.ch/2026/12/08/8de40066-b657-4a1d-b4dd-c6bb8a3b7f3b.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x0,y0",
+"source": "NZZ",
+"topic": "Wissenschaft",
+"date": "2026-12-09T04:30:00+00:00",
+"sum": "Der neue Ministerpräsident von Sachsen-Anhalt heisst Ulrich Siegmund, seine Wahl wurde begleitet von Störungen und Gegendemonstrationen. Doch am Ende steht sein rein männliches Kabinett früher als erwartet – auch mit einem Ex-CDU-Politiker."
+},
+{
+"id": "f6f621a62086",
+"title": "ERKLÄRT - Auf Aludosen können sich Schimmelpilze tummeln. Weshalb man sie vor dem Trinken trotzdem nicht abwaschen muss",
+"link": "https://www.nzz.ch/wissenschaft/getraenkedosen-alles-ueber-hygiene-und-schimmelgefahr-ld.10052772",
+"text": "Bevor sie in Regalen und Kühltruhen von Supermärkten landen, legen Getränkedosen einen langen Weg zurück und gehen durch viele Hände. Was man wissen sollte, bevor man zum Trinken ansetzt.",
+"img": "https://img-msp-prod.nzz.ch/2026/11/16/9c35ad81-524f-4ea1-9fab-9dc30968624f.gif?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1600,1600,x400,y0",
+"source": "NZZ",
+"topic": "Wissenschaft",
+"date": "2026-12-09T04:30:00+00:00",
+"sum": "Bevor sie in Regalen und Kühltruhen von Supermärkten landen, legen Getränkedosen einen langen Weg zurück und gehen durch viele Hände. Was man wissen sollte, bevor man zum Trinken ansetzt."
+},
+{
+"id": "48274fee7ab0",
+"title": "Zahl der Anträge auf Kriegsdienstverweigerung steigt",
+"link": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html",
+"text": "Die Zahl der Kriegsdienstverweigerer in Deutschland steigt weiter steil an. Von Anfang Januar bis Ende November gingen bereits über 18.000 Anträge auf Kriegsdienstverweigerung beim zuständigen Amt ein.",
+"img": "https://images.tagesschau.de/image/0cd8802d-d2d1-4874-813f-6fa460333a52/AAABolkCY7w/AAABnSSvrFg/16x9-big/wehrpflicht-protest-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-09T04:26:13+00:00",
+"sum": "Die Zahl der Kriegsdienstverweigerer in Deutschland steigt weiter steil an. Von Anfang Januar bis Ende November gingen bereits über 18.000 Anträge auf Kriegsdienstverweigerung beim zuständigen Amt ein."
+},
+{
+"id": "70fc73973311",
+"title": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet",
+"link": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html",
+"text": "Die AfD-Regierung in Sachsen-Anhalt wird zur Belastungsprobe für die schwarz-rote Koalition im Bund. Die Frage nach den Stimmen aus anderen Fraktionen und frühere CDU-Politiker im Regierungsteam erhöhen den Druck. Von T. Handel.",
+"img": "https://images.tagesschau.de/image/5b9d55ba-8fba-45b2-a9e0-38bf867a040d/AAABolkJikM/AAABnSSvrFg/16x9-big/merz-1848.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-09T04:22:34+00:00",
+"sum": "Die AfD-Regierung in Sachsen-Anhalt wird zur Belastungsprobe für die schwarz-rote Koalition im Bund. Die Frage nach den Stimmen aus anderen Fraktionen und frühere CDU-Politiker im Regierungsteam erhöhen den Druck. Von T. Handel."
+},
+{
+"id": "c304da8478a1",
+"title": "Google integriert Photoshop-Funktionen in neuen KI-Bildmodellierer Nano Banana 3",
+"link": "https://www.heise.de/news/Google-integriert-Photoshop-Funktionen-in-neuen-KI-Bildmodellierer-Nano-Banana-3-11554005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Googles neuer KI-Bildgenerator bietet Bildbearbeitungsfunktionen mit Ebenen. Objekte werden erkannt und können verschoben werden. Nutzer haben mehr Kontrolle.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-09T04:03:00+00:00",
+"sum": "Googles neuer KI-Bildgenerator bietet Bildbearbeitungsfunktionen mit Ebenen. Objekte werden erkannt und können verschoben werden. Nutzer haben mehr Kontrolle."
+},
+{
+"id": "a5e8a4b51911",
+"title": "Israel im Umbruch: Netanjahu droht Machtverlust",
+"link": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html",
+"text": "In Israel versucht Eisenkot, eine Minderheitsregierung zu bilden. Doch noch bevor das Parlament über sein Kabinett abstimmt, verschärft sich der politische Kampf. Am Donnerstag könnte es zur Vertrauensabstimmung kommen. Von B. Meier.",
+"img": "https://images.tagesschau.de/image/103a5312-9e7f-4337-bc5d-0969634185f1/AAABoliDDZA/AAABnSSvrFg/16x9-big/netanjahu-430.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-09T04:02:54+00:00",
+"sum": "In Israel versucht Eisenkot, eine Minderheitsregierung zu bilden. Doch noch bevor das Parlament über sein Kabinett abstimmt, verschärft sich der politische Kampf. Am Donnerstag könnte es zur Vertrauensabstimmung kommen. Von B. Meier."
+},
+{
+"id": "24c9fa38d612",
+"title": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
+"link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+"text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
+"img": "https://images.tagesschau.de/image/a9139c3f-9665-42c9-8592-f78793211c8a/AAABolibZZE/AAABnSSvrFg/16x9-big/kingdom-tower-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-09T03:38:24+00:00",
+"sum": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche."
+},
+{
+"id": "07db5619726b",
+"title": "Brand in St. Gallen – Mehrere Verletzte bei Wohnungsbrand im Linsebühl",
+"link": "https://www.srf.ch/news/schweiz/brand-in-st-gallen-mehrere-verletzte-bei-wohnungsbrand-im-linsebuehl",
+"text": "Bei einem Wohnungsbrand in St. Gallen erlitten acht Personen Rauchgasvergiftungen.",
+"img": "https://www.srf.ch/static/cms/images//320ws/747596d.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2026-12-09T01:25:28+00:00",
+"sum": "Bei einem Wohnungsbrand in St. Gallen erlitten acht Personen Rauchgasvergiftungen."
+},
+{
+"id": "6e150c0e4156",
+"title": "Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++",
+"link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+"text": "Der erste AfD-Ministerpräsident Deutschlands, Siegmund, spricht im ARD-Brennpunkt über die Prioritäten seiner neuen Regierung. Ganz oben auf der Liste stehen die Migrationspolitik und die Innere Sicherheit.",
+"img": "https://images.tagesschau.de/image/68ca7627-0419-46d9-9d11-832fee21a471/AAABolcpivE/AAABnSSvrFg/16x9-big/siegmund-268.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-09T00:48:48+00:00",
+"sum": "Der erste AfD-Ministerpräsident Deutschlands, Siegmund, spricht im ARD-Brennpunkt über die Prioritäten seiner neuen Regierung. Ganz oben auf der Liste stehen die Migrationspolitik und die Innere Sicherheit."
+},
+{
+"id": "62306da2b5a2",
+"title": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
+"link": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html",
+"text": "Ulrich Siegmund spricht im ARD-Brennpunkt über seine Wahl als Chef in der neuen AfD-Minderheitsregierung. Er sei sehr dankbar und froh. Er wolle ein Ministerpräsident für alle \"rechtschaffenden\" Sachsen-Anhalter sein.",
+"img": "https://images.tagesschau.de/image/cd5fd3e2-9132-4e1f-9054-ada05007fe03/AAABolf4wp0/AAABnSSvrFg/16x9-big/ulrich-siegmund-mdr-moderatoren-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-08T23:00:15+00:00",
+"sum": "Ulrich Siegmund spricht im ARD-Brennpunkt über seine Wahl als Chef in der neuen AfD-Minderheitsregierung. Er sei sehr dankbar und froh. Er wolle ein Ministerpräsident für alle \"rechtschaffenden\" Sachsen-Anhalter sein."
+},
+{
+"id": "b007031b39c9",
+"title": "Champions League: Round-up – Barcelona bezwingt City – Schärer bei Tumulten in Athen gefordert",
+"link": "https://www.srf.ch/sport/fussball/champions-league/champions-league-round-up-barcelona-bezwingt-city-schaerer-bei-tumulten-in-athen-gefordert",
+"text": "Die Katalanen gewinnen das Topspiel gegen Manchester City 2:1. In Athen artet die Partie in der Nachspielzeit aus.",
+"img": "https://www.srf.ch/static/cms/images//320ws/289c15.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-08T22:18:08+00:00",
+"sum": "Die Katalanen gewinnen das Topspiel gegen Manchester City 2:1. In Athen artet die Partie in der Nachspielzeit aus."
+},
+{
+"id": "59a8bf366c4f",
+"title": "Uber investiert 114 Millionen Euro in das brasilianische Start-up Mottu",
+"link": "https://www.heise.de/news/Uber-investiert-114-Millionen-Euro-in-das-brasilianische-Start-up-Mottu-11553937.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Mit der Vereinbarung expandiert der US-Fahrdienstvermittler in Brasilien und Mexiko. Uber-Kuriere erhalten Zugang zu Motorrädern und Wartungsdiensten.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-08T22:00:00+00:00",
+"sum": "Mit der Vereinbarung expandiert der US-Fahrdienstvermittler in Brasilien und Mexiko. Uber-Kuriere erhalten Zugang zu Motorrädern und Wartungsdiensten."
+},
+{
+"id": "2a6e7b73ff04",
+"title": "Champions League, 6. Spieltag – Jurasek-Show: Bayern blamieren sich auch zu Hause gegen Prag",
+"link": "https://www.srf.ch/sport/fussball/champions-league/champions-league-6-spieltag-jurasek-show-bayern-blamieren-sich-auch-zu-hause-gegen-prag",
+"text": "Bayern München unterliegt Aussenseiter Slavia Prag mit 3:5. David Jurasek gelingen 2 Tore und 2 Assists.",
+"img": "https://www.srf.ch/static/cms/images//320ws/e9ac4a9.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-08T21:54:16+00:00",
+"sum": "Bayern München unterliegt Aussenseiter Slavia Prag mit 3:5. David Jurasek gelingen 2 Tore und 2 Assists."
+},
+{
+"id": "e0ce5f11ab46",
+"title": "Entwicklerpreis 2026: „Anno 117“ siegt, Solo-Entwickler holt drei Preise",
+"link": "https://www.heise.de/news/Deutscher-Entwicklerpreis-Anno-117-ist-das-beste-deutsche-Spiel-2026-11552542.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "„Anno 117: Pax Romana“ von Ubisoft Mainz ist das beste deutsche Spiel 2026. Drei Preise gingen an den Berliner Solo-Entwickler Friedemann Allmenröder.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-08T21:30:00+00:00",
+"sum": "„Anno 117: Pax Romana“ von Ubisoft Mainz ist das beste deutsche Spiel 2026. Drei Preise gingen an den Berliner Solo-Entwickler Friedemann Allmenröder."
+},
+{
+"id": "897614c9ff00",
+"title": "KI an Hochschulen: Viele Regeln, kaum Studiengänge",
+"link": "https://www.heise.de/news/KI-an-Hochschulen-Viele-Regeln-kaum-Studiengaenge-11553883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Forscher haben den KI-Einsatz an 108 deutschen Hochschulen untersucht: Leitlinien sind verbreitet, doch es fehlen oft Strategien, Spitzenposten und KI-Kurse.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-08T21:22:00+00:00",
+"sum": "Forscher haben den KI-Einsatz an 108 deutschen Hochschulen untersucht: Leitlinien sind verbreitet, doch es fehlen oft Strategien, Spitzenposten und KI-Kurse."
+},
+{
+"id": "8c39c091b559",
+"title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
+"link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
+"text": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten hat es bundesweit Demonstrationen gegeben. In Magdeburg kamen rund 2.000 Menschen zusammen, in München und Frankfurt nahmen auch die Oberbürgermeister teil.",
+"img": "https://images.tagesschau.de/image/d68cf023-6b8c-4642-b5e9-244590cc0071/AAABold4HcQ/AAABnSSvrFg/16x9-big/protest-berlin-106.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-08T21:03:39+00:00",
+"sum": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten hat es bundesweit Demonstrationen gegeben. In Magdeburg kamen rund 2.000 Menschen zusammen, in München und Frankfurt nahmen auch die Oberbürgermeister teil."
+},
+{
+"id": "63788b2dde0c",
+"title": "Milliardenkauf gescheitert: Kanadische Ureinwohner wollten Netzbetreiber werden",
+"link": "https://www.heise.de/hintergrund/Gescheitert-Kanadische-Indigene-wollten-Netzbetreiber-kaufen-11552857.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Northwestel sollte der weltweit grösste Netzbetreiber im Eigentum Indigener werden. Auf die freudige Ankündigung folgten zwei Jahre ohrenbetäubendes Schweigen.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-08T20:35:00+00:00",
+"sum": "Northwestel sollte der weltweit grösste Netzbetreiber im Eigentum Indigener werden. Auf die freudige Ankündigung folgten zwei Jahre ohrenbetäubendes Schweigen."
+},
+{
+"id": "f1feac00a25d",
+"title": "Schülerproteste in Frankreich – Frankreich: Zeit, den Erfolg anzuerkennen",
+"link": "https://www.srf.ch/news/international/schuelerproteste-in-frankreich-frankreich-zeit-den-erfolg-anzuerkennen",
+"text": "Nach den grössten Zugeständnissen seit Monaten steht die Protestbewegung vor einer Richtungswahl.",
+"img": "https://www.srf.ch/static/cms/images//320ws/5d7f7c.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-08T20:19:13+00:00",
+"sum": "Nach den grössten Zugeständnissen seit Monaten steht die Protestbewegung vor einer Richtungswahl."
+},
+{
+"id": "8c064c2a383b",
+"title": "Urheberrechtsverletzung: New York Times verklagt die KI-Sparte von SpaceX",
+"link": "https://www.heise.de/news/Urheberrechtsverletzung-New-York-Times-verklagt-die-KI-Sparte-von-SpaceX-11553919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Die New York Times wirkft SpaceX „systematische“ Rechtsverletzungen im Zusammenhang mit KI-Training vor und sieht die Nachrichtenbranche insgesamt bedroht.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-08T20:15:00+00:00",
+"sum": "Die New York Times wirkft SpaceX „systematische“ Rechtsverletzungen im Zusammenhang mit KI-Training vor und sieht die Nachrichtenbranche insgesamt bedroht."
+},
+{
+"id": "1eb46be12842",
+"title": "Für die Klimaziele – Frankreich will acht weitere Atomkraftwerke bauen",
+"link": "https://www.srf.ch/news/international/fuer-die-klimaziele-frankreich-will-acht-weitere-atomkraftwerke-bauen",
+"text": "Damit wolle man Klimaschutzziele erreichen und langfristig eine stabile und autonome Energieversorgung gewährleisten.",
+"img": "https://www.srf.ch/static/cms/images//320ws/119299.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-08T20:08:10+00:00",
+"sum": "Damit wolle man Klimaschutzziele erreichen und langfristig eine stabile und autonome Energieversorgung gewährleisten."
+},
+{
+"id": "329bee672e7b",
+"title": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
+"link": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
+"text": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz hat der Bundesvorstand bereits den Parteiausschluss in die Wege geleitet.",
+"img": "https://images.tagesschau.de/image/757e1f73-fcba-4cdf-acb2-dd7573923062/AAABolZSeUo/AAABnSSvrFg/16x9-big/mike-mohring-208.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-08T19:41:21+00:00",
+"sum": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz hat der Bundesvorstand bereits den Parteiausschluss in die Wege geleitet."
+},
+{
+"id": "62ede088ea30",
+"title": "Neue Asylstrategie – Asylchef setzt auf Abschreckung und rasche Rückführungen",
+"link": "https://www.srf.ch/news/schweiz/neue-asylstrategie-asylchef-setzt-auf-abschreckung-und-rasche-rueckfuehrungen",
+"text": "Kein Asyl bei Chancenlosigkeit: SEM-Chef Mascioli über rote Linien im Völkerrecht und das neue Abkommen mit Marokko.",
+"img": "https://www.srf.ch/static/cms/images//320ws/e56236.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2026-12-08T19:17:59+00:00",
+"sum": "Kein Asyl bei Chancenlosigkeit: SEM-Chef Mascioli über rote Linien im Völkerrecht und das neue Abkommen mit Marokko."
+},
+{
+"id": "0254a02ad263",
+"title": "Politik und Geschichte – Die Nacht vor der Bundesratswahl: Mythos und Wirklichkeit",
+"link": "https://www.srf.ch/news/schweiz/politik-und-geschichte-die-nacht-vor-der-bundesratswahl-mythos-und-wirklichkeit",
+"text": "Welche Bedeutung hat die Nacht vor einer Bundesratswahl und warum ist die «Nacht der langen Messer» problematisch?",
+"img": "https://www.srf.ch/static/cms/images//320ws/a58cd34.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2026-12-08T19:10:33+00:00",
+"sum": "Welche Bedeutung hat die Nacht vor einer Bundesratswahl und warum ist die «Nacht der langen Messer» problematisch?"
+},
+{
+"id": "7ffd8106442f",
+"title": "Nach den Hearings – Chiesa ist plötzlich Favorit – doch es droht eine taktische Falle",
+"link": "https://www.srf.ch/news/schweiz/nach-den-hearings-chiesa-ist-ploetzlich-favorit-doch-es-droht-eine-taktische-falle",
+"text": "Auch nach den Hearings spricht einiges für Marco Chiesa. Doch Thomas Aeschi hat einen stabileren Unterstützerkreis.",
+"img": "https://www.srf.ch/static/cms/images//320ws/d373a21.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2026-12-08T19:08:11+00:00",
+"sum": "Auch nach den Hearings spricht einiges für Marco Chiesa. Doch Thomas Aeschi hat einen stabileren Unterstützerkreis."
+},
+{
+"id": "acc20a413a47",
+"title": "Wirtschaft vor acht vom 08.12.2026",
+"link": "https://www.tagesschau.de/video/video-1697876.html",
+"text": "Wirtschaft vor acht vom 08.12.2026",
+"img": "https://images.tagesschau.de/image/1ef9733a-6dad-466f-83d1-778355c7d191/AAABolcM34o/AAABnSSvrFg/16x9-big/sendungsbild-1839996.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Wirtschaft",
+"date": "2026-12-08T19:06:38+00:00",
+"sum": "Wirtschaft vor acht vom 08.12.2026"
+},
+{
+"id": "dd07d09fe238",
+"title": "Unihockey-WM – Finnische Schützenhilfe: Schweiz direkt im Viertelfinal",
+"link": "https://www.srf.ch/sport/mehr-sport/unihockey/unihockey-wm-finnische-schuetzenhilfe-schweiz-direkt-im-viertelfinal",
+"text": "Die Schweizer Unihockey-Nati zieht dank Finnlands 7:2-Sieg gegen Lettland als Gruppenzweiter in den Viertelfinal ein.",
+"img": "https://www.srf.ch/static/cms/images//320ws/e160d0.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-08T19:04:00+00:00",
+"sum": "Die Schweizer Unihockey-Nati zieht dank Finnlands 7:2-Sieg gegen Lettland als Gruppenzweiter in den Viertelfinal ein."
+},
+{
+"id": "fcb4d838fb8b",
+"title": "Top 7: Der beste DAB+-Adapter fürs Autoradio im Test – Digitalradio nachrüsten",
+"link": "https://www.heise.de/bestenlisten/testsieger/top-7-der-beste-dab-adapter-fuers-autoradio-im-test-digitalradio-nachruesten/zdvfb4v?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "So rüstet man DAB+ im alten Auto nach: Wir zeigen die besten Adapter mit und ohne Bluetooth – das Originalradio bleibt.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-08T19:00:00+00:00",
+"sum": "So rüstet man DAB+ im alten Auto nach: Wir zeigen die besten Adapter mit und ohne Bluetooth – das Originalradio bleibt."
+},
+{
+"id": "bf64063c378b",
+"title": "Smith, Regez, Fiva & Co. – Die Routiniers geben im Skicross noch immer den Ton an",
+"link": "https://www.srf.ch/sport/mehr-sport/ski-freestyle/smith-regez-fiva-co-die-routiniers-geben-im-skicross-noch-immer-den-ton-an",
+"text": "Am Donnerstag starten die Skicrosser in Val Thorens in die Weltcup-Saison. Die «Alten» sind immer noch top motiviert.",
+"img": "https://www.srf.ch/static/cms/images//320ws/f2bd76.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-08T18:57:54+00:00",
+"sum": "Am Donnerstag starten die Skicrosser in Val Thorens in die Weltcup-Saison. Die «Alten» sind immer noch top motiviert."
+},
+{
+"id": "67dd9be0e884",
+"title": "Skicross-Trainer der Schweiz – Abplanalp: Kann's mit Vonn, aber nicht mit Pistenfahrzeugen",
+"link": "https://www.srf.ch/sport/mehr-sport/ski-freestyle/skicross-trainer-der-schweiz-abplanalp-kann-s-mit-vonn-aber-nicht-mit-pistenfahrzeugen",
+"text": "Als neuer Skicross-Trainer kann Stefan Abplanalp auf ein breites Erfahrungsportfolio zählen – mit wenigen Lücken.",
+"img": "https://www.srf.ch/static/cms/images//320ws/01e5afe.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-08T18:57:25+00:00",
+"sum": "Als neuer Skicross-Trainer kann Stefan Abplanalp auf ein breites Erfahrungsportfolio zählen – mit wenigen Lücken."
+},
+{
+"id": "d8cf21836729",
+"title": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
+"link": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
+"text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wieviel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
+"img": "https://images.tagesschau.de/image/808b93a0-a0fd-497f-951b-e50c9af933a5/AAABolb2m9Q/AAABnSSvrFg/16x9-big/eu-parlament-afd-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-08T18:42:12+00:00",
+"sum": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wieviel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid."
+},
+{
+"id": "359cfd364daf",
+"title": "Oberste EU-Datenschützerin über Smart Glasses, Omnibus und einheitliche Regeln",
+"link": "https://www.heise.de/hintergrund/Oberste-EU-Datenschuetzerin-ueber-Smart-Glasses-Omnibus-und-einheitliche-Regeln-11552104.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Vor einem Jahr stellte die EU-Kommission den Digitalen Omnibus vor. EDSA-Chefin Anu Talus über sinnvolle Vereinfachungen, Grenzen der Reform und Smart Glasses.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-08T18:31:00+00:00",
+"sum": "Vor einem Jahr stellte die EU-Kommission den Digitalen Omnibus vor. EDSA-Chefin Anu Talus über sinnvolle Vereinfachungen, Grenzen der Reform und Smart Glasses."
+},
+{
+"id": "e735022a090d",
+"title": "Regierung in Sachsen-Anhalt – Merz fordert Parteiausschluss von CDU-Politiker in AfD-Regierung",
+"link": "https://www.srf.ch/news/international/regierung-in-sachsen-anhalt-merz-fordert-parteiausschluss-von-cdu-politiker-in-afd-regierung",
 "text": "Wer mit der neuen AfD-Regierung zusammenarbeite, habe in der CDU nichts zu suchen, sagt der Kanzler und CDU-Chef.",
 "img": "https://www.srf.ch/static/cms/images//320ws/7a9975.webp",
 "source": "SRF",
@@ -26,17 +411,6 @@
 "sum": "Die AfD stellt erstmals eine Landesregierung. Der Politikwissenschaftler Oliver Lembcke sieht darin einen Einschnitt für die politische Kultur. Eine Staatskrise sei es aber nicht. Die CDU sei nach dem Machtverlust unter besonderem Druck."
 },
 {
-"id": "329bee672e7b",
-"title": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
-"link": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
-"text": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz will der Bundesvorstand noch heute den Parteiausschluss in die Wege leiten.",
-"img": "https://images.tagesschau.de/image/757e1f73-fcba-4cdf-acb2-dd7573923062/AAABolZSeUo/AAABnSSvrFg/16x9-big/mike-mohring-208.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-08T18:13:51+00:00",
-"sum": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz will der Bundesvorstand noch heute den Parteiausschluss in die Wege leiten."
-},
-{
 "id": "45a575454393",
 "title": "Anzeige: Wegen Riker zerstörte Enterprise fällt als Lego-Set erneut auf Amazon-Tief",
 "link": "https://www.golem.de/news/anzeige-wegen-riker-zerstoerte-enterprise-faellt-als-lego-set-erneut-auf-amazon-tief-2612-216151.html",
@@ -46,17 +420,6 @@
 "topic": "Tech",
 "date": "2026-12-08T18:10:02+00:00",
 "sum": "Die Lego Enterprise ist bei Amazon wieder zum Black-Friday-Preis zu haben. Das Set mit Star-Trek-Lizenz war dort nie günstiger. ( Star Trek , Lego )"
-},
-{
-"id": "76583c5185ed",
-"title": "EU kürt 19 Rohstoffprojekte ausserhalb Europas zu strategischen Vorhaben",
-"link": "https://www.heise.de/news/EU-kuert-19-Rohstoffprojekte-ausserhalb-Europas-zu-strategischen-Vorhaben-11553859.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Die EU-Kommission will mit Partnern in verschiedenen Ländern die Abhängigkeit von Rohstofflieferanten wie China verringern und Versorgungssicherheit schaffen.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-08T18:10:00+00:00",
-"sum": "Die EU-Kommission will mit Partnern in verschiedenen Ländern die Abhängigkeit von Rohstofflieferanten wie China verringern und Versorgungssicherheit schaffen."
 },
 {
 "id": "bf567ccd5d55",
@@ -70,15 +433,15 @@
 "sum": "Apple eröffnet in Berlin sein erstes Developer Center in Europa. CEO John Ternus besuchte die Veranstaltung und traf Entwickler."
 },
 {
-"id": "6e150c0e4156",
-"title": "Liveblog Sachsen-Anhalt: ++ Acht Minister im Landtag vereidigt ++",
-"link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-"text": "Die Minister im Kabinett von Ulrich Siegmund haben ihren Amtseid im Landtag abgelegt. Bundeskanzler Merz hat angesichts des ersten AfD-Ministerpräsidenten zur Besonnenheit aufgerufen.",
-"img": "https://images.tagesschau.de/image/e2b52d1f-7fe8-40c2-b854-583d8ae7acfc/AAABolZI51U/AAABnSSvrFg/16x9-big/amtseid-nothdurft-afd-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-08T18:09:29+00:00",
-"sum": "Die Minister im Kabinett von Ulrich Siegmund haben ihren Amtseid im Landtag abgelegt. Bundeskanzler Merz hat angesichts des ersten AfD-Ministerpräsidenten zur Besonnenheit aufgerufen."
+"id": "76583c5185ed",
+"title": "EU kürt 19 Rohstoffprojekte ausserhalb Europas zu strategischen Vorhaben",
+"link": "https://www.heise.de/news/EU-kuert-19-Rohstoffprojekte-ausserhalb-Europas-zu-strategischen-Vorhaben-11553859.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Die EU-Kommission will mit Partnern in verschiedenen Ländern die Abhängigkeit von Rohstofflieferanten wie China verringern und Versorgungssicherheit schaffen.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-08T18:10:00+00:00",
+"sum": "Die EU-Kommission will mit Partnern in verschiedenen Ländern die Abhängigkeit von Rohstofflieferanten wie China verringern und Versorgungssicherheit schaffen."
 },
 {
 "id": "a53d0efcd172",
@@ -213,15 +576,15 @@
 "sum": "Das Reise-Ladegerät von Anker macht das Reisen komfortabler und ist mit Coupon für kurze Zeit zum Tiefstpreis bei Amazon zu bekommen. ( Anker , Amazon )"
 },
 {
-"id": "ecf0f8d7c533",
-"title": "Strassenverkehr – 18 Kilometer Stau vor Gotthard-Nordportal",
-"link": "https://www.srf.ch/news/schweiz/strassenverkehr-18-kilometer-stau-vor-gotthard-nordportal",
-"text": "Reisende müssen mit einem Zeitverlust von bis zu 3 Stunden und 15 Minuten rechnen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/44e486.webp",
+"id": "553b801270c1",
+"title": "Strassenverkehr – 11 Kilometer Stau vor Gotthard-Nordportal",
+"link": "https://www.srf.ch/news/schweiz/strassenverkehr-11-kilometer-stau-vor-gotthard-nordportal",
+"text": "Reisende müssen nach wie vor mit einem Zeitverlust von bis zu 1 Stunden und 50 Minuten rechnen.",
+"img": "https://www.srf.ch/static/cms/images//320ws/ecc79e.webp",
 "source": "SRF",
 "topic": "Schweiz",
 "date": "2026-12-08T17:17:08+00:00",
-"sum": "Reisende müssen mit einem Zeitverlust von bis zu 3 Stunden und 15 Minuten rechnen."
+"sum": "Reisende müssen nach wie vor mit einem Zeitverlust von bis zu 1 Stunden und 50 Minuten rechnen."
 },
 {
 "id": "5d053674526a",
@@ -301,17 +664,6 @@
 "sum": "Tencent will mit einer Untersuchung zeigen, dass mathematische Entdeckungen auch mit öffentlich verfügbaren KI-Modellen und begrenztem Budget möglich sind."
 },
 {
-"id": "d4e6b84d9e07",
-"title": "Cloudriesen unter Aufsicht: AWS und Azure müssen sich öffnen",
-"link": "https://www.heise.de/news/EU-Kommission-Amazons-und-Microsofts-Clouddienste-sind-Gatekeeper-11553585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Erstmals unterfallen Cloudangebote dem Digital Markets Act. AWS und Azure sollen Kunden den Anbieterwechsel erleichtern.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-08T16:40:00+00:00",
-"sum": "Erstmals unterfallen Cloudangebote dem Digital Markets Act. AWS und Azure sollen Kunden den Anbieterwechsel erleichtern."
-},
-{
 "id": "2c2e0552b2bc",
 "title": "Vorbild Australien: Grossbritannen plant Social-Media-Verbot für unter 16-Jährige",
 "link": "https://www.golem.de/news/vorbild-australien-grossbritannen-plant-social-media-verbot-fuer-unter-16-jaehrige-2612-216149.html",
@@ -321,17 +673,6 @@
 "topic": "Tech",
 "date": "2026-12-08T16:34:02+00:00",
 "sum": "Grossbritannien will seine Jugendlichen besser vor sozialen Medien schützen. \"Äusserst wirksame Altersüberprüfungen\" sind geplant. ( Social-Media-Verbot , Soziales Netz )"
-},
-{
-"id": "dfe6b2078291",
-"title": "heise+ | Autonome Dokumentenscanner mit Touchbedienung im Test: Scannen ohne PC-Hilfe",
-"link": "https://www.heise.de/tests/Autonome-Dokumentenscanner-mit-Touchbedienung-im-Test-Scannen-ohne-PC-Hilfe-11492310.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-"text": "Abends schnell noch scannen, obwohl der PC schon runtergefahren ist? Autonome Dokumentenscanner digitalisieren direkt aufs NAS, sogar mit Texterkennung.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-08T16:30:00+00:00",
-"sum": "Abends schnell noch scannen, obwohl der PC schon runtergefahren ist? Autonome Dokumentenscanner digitalisieren direkt aufs NAS, sogar mit Texterkennung."
 },
 {
 "id": "37771765e0fd",
@@ -365,28 +706,6 @@
 "topic": "Sport",
 "date": "2026-12-08T16:00:33+00:00",
 "sum": "Tina hat es kommen sehen, Marc hat es wieder getan und Michael hat mal wieder keine Ahnung."
-},
-{
-"id": "e8602ecd4487",
-"title": "Nothing bringt erstes KI-natives Gadget mit Aufnahme- und Transkriptionsfunktion",
-"link": "https://www.heise.de/news/Nothing-Ear-Note-KI-Ohrhoerer-zeichnen-Gespraeche-auf-und-transkribieren-sie-11553482.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Nothing hat mit dem Ear (Note) sein erstes „KI-natives“ Gadget vorgestellt. Case und Ohrstöpsel zeichnen Gespräche auf, transkribieren sie und mehr.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-08T16:00:00+00:00",
-"sum": "Nothing hat mit dem Ear (Note) sein erstes „KI-natives“ Gadget vorgestellt. Case und Ohrstöpsel zeichnen Gespräche auf, transkribieren sie und mehr."
-},
-{
-"id": "e8f1ff1d1c13",
-"title": "heise+ | Mobiles Bezahlen oder Google Pay: Sparkassen-Kunden haben die Wahl",
-"link": "https://www.heise.de/news/Girocard-der-Sparkassen-jetzt-im-Google-Wallet-nutzbar-11550044.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-"text": "Sparkassen-Kunden können ihre Girocard jetzt im Google Wallet hinterlegen. Wir zeigen die Einrichtung und erklären, warum der Schritt überrascht.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-08T16:00:00+00:00",
-"sum": "Sparkassen-Kunden können ihre Girocard jetzt im Google Wallet hinterlegen. Wir zeigen die Einrichtung und erklären, warum der Schritt überrascht."
 },
 {
 "id": "f0ef7a00dead",
@@ -488,28 +807,6 @@
 "sum": "Das Ausmass der Vorkommnisse sei grösser, als sie es für möglich gehalten habe, teilt sie in einer Erklärung mit."
 },
 {
-"id": "eb49844f8523",
-"title": "Audi Q4 e-tron: Betriebsrat wirft VW Doppelzusage für Nachfolger vor",
-"link": "https://www.heise.de/news/Audi-Q4-e-tron-Betriebsrat-wirft-VW-Doppelzusage-fuer-Nachfolger-vor-11553457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Zwickau oder Neckarsulm? Laut VW-Betriebsrat hat der Konzernvorstand den Q4-e-tron-Nachfolger zwei Werken versprochen. Juristen sollen das prüfen.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-08T15:25:00+00:00",
-"sum": "Zwickau oder Neckarsulm? Laut VW-Betriebsrat hat der Konzernvorstand den Q4-e-tron-Nachfolger zwei Werken versprochen. Juristen sollen das prüfen."
-},
-{
-"id": "957735edccc8",
-"title": "Schauspielerin und Sängerin Cornelia Froboess gestorben",
-"link": "https://www.tagesschau.de/kultur/tod-cornelia-froboess-100.html",
-"text": "Ihr Lied \"Pack die Badehose ein\" machte Cornelia Froboess zum Kinderstar. Später feierte sie als Schauspielerin Erfolge - mit Charakterrollen in Film, Fernsehen und am Theater. Froeboess wurde 83 Jahre alt.",
-"img": "https://images.tagesschau.de/image/ed643829-ec8b-459a-afbd-54865a9b10da/AAABolYI6YE/AAABnSSvrFg/16x9-big/froboess-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-08T15:22:51+00:00",
-"sum": "Ihr Lied \"Pack die Badehose ein\" machte Cornelia Froboess zum Kinderstar. Später feierte sie als Schauspielerin Erfolge - mit Charakterrollen in Film, Fernsehen und am Theater. Froeboess wurde 83 Jahre alt."
-},
-{
 "id": "72af8645bbab",
 "title": "Anzeige: Vier Apple-Pencil-Spitzen für unter 1,50 Euro pro Stück bei Amazon",
 "link": "https://www.golem.de/news/anzeige-vier-apple-pencil-spitzen-fuer-unter-1-50-euro-pro-stueck-bei-amazon-2612-216142.html",
@@ -532,28 +829,6 @@
 "sum": "Der Nvidia-Chef Jensen Huang hatte eine Affäre mit einer mutmasslichen chinesischen Spionin. Er trat von seinem Posten zurück, kehrte dann aber als CEO zurück. Das Neueste zum Fall."
 },
 {
-"id": "5ace33548b6f",
-"title": "Telekom und Nutanix: Hybrid-Cloud-Angebot jetzt auch für Behörden und KRITIS",
-"link": "https://www.heise.de/news/Telekom-und-Nutanix-Hybrid-Cloud-Angebot-jetzt-auch-fuer-Behoerden-und-KRITIS-11553277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Die Telekom bündelt Hardware, Nutanix-Lizenzen und Managed Services in Mietmodellen. Das Angebot ist für KRITIS und hohe Souveränitätsbedarfe geschärft.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-08T15:14:00+00:00",
-"sum": "Die Telekom bündelt Hardware, Nutanix-Lizenzen und Managed Services in Mietmodellen. Das Angebot ist für KRITIS und hohe Souveränitätsbedarfe geschärft."
-},
-{
-"id": "a4bb38f04ab7",
-"title": "Nvidia könnte die Mellanox-Übernahme auf die Füsse fallen",
-"link": "https://www.heise.de/news/Nvidia-koennte-die-Mellanox-Uebernahme-auf-die-Fuesse-fallen-11553437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Chinas Zustimmung zu Nvidias Übernahme eines Netzwerkspezialisten war an geheime Bedingungen geknüpft. Eine davon ist jetzt bekannt.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-08T15:12:00+00:00",
-"sum": "Chinas Zustimmung zu Nvidias Übernahme eines Netzwerkspezialisten war an geheime Bedingungen geknüpft. Eine davon ist jetzt bekannt."
-},
-{
 "id": "8a867b457369",
 "title": "Elektromobilität: Polizei zieht E-Scooter mit Tempo 99 aus dem Verkehr",
 "link": "https://www.golem.de/news/elektromobilitaet-polizei-zieht-e-scooter-mit-tempo-99-aus-dem-verkehr-2612-216141.html",
@@ -565,37 +840,15 @@
 "sum": "Die Polizei stoppt einen 15-Jährigen mit manipuliertem E-Scooter. In Bochum erreichte ein getunter E-Scooter sogar Tempo 119. ( Mobilität , Elektromobilität )"
 },
 {
-"id": "daad52dd9539",
-"title": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte",
-"link": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html",
-"text": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum. Von Iris Sayram.",
-"img": "https://images.tagesschau.de/image/cc9aedd0-ee0b-4e24-850e-90b3834c1cdf/AAABolYeorg/AAABnSSvrFg/16x9-big/siegmund-236.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-08T15:03:52+00:00",
-"sum": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum. Von Iris Sayram."
-},
-{
 "id": "10b4451e82df",
 "title": "«Eine Brücke zum Nationalrat bilden»: Der Ständerat nimmt das Budget 2027 einstimmig an",
 "link": "https://www.nzz.ch/wirtschaft/eine-bruecke-zum-nationalrat-bilden-der-staenderat-nimmt-das-budget-2027-einstimmig-an-ld.10086211",
 "text": "Die kleine Kammer will mehr Geld für die Armee und die Landwirtschaft. Nach der Ablehnung in der vergangenen Woche müssen nun die Polparteien im Nationalrat Kompromissbereitschaft zeigen.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/08/422c325a-7d97-4de9-beae-241482775e64.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4852,4852,x1213,y0",
+"img": "https://img-msp-prod.nzz.ch/2026/12/08/422c325a-7d97-4de9-beae-241482775e64.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4852,4852,x2426,y0",
 "source": "NZZ",
 "topic": "Wirtschaft",
 "date": "2026-12-08T15:02:06+00:00",
 "sum": "Die kleine Kammer will mehr Geld für die Armee und die Landwirtschaft. Nach der Ablehnung in der vergangenen Woche müssen nun die Polparteien im Nationalrat Kompromissbereitschaft zeigen."
-},
-{
-"id": "c2651b1c5947",
-"title": "Dieser Fotodrucker schneidet Sticker aus: Cricut Stickerpix Print + Cut im Test",
-"link": "https://www.heise.de/bestenlisten/testbericht/dieser-fotodrucker-schneidet-sticker-aus-cricut-stickerpix-print-cut-im-test/83xglk6?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Der Fotodrucker Cricut Stickerpix Print + Cut druckt Sticker per Thermosublimation und schneidet sie mit eingebautem Messer entlang der Kontur aus.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-08T15:00:00+00:00",
-"sum": "Der Fotodrucker Cricut Stickerpix Print + Cut druckt Sticker per Thermosublimation und schneidet sie mit eingebautem Messer entlang der Kontur aus."
 },
 {
 "id": "7fde4592b780",
@@ -620,28 +873,6 @@
 "sum": "Der Nationalrat hat es zurückgewiesen, der Ständerat nicht: Einstimmig sagt die kleine Kammer Ja zum Budget 2027."
 },
 {
-"id": "d0d1ae72fb99",
-"title": "NRW setzt Versprechen um - auch drittes Kitajahr wird kostenlos",
-"link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/nrw-kostenloses-kitajahr-landesregierung-100.html",
-"text": "Die Landesregierung in NRW will auch das dritte Kitajahr beitragsfrei machen. Damit ist der Kita-Besuch in den drei Jahren vor Schulstart bald kostenlos. Manche Kommungen sind schon vorgeprescht.",
-"img": "https://images.tagesschau.de/image/0e26298c-d15f-412c-8f73-ebe6504e4052/AAABolZvBOE/AAABnSSvrFg/16x9-big/wdr-archivbild-kita-gruppe-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-08T14:28:00+00:00",
-"sum": "Die Landesregierung in NRW will auch das dritte Kitajahr beitragsfrei machen. Damit ist der Kita-Besuch in den drei Jahren vor Schulstart bald kostenlos. Manche Kommungen sind schon vorgeprescht."
-},
-{
-"id": "44d54e9a08e0",
-"title": "Steinmeier mahnt Siegmund zur Verfassungstreue",
-"link": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
-"text": "Bundespräsident Steinmeier hat den neuen AfD-Ministerpräsidenten zur Achtung des Grundgesetzes aufgefordert. Kanzler Merz sprach von einer \"tiefen Zäsur\". In Politik und Zivilgesellschaft überwiegen Sorge und Entsetzen.",
-"img": "https://images.tagesschau.de/image/10fa4b6e-4ed3-40ca-b163-2953855b2009/AAABolWyRRk/AAABnSSvrFg/16x9-big/steinmeier-1520.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-08T14:25:37+00:00",
-"sum": "Bundespräsident Steinmeier hat den neuen AfD-Ministerpräsidenten zur Achtung des Grundgesetzes aufgefordert. Kanzler Merz sprach von einer \"tiefen Zäsur\". In Politik und Zivilgesellschaft überwiegen Sorge und Entsetzen."
-},
-{
 "id": "d16502e590be",
 "title": "Nach Wahl in Sachsen-Anhalt: IT-Wirtschaft warnt vor Medien-Plänen der AfD",
 "link": "https://www.golem.de/news/nach-wahl-in-sachsen-anhalt-it-wirtschaft-warnt-vor-medien-plaenen-der-afd-2612-216139.html",
@@ -659,7 +890,7 @@
 "text": "Die Zahl der Insolvenzen in Deutschland steigt rapide - es trifft fast alle Branchen gleich hart. Wo liegen die Gründe? Und wie können sich Firmen in der Wirtschaftskrise gegen eine finanzielle Schieflagen wappnen? Von F. Siegel.",
 "img": "https://images.tagesschau.de/image/b08ca6b8-b632-4557-8212-bb6bdcef563e/AAABoBQOVc0/AAABnSSvrFg/16x9-big/insolvenz-208.jpg?width=1920",
 "source": "Tagesschau",
-"topic": "Welt",
+"topic": "Wirtschaft",
 "date": "2026-12-08T14:05:57+00:00",
 "sum": "Die Zahl der Insolvenzen in Deutschland steigt rapide - es trifft fast alle Branchen gleich hart. Wo liegen die Gründe? Und wie können sich Firmen in der Wirtschaftskrise gegen eine finanzielle Schieflagen wappnen? Von F. Siegel."
 },
@@ -678,12 +909,12 @@
 "id": "da5c517aff6c",
 "title": "Langlebigkeit: Wo Hunde und Menschen länger leben",
 "link": "https://www.spektrum.de/news/langlebigkeit-wo-hunde-und-menschen-aelter-werden/2357928",
-"text": "Die Lebenserwartungen von Mensch und seinem »besten Gefährten« hängen vom Wohnort ab. Gibt es Einflüsse aus der Umwelt, die beide beeinflussen?",
+"text": "Die Lebenserwartung von Mensch und seinem »besten Gefährten« hängt vom Wohnort ab. Was steckt dahinter?",
 "img": "https://static.spektrum.de/fm/912/thumbnails/GettyImages-1271790674.jpg.8432912.jpg?f=1280x720",
 "source": "Spektrum",
 "topic": "Wissenschaft",
 "date": "2026-12-08T14:00:00+00:00",
-"sum": "Die Lebenserwartungen von Mensch und seinem »besten Gefährten« hängen vom Wohnort ab. Gibt es Einflüsse aus der Umwelt, die beide beeinflussen?"
+"sum": "Die Lebenserwartung von Mensch und seinem »besten Gefährten« hängt vom Wohnort ab. Was steckt dahinter?"
 },
 {
 "id": "dfb6be283113",
@@ -719,28 +950,6 @@
 "sum": "Nach dem Rückzug Grabers steht auch die Findungskommission der SVP in der Kritik. War sie ihrer Aufgabe gewachsen?"
 },
 {
-"id": "689e3370d750",
-"title": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
-"link": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
-"text": "Gross waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von Nina Amin und Vera Rudolph.",
-"img": "https://images.tagesschau.de/image/839b71e5-0290-466d-a86d-8ff4a2b69918/AAABolUtp5o/AAABnSSvrFg/16x9-big/wiederaufbau-damaskus-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-08T13:26:32+00:00",
-"sum": "Gross waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von Nina Amin und Vera Rudolph."
-},
-{
-"id": "d3a9c2fb3a68",
-"title": "KI-Boom treibt Chinas Handelsüberschuss",
-"link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html",
-"text": "Weltweit treibt der KI-Boom die Nachfrage nach Elektronik und deren Preise nach oben. China profitiert davon enorm und steuert auf einen Rekordwert beim Handelsüberschuss zu.",
-"img": "https://images.tagesschau.de/image/49629161-10c0-4dcb-8b2c-0e027b771769/AAABolUzuno/AAABnSSvrFg/16x9-big/china-1336.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-08T13:06:03+00:00",
-"sum": "Weltweit treibt der KI-Boom die Nachfrage nach Elektronik und deren Preise nach oben. China profitiert davon enorm und steuert auf einen Rekordwert beim Handelsüberschuss zu."
-},
-{
 "id": "427fa0291c32",
 "title": "Kritische Infrastruktur: Wie schützt man einen Flughafen vor Drohnen?",
 "link": "https://www.spektrum.de/news/flughaefen-im-visier-von-drohnen/2350428",
@@ -758,7 +967,7 @@
 "text": "Wer Aktien mit Verlust verkauft, kann diesen steuerlich nur eingeschränkt verrechnen. Das Bundesverfassungsgericht hält dies für grundgesetzwidrig und verlangt Nachbesserungen. Von Klaus Hempel.",
 "img": "https://images.tagesschau.de/image/675d8170-2620-4d0c-964c-b4e272201732/AAABobDD_dw/AAABnSSvrFg/16x9-big/rente-572.jpg?width=1920",
 "source": "Tagesschau",
-"topic": "Welt",
+"topic": "Wirtschaft",
 "date": "2026-12-08T12:38:02+00:00",
 "sum": "Wer Aktien mit Verlust verkauft, kann diesen steuerlich nur eingeschränkt verrechnen. Das Bundesverfassungsgericht hält dies für grundgesetzwidrig und verlangt Nachbesserungen. Von Klaus Hempel."
 },
@@ -851,28 +1060,6 @@
 "sum": "Die Vereinigte Bundesversammlung hat der 55‑jährigen Schwyzerin die Wiederwahl verwehrt."
 },
 {
-"id": "87a57fbe4581",
-"title": "An der Unihockey-WM – Entscheidet das Los über das Schweizer Schicksal?",
-"link": "https://www.srf.ch/sport/mehr-sport/unihockey/an-der-unihockey-wm-entscheidet-das-los-ueber-das-schweizer-schicksal",
-"text": "Nach dem klaren Sieg über Norwegen ist die Nati an der Unihockey-WM auf Schützenhilfe angewiesen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/ea1415.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-08T10:55:39+00:00",
-"sum": "Nach dem klaren Sieg über Norwegen ist die Nati an der Unihockey-WM auf Schützenhilfe angewiesen."
-},
-{
-"id": "07db5619726b",
-"title": "Brand in St. Gallen – Mehrere Verletzte bei Wohnungsbrand im Linsebühl",
-"link": "https://www.srf.ch/news/schweiz/brand-in-st-gallen-mehrere-verletzte-bei-wohnungsbrand-im-linsebuehl",
-"text": "Bei einem Wohnungsbrand in St.Gallen erlitten acht Personen Rauchgasvergiftungen. Der Einsatz dauert an.",
-"img": "https://www.srf.ch/static/cms/images//320ws/747596d.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-08T10:52:15+00:00",
-"sum": "Bei einem Wohnungsbrand in St.Gallen erlitten acht Personen Rauchgasvergiftungen. Der Einsatz dauert an."
-},
-{
 "id": "c941dec2e94e",
 "title": "Die Rätsel der Zahlen endlich gelöst: Anthropic-Mitarbeiter verkündet Mathematik-Sensation",
 "link": "https://www.spektrum.de/news/raetsel-der-zahlen-erneut-spektakulaere-mathematik-ankuendigung/2357961",
@@ -939,17 +1126,6 @@
 "sum": "Bei der amerikanischen Notenbank hat sich die Sorge breitgemacht, dass die Inflation ausser Kontrolle geraten könnte."
 },
 {
-"id": "a56238b9e757",
-"title": "Vom Stürmerstar zum König – «Was für eine Reise»: Wayne Rooney gewinnt Dschungelcamp",
-"link": "https://www.srf.ch/sport/fussball/internationale-ligen/vom-stuermerstar-zum-koenig-was-fuer-eine-reise-wayne-rooney-gewinnt-dschungelcamp",
-"text": "53 Tore erzielte Wayne Rooney für England. Nun ist er Dschungelcamp-Gewinner.",
-"img": "https://www.srf.ch/static/cms/images//320ws/369f4f.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-08T09:24:19+00:00",
-"sum": "53 Tore erzielte Wayne Rooney für England. Nun ist er Dschungelcamp-Gewinner."
-},
-{
 "id": "e960017bb975",
 "title": "Der Beginn einer neuen Ära: Roman präsentiert erste spektakuläre Bilder",
 "link": "https://www.spektrum.de/news/der-beginn-einer-neuen-aera-roman-praesentiert-seine-ersten-bilder/2357927",
@@ -972,17 +1148,6 @@
 "sum": "Kollagen-Pulver, -Ampullen und -Cremes können deine Haut zum Strahlen bringen! Oder? Das Video beschäftigt sich mit dem Kollagen-Hype."
 },
 {
-"id": "6583ba8bb118",
-"title": "Kracher in Champions League – Rodris Duell mit dem Ex-Klub verhindert Probleme im Kalender",
-"link": "https://www.srf.ch/sport/fussball/champions-league/kracher-in-champions-league-rodris-duell-mit-dem-ex-klub-verhindert-probleme-im-kalender",
-"text": "Das Kracher-Duell zwischen Barcelona und Manchester City in der Champions League wird vor allem für Rodri sehr speziell.",
-"img": "https://www.srf.ch/static/cms/images//320ws/4ad2e5.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-08T09:00:26+00:00",
-"sum": "Das Kracher-Duell zwischen Barcelona und Manchester City in der Champions League wird vor allem für Rodri sehr speziell."
-},
-{
 "id": "779b51bb275f",
 "title": "Orbitale Rechenzentren von SpaceX: Starmind-Satelliten könnten Himmel und Erde grundlegend verändern",
 "link": "https://www.spektrum.de/news/starmind-satelliten-koennten-himmel-und-erde-grundlegend-veraendern/2357176",
@@ -992,17 +1157,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-08T09:00:00+00:00",
 "sum": "Schon heute leidet der Blick ins Weltall unter den vielen Satelliten. Mit der geplanten Starmind-Konstellation könnte es für die Weltraumforschung um die Existenz gehen."
-},
-{
-"id": "da4700da554b",
-"title": "Aston Villa empfängt PSG – Zeigt Manzambi sein Können gegen den Champions-League-Sieger?",
-"link": "https://www.srf.ch/sport/fussball/champions-league/aston-villa-empfaengt-psg-zeigt-manzambi-sein-koennen-gegen-den-champions-league-sieger",
-"text": "Am 6. Champions-League-Spieltag trifft das heimstarke Aston Villa auf PSG. Mittendrin: Shootingstar Johan Manzambi.",
-"img": "https://www.srf.ch/static/cms/images//320ws/27df0f.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-08T08:58:59+00:00",
-"sum": "Am 6. Champions-League-Spieltag trifft das heimstarke Aston Villa auf PSG. Mittendrin: Shootingstar Johan Manzambi."
 },
 {
 "id": "9d2528dd5915",
@@ -1069,17 +1223,6 @@
 "topic": "Sport",
 "date": "2026-12-08T07:29:46+00:00",
 "sum": "Die Knicks verzichten auf einen Besuch bei Donald Trump. Dennoch bekommt der US-Präsident Meisterring und Trikot."
-},
-{
-"id": "d0bf5a3f39a1",
-"title": "In der Conference League – Somalier Artan pfeift Thun – Gent",
-"link": "https://www.srf.ch/sport/fussball/conference-league/in-der-conference-league-somalier-artan-pfeift-thun-gent",
-"text": "Als erster Nicht-Europäer wird Omar Artan ein Spiel in der Ligaphase des Europacups leiten.",
-"img": "https://www.srf.ch/static/cms/images//320ws/f1f414.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-08T07:09:33+00:00",
-"sum": "Als erster Nicht-Europäer wird Omar Artan ein Spiel in der Ligaphase des Europacups leiten."
 },
 {
 "id": "86b6eb60399f",
@@ -1368,17 +1511,6 @@
 "sum": "Im Streit um den US-Haushalt droht US-Präsident Trump nun mit dem Abzug aller US-Truppen unter anderem aus Europa."
 },
 {
-"id": "e8f73b9fa5dc",
-"title": "Bilaterale III – EU-Vertragspaket nimmt im Nationalrat erste Hürde – die Stimmen",
-"link": "https://www.srf.ch/news/schweiz/bilaterale-iii-eu-vertragspaket-nimmt-im-nationalrat-erste-huerde-die-stimmen",
-"text": "Nach langer Diskussion und SVP-Gegenwind der Entscheid: Der Nationalrat berät die Bilateralen III im Detail.",
-"img": "https://www.srf.ch/static/cms/images//320ws/b70e32.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-08T03:36:57+00:00",
-"sum": "Nach langer Diskussion und SVP-Gegenwind der Entscheid: Der Nationalrat berät die Bilateralen III im Detail."
-},
-{
 "id": "aa29d44f15be",
 "title": "Erneut Hackerangriffe auf grosse Unternehmen",
 "link": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
@@ -1388,17 +1520,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-08T00:48:33+00:00",
 "sum": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise."
-},
-{
-"id": "5be2e065d439",
-"title": "Teil des Pakets Schweiz-EU – Nach Marathondiskussion: Ständerat lehnt Stromabkommen mit EU ab",
-"link": "https://www.srf.ch/news/schweiz/teil-des-pakets-schweiz-eu-nach-marathondiskussion-staenderat-lehnt-stromabkommen-mit-eu-ab",
-"text": "Erst tritt der Ständerat auf das Stromabkommen ein, um dann nach Stunden der Diskussion die Vorlage doch abzulehnen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/c0660e.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-07T20:48:32+00:00",
-"sum": "Erst tritt der Ständerat auf das Stromabkommen ein, um dann nach Stunden der Diskussion die Vorlage doch abzulehnen."
 },
 {
 "id": "bb9d6cbe9cea",
@@ -1423,28 +1544,6 @@
 "sum": "Nach dem Sieg der Studierendenbewegung an den Parlamentswahlen stehen nun Präsidentschaftswahlen an. Ein Überblick."
 },
 {
-"id": "fb2c4a98f66f",
-"title": "Wahl in Sachsen-Anhalt – Wird Siegmund erster AfD-Ministerpräsident?",
-"link": "https://www.srf.ch/news/international/wahl-in-sachsen-anhalt-wird-siegmund-erster-afd-ministerpraesident",
-"text": "Ulrich Siegmund will sich zum ersten AfD-Ministerpräsidenten wählen lassen. Ihm fehlen drei Stimmen zur Mehrheit.",
-"img": "https://www.srf.ch/static/cms/images//320ws/2bee93.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-07T19:19:51+00:00",
-"sum": "Ulrich Siegmund will sich zum ersten AfD-Ministerpräsidenten wählen lassen. Ihm fehlen drei Stimmen zur Mehrheit."
-},
-{
-"id": "64f885a1d96b",
-"title": "Wirtschaft vor acht vom 07.12.2026",
-"link": "https://www.tagesschau.de/video/video-1696930.html",
-"text": "Wirtschaft vor acht vom 07.12.2026",
-"img": "https://images.tagesschau.de/image/c27763dd-5cb7-40a7-8224-a46fb00ee492/AAABolHSlgs/AAABnSSvrFg/16x9-big/sendungsbild-1839356.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Wirtschaft",
-"date": "2026-12-07T18:44:45+00:00",
-"sum": "Wirtschaft vor acht vom 07.12.2026"
-},
-{
 "id": "e7f381b3cfb3",
 "title": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
 "link": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
@@ -1465,50 +1564,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-07T17:59:16+00:00",
 "sum": "Anleger können in New York nun 23 Stunden lang handeln. Der SRF-Börsenkorrespondent sagt, was das verändern wird."
-},
-{
-"id": "3153b65376f9",
-"title": "Bundesratswahl – «Solides Ticket» oder «absoluter Hardliner»: Reaktionen zu Chiesa",
-"link": "https://www.srf.ch/news/schweiz/bundesratswahl-solides-ticket-oder-absoluter-hardliner-reaktionen-zu-chiesa",
-"text": "Die Tessiner SVP freuts, die Mitte ist erleichtert und die Grünen sehen zwei ungelöste Probleme.",
-"img": "https://www.srf.ch/static/cms/images//320ws/adf8f9.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-07T17:36:45+00:00",
-"sum": "Die Tessiner SVP freuts, die Mitte ist erleichtert und die Grünen sehen zwei ungelöste Probleme."
-},
-{
-"id": "77583199d4a9",
-"title": "DIE NEUESTEN ENTWICKLUNGEN - Krise bei Volkswagen: Neue Hoffnung für das Werk der VW-Tochter Audi in Neckarsulm +++ Audi will laut IG Metall bis zu 12 500 Stellen streichen",
-"link": "https://www.nzz.ch/wirtschaft/umbruch-bei-vw-was-in-den-kommenden-tagen-zu-erwarten-ist-ld.10020783",
-"text": "Der Volkswagen-Konzern steht vor einem einschneidenden Umbau. Bis 2030 wird Europas grösster Autobauer 50 000 weitere Stellen abbauen. Die wichtigsten Fragen und Antworten.",
-"img": "https://img-msp-prod.nzz.ch/2026/08/24/89dbc4a4-5cee-49e1-a8b0-d42176778c31.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5365,5365,x1341,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-07T17:20:39+00:00",
-"sum": "Der Volkswagen-Konzern steht vor einem einschneidenden Umbau. Bis 2030 wird Europas grösster Autobauer 50 000 weitere Stellen abbauen. Die wichtigsten Fragen und Antworten."
-},
-{
-"id": "25f32e89ba4b",
-"title": "Die Schweiz und Grossbritannien trotzen dem Trend zum Protektionismus – und setzen auf Freihandel",
-"link": "https://www.nzz.ch/wirtschaft/die-schweiz-und-grossbritannien-widersetzen-sich-dem-trend-zum-protektionismus-ld.10082934",
-"text": "Der britische Premierminister Andy Burnham und Bundespräsident Guy Parmelin haben am Montag in London ein modernisiertes Freihandelsabkommen unterzeichnet. Es verbessert den Zugang zum britischen Markt und stärkt die Rechtssicherheit bei Dienstleistungen, Mobilität und digitalem Handel.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/07/93189110-a9d5-4eda-9465-ba4853b47bba.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3769,3769,x1136,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-07T16:41:27+00:00",
-"sum": "Der britische Premierminister Andy Burnham und Bundespräsident Guy Parmelin haben am Montag in London ein modernisiertes Freihandelsabkommen unterzeichnet. Es verbessert den Zugang zum britischen Markt und stärkt die Rechtssicherheit bei Dienstleistungen, Mobilität und digitalem Handel."
-},
-{
-"id": "1767d6c983ee",
-"title": "Humanitärer Gipfel – Das Kriegsvölkerrecht wird mit Füssen getreten",
-"link": "https://www.srf.ch/news/international/humanitaerer-gipfel-das-kriegsvoelkerrecht-wird-mit-fuessen-getreten",
-"text": "Die humanitäre Hilfe stockt und das Völkerrecht gerät zunehmend unter Druck. Ein Gipfel in Jordanien sucht Auswege.",
-"img": "https://www.srf.ch/static/cms/images//320ws/7b43c7.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-07T16:21:12+00:00",
-"sum": "Die humanitäre Hilfe stockt und das Völkerrecht gerät zunehmend unter Druck. Ein Gipfel in Jordanien sucht Auswege."
 },
 {
 "id": "3114f6d44c40",
@@ -1685,61 +1740,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-06T18:47:51+00:00",
 "sum": "Esther Duflo und Abhijit Banerjee revolutionierten die Entwicklungshilfe. Neu forschen die Nobelpreisträger in Zürich."
-},
-{
-"id": "d3cf83affbd2",
-"title": "Hochschulen verzweifeln, weil Chatbots Hausarbeiten verfassen. «Ein anderes Problem halte ich aber für die viel grössere Gefahr», sagt die KI-Forscherin",
-"link": "https://www.nzz.ch/wissenschaft/hochschulen-verzweifeln-weil-chatbots-hausarbeiten-verfassen-ein-anderes-problem-halte-ich-aber-fuer-die-viel-groessere-gefahr-sagt-die-ki-forscherin-ld.10055356",
-"text": "Tanja Käser entwickelt Programme, die beim Lernen wirklich helfen. Die Software soll unter anderem den Unterricht an Schweizer Schulen verbessern. Ein Gespräch über Lernen und Bildung in Zeiten von KI.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/02/e1a4dbc6-57c9-4ec7-92e1-0858fa88bead.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1391,1391,x4210,y1596",
-"source": "NZZ",
-"topic": "Tech",
-"date": "2026-12-06T04:30:00+00:00",
-"sum": "Tanja Käser entwickelt Programme, die beim Lernen wirklich helfen. Die Software soll unter anderem den Unterricht an Schweizer Schulen verbessern. Ein Gespräch über Lernen und Bildung in Zeiten von KI."
-},
-{
-"id": "613669003532",
-"title": "Damit in Ägypten die Sonne aufgehen konnte, mussten Priester jede Nacht die Schlange des Chaos töten",
-"link": "https://www.nzz.ch/wissenschaft/altes-aegypten-ritual-zum-kampf-gegen-apophis-schlange-des-chaos-ld.10078481",
-"text": "Archäologen haben erstmals materielle Reste eines wichtigen altägyptischen Rituals gefunden, das üblicherweise keine Spuren hinterliess.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/02/c6579cde-88a8-428e-9c66-f7f2b44a7f16.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1696,1696,x2425,y831",
-"source": "NZZ",
-"topic": "Wissenschaft",
-"date": "2026-12-06T04:30:00+00:00",
-"sum": "Archäologen haben erstmals materielle Reste eines wichtigen altägyptischen Rituals gefunden, das üblicherweise keine Spuren hinterliess."
-},
-{
-"id": "d5eb89ba1314",
-"title": "Hörner wie auf dem Helm eines Samurai – dieser Käfer ist in Japan Kult",
-"link": "https://www.nzz.ch/wissenschaft/hoerner-wie-auf-dem-helm-eines-samurai-dieser-kaefer-ist-in-japan-kult-ld.10076435",
-"text": "Eine Kreatur von bizarrer Schönheit: Mit einem riesigen Hebel auf der Stirn räumen die Männchen des Japanischen Nashornkäfers ihre Rivalen aus dem Weg. Die Kolumne «Wild und wundersam».",
-"img": "https://img-msp-prod.nzz.ch/2026/12/01/52a8024e-c139-4636-bd2a-027a87adb0ea.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5304,5304,x2219,y0",
-"source": "NZZ",
-"topic": "Wissenschaft",
-"date": "2026-12-06T04:30:00+00:00",
-"sum": "Eine Kreatur von bizarrer Schönheit: Mit einem riesigen Hebel auf der Stirn räumen die Männchen des Japanischen Nashornkäfers ihre Rivalen aus dem Weg. Die Kolumne «Wild und wundersam»."
-},
-{
-"id": "d7e64853c194",
-"title": "Skifahren statt Waschen: Speicherseen für Kunstschnee werden auch in der Schweiz mit Trink- und Grundwasser gefüllt",
-"link": "https://www.nzz.ch/wissenschaft/skifahren-statt-waschen-speicherseen-fuer-kunstschnee-werden-auch-in-der-schweiz-mit-trink-und-grundwasser-gefuellt-ld.10076413",
-"text": "Die Speicherseen für die künstliche Beschneiung sind voll. Doch woher kommt das Wasser in diesem dürren Jahr? Und wird in Zukunft genug davon vorhanden sein, um Wintersport zu betreiben?",
-"img": "https://img-msp-prod.nzz.ch/2026/12/03/a7457d34-3806-4983-9b2f-fe45bafea38b.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2769,2769,x694,y0",
-"source": "NZZ",
-"topic": "Wissenschaft",
-"date": "2026-12-06T04:30:00+00:00",
-"sum": "Die Speicherseen für die künstliche Beschneiung sind voll. Doch woher kommt das Wasser in diesem dürren Jahr? Und wird in Zukunft genug davon vorhanden sein, um Wintersport zu betreiben?"
-},
-{
-"id": "41250303478d",
-"title": "Jungunternehmer aus Provinz – Dieses Start-up packt die Zahnarztpraxis in den Rollkoffer",
-"link": "https://www.srf.ch/news/schweiz/jungunternehmer-aus-provinz-dieses-start-up-packt-die-zahnarztpraxis-in-den-rollkoffer",
-"text": "Das Start-up Dental Robotics aus Gossliwil SO will den Gang in die Praxis überflüssig machen – mit einem Rollkoffer.",
-"img": "https://www.srf.ch/static/cms/images//320ws/a84300.webp",
-"source": "SRF",
-"topic": "Wirtschaft",
-"date": "2026-12-05T19:50:43+00:00",
-"sum": "Das Start-up Dental Robotics aus Gossliwil SO will den Gang in die Praxis überflüssig machen – mit einem Rollkoffer."
 }
 ]
 }
