@@ -1,16 +1,685 @@
 {
-"updated": "2026-12-17T01:25:57+00:00",
+"updated": "2026-12-17T08:30:56+00:00",
 "ai": false,
-"errors": [
-"finews/Wirtschaft: mismatched tag: line 93, column 2"
-],
+"errors": [],
 "items": [
 {
-"id": "3acd2f677f66",
-"title": "Schottland – Was die Energiewende für die Menschen in der Ölindustrie bedeutet",
-"link": "https://www.srf.ch/news/international/schottland-was-die-energiewende-fuer-die-menschen-in-der-oelindustrie-bedeutet",
+"id": "1dcbeeb5120a",
+"title": "Angriffe auf 22 Lücken etwa in Cisco ASA, FortiWeb, Veeam und SAP",
+"link": "https://www.heise.de/news/Angriffe-auf-22-Luecken-etwa-in-Cisco-ASA-FortiWeb-Veeam-und-SAP-11563882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Die US-Behörde CISA hat in der Nacht Angriffe auf 22 Lücken gemeldet. Ziel sind etwa Backupsoftware, Firewalls und Webserver.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T08:21:00+00:00",
+"sum": "Die US-Behörde CISA hat in der Nacht Angriffe auf 22 Lücken gemeldet. Ziel sind etwa Backupsoftware, Firewalls und Webserver."
+},
+{
+"id": "601f69399e45",
+"title": "heise+ | Meta Muse ausprobiert: Niedlicher KI-Agent mit verstecktem Vibe-Coding",
+"link": "https://www.heise.de/tests/Meta-Muse-ausprobiert-Niedlicher-KI-Agent-mit-verstecktem-Vibe-Coding-11561431.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+"text": "Mit Muse will Meta KI-Assistenten alltagstauglich machen. Wir erklären, welche Daten Sie dafür preisgeben sollen und wie das Vibe-Coding-Feature funktioniert.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T08:15:00+00:00",
+"sum": "Mit Muse will Meta KI-Assistenten alltagstauglich machen. Wir erklären, welche Daten Sie dafür preisgeben sollen und wie das Vibe-Coding-Feature funktioniert."
+},
+{
+"id": "8a5e26b2ec2c",
+"title": "Gemini für Kinder: Google zahlt 1 Milliarde US-Dollar Rekordstrafe",
+"link": "https://www.golem.de/news/gemini-fuer-kinder-google-zahlt-1-milliarde-us-dollar-rekordstrafe-2612-216479.html",
+"text": "Google soll Gemini für Kinder unter 13 Jahren ungefragt freigeschaltet haben. Die FTC setzt eine Rekordstrafe durch. ( Google , KI )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216479&page=1&ts=1797495241",
+"source": "Golem",
+"topic": "Tech",
+"date": "2026-12-17T08:14:01+00:00",
+"sum": "Google soll Gemini für Kinder unter 13 Jahren ungefragt freigeschaltet haben. Die FTC setzt eine Rekordstrafe durch. ( Google , KI )"
+},
+{
+"id": "20e8bc68ff60",
+"title": "Weltraumspiel „Squadron 42“ soll am 30. Juni 2027 auf den Markt kommen",
+"link": "https://www.heise.de/news/Squadron-42-Star-Citizen-Ableger-erscheint-am-30-Juni-2027-11563848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "„Squadron 42“ soll am 30. Juni 2027 erscheinen. Ursprünglich war der „Star Citizen“-Ableger für 2016 geplant – nun scheint es wirklich ernst zu werden.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T08:12:00+00:00",
+"sum": "„Squadron 42“ soll am 30. Juni 2027 erscheinen. Ursprünglich war der „Star Citizen“-Ableger für 2016 geplant – nun scheint es wirklich ernst zu werden."
+},
+{
+"id": "fb710f787dd0",
+"title": "Luganos Gegner im Fokus – Sint-Truidense VV: Ein Stück Japan mitten in Belgien",
+"link": "https://www.srf.ch/sport/fussball/conference-league/luganos-gegner-im-fokus-sint-truidense-vv-ein-stueck-japan-mitten-in-belgien",
+"text": "Sint-Truidense VV ist ein Klub mit ungewöhnlicher DNA. Wer Luganos Gegner verstehen will, muss auch nach Japan schauen.",
+"img": "https://www.srf.ch/static/cms/images//320ws/ec1119.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-17T08:11:32+00:00",
+"sum": "Sint-Truidense VV ist ein Klub mit ungewöhnlicher DNA. Wer Luganos Gegner verstehen will, muss auch nach Japan schauen."
+},
+{
+"id": "234ce1f14fbc",
+"title": "Sieg und Schützenhilfe nötig – Thuns minimale Chance auf die europäischen Playoffs",
+"link": "https://www.srf.ch/sport/fussball/conference-league/sieg-und-schuetzenhilfe-noetig-thuns-minimale-chance-auf-die-europaeischen-playoffs",
+"text": "Der FC Thun steht in der Conference League vor dem Aus. Die Chancen, europäisch zu überwintern, sind minimal.",
+"img": "https://www.srf.ch/static/cms/images//320ws/104d0c.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-17T08:09:18+00:00",
+"sum": "Der FC Thun steht in der Conference League vor dem Aus. Die Chancen, europäisch zu überwintern, sind minimal."
+},
+{
+"id": "a0e1bbf81e17",
+"title": "heise+ | Element statt Teams: Wie schlägt sich die Alternative der Matrix-Macher?",
+"link": "https://www.heise.de/tests/Element-statt-Teams-Wie-schlaegt-sich-die-Alternative-der-Matrix-Macher-11458839.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+"text": "Das Kommunikationstool Element basiert auf dem offenen Matrix-Standard. Zielgruppe sind Privatnutzer wie Grosskunden; manches ist zunächst gewöhnungsbedürftig.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T08:00:00+00:00",
+"sum": "Das Kommunikationstool Element basiert auf dem offenen Matrix-Standard. Zielgruppe sind Privatnutzer wie Grosskunden; manches ist zunächst gewöhnungsbedürftig."
+},
+{
+"id": "de483b9ee07d",
+"title": "Hexenprozesse in Bamberg und Würzburg: Ein Funke, tausend Feuer",
+"link": "https://www.spektrum.de/news/hexenprozesse-in-wuerzburg-und-bamberg-ein-funke-tausend-feuer/2353335",
+"text": "Vor 400 Jahren begann eine der schwersten Hexenverfolgungswellen in ganz Europa. Wie besessen glaubten die Bamberger, eine geheime Massenverschwörung auslöschen zu müssen.",
+"img": "https://static.spektrum.de/fm/912/thumbnails/GettyImages-520713959_zuschnitt3.jpg.8434235.jpg?f=1280x720",
+"source": "Spektrum",
+"topic": "Wissenschaft",
+"date": "2026-12-17T08:00:00+00:00",
+"sum": "Vor 400 Jahren begann eine der schwersten Hexenverfolgungswellen in ganz Europa. Wie besessen glaubten die Bamberger, eine geheime Massenverschwörung auslöschen zu müssen."
+},
+{
+"id": "3e3a618590fe",
+"title": "Microsoft 365: Outlook Classic darf bis 2035 bleiben",
+"link": "https://www.golem.de/news/microsoft-365-outlook-classic-darf-bis-2035-bleiben-2612-216478.html",
+"text": "Microsoft unterstützt das klassische Outlook nun bis mindestens 2035. Den Zwangsumstieg im März 2027 streicht der Konzern. ( Outlook , Microsoft )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216478&page=1&ts=1797494101",
+"source": "Golem",
+"topic": "Tech",
+"date": "2026-12-17T07:55:01+00:00",
+"sum": "Microsoft unterstützt das klassische Outlook nun bis mindestens 2035. Den Zwangsumstieg im März 2027 streicht der Konzern. ( Outlook , Microsoft )"
+},
+{
+"id": "8afe376b0401",
+"title": "Minus drei Grad statt flüssigen Stickstoffs: So nah war man einem Supraleiter bei Raumtemperatur noch nie",
+"link": "https://www.nzz.ch/wissenschaft/minus-drei-grad-statt-fluessigem-stickstoff-so-nah-war-man-einem-supraleiter-bei-raumtemperatur-noch-nie-ld.10092012",
+"text": "Forscher haben ein Material entdeckt, das bei minimaler Kühlung seinen elektrischen Widerstand verliert. Praktischen Anwendungen in Stromnetzen steht aber eine entscheidende Hürde im Weg.",
+"img": "https://img-msp-prod.nzz.ch/2026/12/16/a67cea6b-e19c-4c34-9d1f-d38a3d1b0d33.png?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=843,843,x132,y372",
+"source": "NZZ",
+"topic": "Wissenschaft",
+"date": "2026-12-17T07:54:25+00:00",
+"sum": "Forscher haben ein Material entdeckt, das bei minimaler Kühlung seinen elektrischen Widerstand verliert. Praktischen Anwendungen in Stromnetzen steht aber eine entscheidende Hürde im Weg."
+},
+{
+"id": "5662d7df6907",
+"title": "Googlebook im Test: Google verbockt die \"Zukunft des Laptops\"",
+"link": "https://www.golem.de/news/googlebook-im-test-google-verbockt-den-start-der-zukunft-des-laptops-2612-216457.html",
+"text": "Die neuen Googlebooks vereinen Android-Apps, Chrome OS und das Smartphone zu einer \"neuen Kategorie von Laptops\". Das Ergebnis ist ernüchternd. Ein Test von Tobias Költzsch ( Googlebook , Google )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216457&page=1&ts=1797493442",
+"source": "Golem",
+"topic": "Tech",
+"date": "2026-12-17T07:44:02+00:00",
+"sum": "Die neuen Googlebooks vereinen Android-Apps, Chrome OS und das Smartphone zu einer \"neuen Kategorie von Laptops\". Das Ergebnis ist ernüchternd. Ein Test von Tobias Költzsch ( Googlebook , Google )"
+},
+{
+"id": "c5fce7f1059b",
+"title": "Videotest: GPT-6.3 Astra errät iPhone-Entsperrcodes durch Handbewegungen",
+"link": "https://www.golem.de/news/videotest-gpt-6-3-astra-erraet-iphone-entsperrcodes-durch-handbewegungen-2612-216477.html",
+"text": "Für fünf Versuche wurde die PIN-Eingabe am iPhone gefilmt. Trotz verdeckten Displays erriet OpenAIs neuestes Sprachmodell den Code mehrfach. ( ChatGPT , iPhone )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216477&page=1&ts=1797492721",
+"source": "Golem",
+"topic": "Tech",
+"date": "2026-12-17T07:32:01+00:00",
+"sum": "Für fünf Versuche wurde die PIN-Eingabe am iPhone gefilmt. Trotz verdeckten Displays erriet OpenAIs neuestes Sprachmodell den Code mehrfach. ( ChatGPT , iPhone )"
+},
+{
+"id": "142995618846",
+"title": "Letzte Runde Conference League – Lugano: Gegen Müdigkeit und Abwehrbollwerk",
+"link": "https://www.srf.ch/sport/fussball/conference-league/letzte-runde-conference-league-lugano-gegen-muedigkeit-und-abwehrbollwerk",
+"text": "Lugano will zum Abschluss der Ligaphase der Conference League gegen Sint-Truiden den Platz unter den Top 8 verteidigen.",
+"img": "https://www.srf.ch/static/cms/images//320ws/988bbe.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-17T07:29:42+00:00",
+"sum": "Lugano will zum Abschluss der Ligaphase der Conference League gegen Sint-Truiden den Platz unter den Top 8 verteidigen."
+},
+{
+"id": "5e0dc9ea2122",
+"title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
+"link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html",
+"text": "Mehr Bismarck, weniger Hitler; Inklusion abschaffen und Unterricht zu Hause. In Sachen Bildungspolitik hat die AfD in Sachsen-Anhalt viele Pläne. Doch nicht alle sind rechtlich umsetzbar. Von Max Bauer und Alexandra Tadey.",
+"img": "https://images.tagesschau.de/image/87a6a016-186a-41ca-a4ad-fb1b1877bec1/AAABndO3FeI/AAABnSSvrFg/16x9-big/schueler-eingang-schule-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T07:27:17+00:00",
+"sum": "Mehr Bismarck, weniger Hitler; Inklusion abschaffen und Unterricht zu Hause. In Sachen Bildungspolitik hat die AfD in Sachsen-Anhalt viele Pläne. Doch nicht alle sind rechtlich umsetzbar. Von Max Bauer und Alexandra Tadey."
+},
+{
+"id": "5844667ea827",
+"title": "Patches kommen: PHP Foundation warnt vor kritischen PHP-Lücken",
+"link": "https://www.golem.de/news/patches-kommen-php-foundation-warnt-vor-kritischen-php-luecken-2612-216476.html",
+"text": "IT-Verantwortliche sollten sich auf das anstehende PHP-Release vorbereiten. Die PHP Foundation adressiert damit teils kritische Sicherheitslücken. ( Sicherheitslücke , PHP )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216476&page=1&ts=1797492121",
+"source": "Golem",
+"topic": "Tech",
+"date": "2026-12-17T07:22:01+00:00",
+"sum": "IT-Verantwortliche sollten sich auf das anstehende PHP-Release vorbereiten. Die PHP Foundation adressiert damit teils kritische Sicherheitslücken. ( Sicherheitslücke , PHP )"
+},
+{
+"id": "a08bdf01c4bc",
+"title": "Google zahlt eine Milliarde Dollar wegen KI in Schulcomputern",
+"link": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html",
+"text": "Google hat Funktionen mit Künstlicher Intelligenz in seine Suchmaschinen für Schulen in den USA integriert. Dafür muss das Unternehmen nun eine Milliarde Dollar Strafe zahlen.",
+"img": "https://images.tagesschau.de/image/8a94af37-277e-41ed-8ebf-02ee0ad50a29/AAABooK2mlU/AAABnSSvrFg/16x9-big/google-gemini-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T07:19:47+00:00",
+"sum": "Google hat Funktionen mit Künstlicher Intelligenz in seine Suchmaschinen für Schulen in den USA integriert. Dafür muss das Unternehmen nun eine Milliarde Dollar Strafe zahlen."
+},
+{
+"id": "744ffa5cb60e",
+"title": "Länderturnier der NHL – Schweiz 2028 erstmals am World Cup of Hockey",
+"link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/laenderturnier-der-nhl-schweiz-2028-erstmals-am-world-cup-of-hockey",
+"text": "Das Eishockey-Nationalteam wird seine Premiere beim NHL-Länderturnier im Februar 2028 feiern.",
+"img": "https://www.srf.ch/static/cms/images//320ws/ae961e.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-17T07:19:42+00:00",
+"sum": "Das Eishockey-Nationalteam wird seine Premiere beim NHL-Länderturnier im Februar 2028 feiern."
+},
+{
+"id": "8b7cf7742e5d",
+"title": "Nach Sachsen-Anhalt: AfD will auch Brandenburg aus den Medienstaatsverträgen führen",
+"link": "https://www.golem.de/news/nach-sachsen-anhalt-afd-will-auch-brandenburg-aus-den-medienstaatsvertraegen-fuehren-2612-216475.html",
+"text": "Die AfD setzt auf Unterstützung durch das BSW. Es ist weniger wahrscheinlich, dass in Brandenburg gelingt, was in Sachsen-Anhalt passiert ist. ( ARD , Politik )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216475&page=1&ts=1797491822",
+"source": "Golem",
+"topic": "Tech",
+"date": "2026-12-17T07:17:02+00:00",
+"sum": "Die AfD setzt auf Unterstützung durch das BSW. Es ist weniger wahrscheinlich, dass in Brandenburg gelingt, was in Sachsen-Anhalt passiert ist. ( ARD , Politik )"
+},
+{
+"id": "12aeca89c2ba",
+"title": "«Hüttenzauber» unter Beschuss – Vorwürfe gegen Betreiberin von Restaurant Dählhölzli",
+"link": "https://www.srf.ch/news/schweiz/huettenzauber-unter-beschuss-vorwuerfe-gegen-betreiberin-von-restaurant-daehlhoelzli",
+"text": "Zu lange Arbeitszeiten und Lohnverzögerungen: SRF-Recherchen stützen Vorwürfe gegen die Pächterin im Dählhölzli.",
+"img": "https://www.srf.ch/static/cms/images//320ws/54e2e0.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2026-12-17T07:16:34+00:00",
+"sum": "Zu lange Arbeitszeiten und Lohnverzögerungen: SRF-Recherchen stützen Vorwürfe gegen die Pächterin im Dählhölzli."
+},
+{
+"id": "f1d6fcfd7593",
+"title": "heise-Angebot: iX-Workshop: KI-Workflows für Product Owner und Product Manager",
+"link": "https://www.heise.de/news/iX-Workshop-KI-Workflows-fuer-Product-Owner-und-Product-Manager-11548654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Erfahren Sie, wie Sie Routineaufgaben in Produktentwicklung und -management mit lokalen und cloudbasierten KI-Anwendungen effizient automatisieren.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T07:00:00+00:00",
+"sum": "Erfahren Sie, wie Sie Routineaufgaben in Produktentwicklung und -management mit lokalen und cloudbasierten KI-Anwendungen effizient automatisieren."
+},
+{
+"id": "d41ba76fecb2",
+"title": "Kommt nach dem Liberalismus wieder die Religion?",
+"link": "https://www.spektrum.de/rezension/buchkritik-zu-postliberalismus/2359332",
+"text": "Liberale Freiheit nütze heute nur wenigen, kritisieren Postliberale. Postliberalismus fördere Autoritäres, so die Gegenthese. Ein Buch zu einer wichtigen Debatte. Eine Rezension",
+"img": "https://static.spektrum.de/fm/47/thumbnails/Selk_Postliberalismus.jpg.8435721.jpg?f=1280x720",
+"source": "Spektrum",
+"topic": "Wissenschaft",
+"date": "2026-12-17T07:00:00+00:00",
+"sum": "Liberale Freiheit nütze heute nur wenigen, kritisieren Postliberale. Postliberalismus fördere Autoritäres, so die Gegenthese. Ein Buch zu einer wichtigen Debatte. Eine Rezension"
+},
+{
+"id": "d8874d1ff2b4",
+"title": "Wie viele Streichhölzer müssen weg, damit drei Quadrate übrig bleiben?",
+"link": "https://www.spektrum.de/raetsel/wie-viele-streichhoelzer-muessen-entfernt-werden/2340096",
+"text": "Wie viele Streichhölzer müssen der Figur entnommen werden, damit drei Quadrate übrig bleiben?",
+"img": "https://static.spektrum.de/fm/912/thumbnails/2000x857-39.png.8434717.png?f=1280x720",
+"source": "Spektrum",
+"topic": "Wissenschaft",
+"date": "2026-12-17T07:00:00+00:00",
+"sum": "Wie viele Streichhölzer müssen der Figur entnommen werden, damit drei Quadrate übrig bleiben?"
+},
+{
+"id": "ad2b211410c8",
+"title": "US-Skikonzern auf Talfahrt – Zieht ehemaliger Disney-Chef Schweizer Skigebieten den Stecker?",
+"link": "https://www.srf.ch/news/wirtschaft/us-skikonzern-auf-talfahrt-zieht-ehemaliger-disney-chef-schweizer-skigebieten-den-stecker",
+"text": "Der ehemalige Chef von Disney will in den Verwaltungsrat von Vail Resorts. Der US-Firma gehören Schweizer Skigebiete.",
+"img": "https://www.srf.ch/static/cms/images//320ws/c332603.webp",
+"source": "SRF",
+"topic": "Wirtschaft",
+"date": "2026-12-17T06:58:39+00:00",
+"sum": "Der ehemalige Chef von Disney will in den Verwaltungsrat von Vail Resorts. Der US-Firma gehören Schweizer Skigebiete."
+},
+{
+"id": "395c6379db64",
+"title": "Epstein-Files – Warum Trumps Veto gegen das Epstein-Gesetz politisch brisant ist",
+"link": "https://www.srf.ch/news/international/usa/epstein-files-warum-trumps-veto-gegen-das-epstein-gesetz-politisch-brisant-ist",
+"text": "Trump blockiert die Freigabe weiterer Epstein-Akten. Damit stellt er sich auch gegen Teile seiner eigenen Partei.",
+"img": "https://www.srf.ch/static/cms/images//320ws/6132b3f.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-17T06:57:11+00:00",
+"sum": "Trump blockiert die Freigabe weiterer Epstein-Akten. Damit stellt er sich auch gegen Teile seiner eigenen Partei."
+},
+{
+"id": "c523f616269e",
+"title": "Bundestag stimmt über Änderungen im Mietrecht ab",
+"link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+"text": "Der Bundestag will heute ein Reformpaket für einen besseren Mieterschutz beschliessen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
+"img": "https://images.tagesschau.de/image/23532157-00ca-4295-bdf0-aae2046a9571/AAABooLG8kQ/AAABnSSvrFg/16x9-big/miethaeuser-neubauten-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T06:53:26+00:00",
+"sum": "Der Bundestag will heute ein Reformpaket für einen besseren Mieterschutz beschliessen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen."
+},
+{
+"id": "4cd2acc95527",
+"title": "Ethos-Stiftung schlägt Jacqueline Fehr als Präsidentin vor",
+"link": "https://www.finews.ch/news/finanzplatz/75086-ethos-stiftung-praesidentin-jacqueline-fehr",
+"text": "Die Ethos-Stiftung, in der mehr als 250 Pensionskassen und Institutionen vereint sind, bekommt eine neue Führung.",
+"img": "https://www.finews.ch/images/news/2026/12/jacqueline-fehr-kanton-zuerich.jpg",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-17T06:49:41+00:00",
+"sum": "Die Ethos-Stiftung, in der mehr als 250 Pensionskassen und Institutionen vereint sind, bekommt eine neue Führung."
+},
+{
+"id": "5b481d60c27d",
+"title": "Gefechtsführungssystem Delta: Kriegssoftware der Ukraine weckt Interesse der Bundeswehr",
+"link": "https://www.golem.de/news/gefechtsfuehrungssystem-delta-kriegssoftware-der-ukraine-weckt-interesse-der-bundeswehr-2612-216474.html",
+"text": "Die ukrainische Software Delta vernetzt Drohnen, Aufklärung und Kommandostellen. Auch die Bundeswehr zeigt Interesse. ( Ukrainekrieg , KI )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216474&page=1&ts=1797490082",
+"source": "Golem",
+"topic": "Tech",
+"date": "2026-12-17T06:48:02+00:00",
+"sum": "Die ukrainische Software Delta vernetzt Drohnen, Aufklärung und Kommandostellen. Auch die Bundeswehr zeigt Interesse. ( Ukrainekrieg , KI )"
+},
+{
+"id": "fcc0cfc766a2",
+"title": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
+"link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+"text": "Die Halbleiterbranche bestimmt weiter das Börsengeschehen. Gute Prognosen und neue Kooperationen haben in den USA zu einer Erholung der wichtigen Indizes geführt. Das verspricht Auftrieb für den DAX.",
+"img": "https://images.tagesschau.de/image/61468022-1c6c-4b32-9f9b-7ac157e174af/AAABoh1_IqI/AAABnSSvrFg/16x9-big/anthropic-156.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T06:47:59+00:00",
+"sum": "Die Halbleiterbranche bestimmt weiter das Börsengeschehen. Gute Prognosen und neue Kooperationen haben in den USA zu einer Erholung der wichtigen Indizes geführt. Das verspricht Auftrieb für den DAX."
+},
+{
+"id": "4fa754b36425",
+"title": "11KM-Podcast: AfD und Hells Angels: Wie tief sind die Verbindungen?",
+"link": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-hells-angels-afd-100.html",
+"text": "Was machen führende Mitglieder der Hells Angels auf einer AfD-Wahlparty? Und welche Überschneidungen gibt es zwischen den Rockern und der gewaltbereiten Neonazi-Szene? Der Podcast 11KM sucht Antworten.",
+"img": "https://images.tagesschau.de/image/b68414e4-127c-4d1c-9541-84848efab1f9/AAABooJoY14/AAABnSSvrFg/16x9-big/podcast-11km-4132.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T06:41:35+00:00",
+"sum": "Was machen führende Mitglieder der Hells Angels auf einer AfD-Wahlparty? Und welche Überschneidungen gibt es zwischen den Rockern und der gewaltbereiten Neonazi-Szene? Der Podcast 11KM sucht Antworten."
+},
+{
+"id": "ea74a92f856f",
+"title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+"link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
+"text": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
+"img": "https://images.tagesschau.de/image/a3c49117-8dea-4cab-a7b2-9b19befe60da/AAABoeoVFew/AAABnSSvrFg/16x9-big/trump-5448.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T06:39:32+00:00",
+"sum": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen."
+},
+{
+"id": "2a2e3d2cc9c1",
+"title": "Naturgefahren: Helvetia verzeichnet markanten Anstieg der Schadenkosten",
+"link": "https://www.finews.ch/news/versicherungen/75085-helvetia-baloise-naturgefahren-elementarschaeden-schadenaufwand-hagel-hochwasser-schweiz",
+"text": "Naturereignisse belasten die Schadenbilanz der Versicherer zunehmend. Bei Helvetia lag der jährliche Schadenaufwand in den vergangenen fünf Jahren rund 40 Prozent über dem langjährigen Durchschnitt. Als besonders bedeutender Kostentreiber erweist sich Hagel.",
+"img": "https://www.finews.ch/images/news/2026/09/Hagel_.png",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-17T06:31:02+00:00",
+"sum": "Naturereignisse belasten die Schadenbilanz der Versicherer zunehmend. Bei Helvetia lag der jährliche Schadenaufwand in den vergangenen fünf Jahren rund 40 Prozent über dem langjährigen Durchschnitt. Als besonders bedeutender Kostentreiber erweist sich Hagel."
+},
+{
+"id": "e30d7cbfc1f0",
+"title": "heise+ | Solarertrag mit KI-Hilfe aus einem Balkonkraftwerk auslesen",
+"link": "https://www.heise.de/ratgeber/Solarertrag-mit-KI-Hilfe-aus-einem-Balkonkraftwerk-auslesen-11373995.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+"text": "Wenn die Hersteller-App des Wechselrichters nicht ausreichend genaue Werte herausgibt, ruft man die KI zu Hilfe. Programmierkenntnisse braucht man dafür nicht.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T06:30:00+00:00",
+"sum": "Wenn die Hersteller-App des Wechselrichters nicht ausreichend genaue Werte herausgibt, ruft man die KI zu Hilfe. Programmierkenntnisse braucht man dafür nicht."
+},
+{
+"id": "164eea8d3c0d",
+"title": "Digitalisierung: Führerschein kommt in die i-Kfz-App",
+"link": "https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html",
+"text": "Der Führerschein lässt sich jetzt in der i-Kfz-App speichern. Nötig sind ein Personalausweis mit Onlinefunktion und ein NFC-fähiges Smartphone. ( E-Personalausweis , Bitkom )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216473&page=1&ts=1797488341",
+"source": "Golem",
+"topic": "Tech",
+"date": "2026-12-17T06:19:01+00:00",
+"sum": "Der Führerschein lässt sich jetzt in der i-Kfz-App speichern. Nötig sind ein Personalausweis mit Onlinefunktion und ein NFC-fähiges Smartphone. ( E-Personalausweis , Bitkom )"
+},
+{
+"id": "ddef2245ffe1",
+"title": "News aus den US Sports – George bleibt blass – Doncic mit neuem Rekord",
+"link": "https://www.srf.ch/sport/mehr-sport/news-aus-den-us-sports-george-bleibt-blass-doncic-mit-neuem-rekord",
+"text": "Hier finden Sie die wichtigsten Meldungen des Tages aus den US Sports.",
+"img": "https://www.srf.ch/static/cms/images//320ws/38756d.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-17T06:16:55+00:00",
+"sum": "Hier finden Sie die wichtigsten Meldungen des Tages aus den US Sports."
+},
+{
+"id": "b9f50e4b7217",
+"title": "„Das Ende von Anna’s Archive“: Schattenbibliothek verabschiedet sich",
+"link": "https://www.heise.de/news/Schattenbibliothek-Anna-s-Archive-verliert-Server-und-stellt-Betrieb-ein-11563842.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Die Schattenbibliothek Anna’s Archive ist offline. Die Betreiber sind nach eigenen Angaben von ihren Servern ausgesperrt und rechnen mit dem Ende des Projekts.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T06:16:00+00:00",
+"sum": "Die Schattenbibliothek Anna’s Archive ist offline. Die Betreiber sind nach eigenen Angaben von ihren Servern ausgesperrt und rechnen mit dem Ende des Projekts."
+},
+{
+"id": "d41c4e566cbb",
+"title": "Anzeige: Mit KI Software nachbauen - ohne Programmierkenntnisse",
+"link": "https://www.golem.de/news/anzeige-mit-ki-software-nachbauen-ohne-programmierkenntnisse-2612-216407.html",
+"text": "Reverse Engineering mit KI ermöglicht es, einzelne Softwarefunktionen ohne Programmierkenntnisse nachzubauen. Ein Online-Workshop zeigt die praktische Umsetzung. ( Golem Karrierewelt , Programmiersprachen )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216407&page=1&ts=1797488102",
+"source": "Golem",
+"topic": "Tech",
+"date": "2026-12-17T06:15:02+00:00",
+"sum": "Reverse Engineering mit KI ermöglicht es, einzelne Softwarefunktionen ohne Programmierkenntnisse nachzubauen. Ein Online-Workshop zeigt die praktische Umsetzung. ( Golem Karrierewelt , Programmiersprachen )"
+},
+{
+"id": "352a1bf58319",
+"title": "Wie sicher ist Österreichs Arzneimittelversorgung?",
+"link": "https://www.spektrum.de/podcast/wie-sicher-ist-oesterreichs-arzneimittelversorgung/2359211",
+"text": "Generika sichern die Versorgung mit leistbaren Medikamenten. Doch wie zuverlässig sind die Lieferketten, und wie unterscheiden sich Generika von Originalpräparaten? Zum 40-jährigen Bestehen von Genericon sprechen die Geschäftsführerinnen Dr. Katharina Neuwirth und Irene Stromer über Arzneimittelsicherheit, Lieferengpässe, den Preisdruck auf die Pharmaindustrie und die Zukunft der Medikamentenversorgung in Österreich. 🎙️",
+"img": "https://static.spektrum.de/fm/912/thumbnails/GettyImages-2273412250.jpg.8396076.jpg?f=1280x720",
+"source": "Spektrum",
+"topic": "Wissenschaft",
+"date": "2026-12-17T06:13:37+00:00",
+"sum": "Generika sichern die Versorgung mit leistbaren Medikamenten. Doch wie zuverlässig sind die Lieferketten, und wie unterscheiden sich Generika von Originalpräparaten? Zum 40-jährigen Bestehen von Genericon sprechen die Geschäftsführerinnen Dr. Katharina Neuwirth und Irene Stromer über Arzneimittelsicherheit, Lieferengpässe, den Preisdruck auf die Pharmaindustrie und die Zukunft der Medikamentenversorgung in Österreich. 🎙️"
+},
+{
+"id": "8df81fba1f00",
+"title": "David Hilbert und der Weihnachtsmann",
+"link": "https://www.spektrum.de/podcast/geschichten-aus-der-mathematik-david-hilbert-und-der-weihnachtsmann/2359205",
+"text": "David Hilbert hat die Mathematik verändert. Aber was hat er mit dem Weihnachtsmann zu tun? Eine neue Podcast-Folge von »Geschichten aus der Mathematik«. 🎙️",
+"img": "https://static.spektrum.de/fm/912/thumbnails/hilbert.jpg.2930057.jpg?f=1280x720",
+"source": "Spektrum",
+"topic": "Wissenschaft",
+"date": "2026-12-17T06:12:00+00:00",
+"sum": "David Hilbert hat die Mathematik verändert. Aber was hat er mit dem Weihnachtsmann zu tun? Eine neue Podcast-Folge von »Geschichten aus der Mathematik«. 🎙️"
+},
+{
+"id": "ee06daad7905",
+"title": "Eine Prise Advent: Geliebtes, gehasstes Rotkraut",
+"link": "https://www.spektrum.de/news/eine-prise-advent-geliebtes-gehasstes-rotkraut/2348401",
+"text": "Hinter dem 17. Türchen kommen nicht nur Rotkraut-Fans auf ihre Kosten. Wer sich nur schwer für die Beilage begeistern kann, findet hier eine alternative Verwendungsidee.",
+"img": "https://static.spektrum.de/fm/912/thumbnails/Adventskalender16zu9_17.jpg.8433901.jpg?f=1280x720",
+"source": "Spektrum",
+"topic": "Wissenschaft",
+"date": "2026-12-17T06:00:00+00:00",
+"sum": "Hinter dem 17. Türchen kommen nicht nur Rotkraut-Fans auf ihre Kosten. Wer sich nur schwer für die Beilage begeistern kann, findet hier eine alternative Verwendungsidee."
+},
+{
+"id": "b18a42a382ab",
+"title": "Skiferien in der Schweiz: Eine Woche in Zermatt kostet eine Familie mehr als dreimal so viel wie in Airolo",
+"link": "https://www.nzz.ch/finanzen/preise-schweizer-skigebiete-im-vergleich-grosse-unterschiede-wie-man-spart-ld.10094388",
+"text": "Die Preisunterschiede zwischen den Schweizer Skigebieten sind massiv. Im Vergleich mit dem Vorjahr steigen die Kosten für 2027 im Schnitt um 7 Prozent. Doch es gibt auch einige Sparmöglichkeiten.",
+"img": "https://img-msp-prod.nzz.ch/2026/12/16/23e8a79e-6e1a-458f-8277-03b60de9137b.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5469,5469,x1368,y0",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-17T06:00:00+00:00",
+"sum": "Die Preisunterschiede zwischen den Schweizer Skigebieten sind massiv. Im Vergleich mit dem Vorjahr steigen die Kosten für 2027 im Schnitt um 7 Prozent. Doch es gibt auch einige Sparmöglichkeiten."
+},
+{
+"id": "b0463c912d63",
+"title": "Viele würden ihren Job gern aus dem Ausland erledigen",
+"link": "https://www.heise.de/news/Viele-wuerden-ihren-Job-gern-aus-dem-Ausland-erledigen-11563830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Viele Arbeitnehmer wünschen sich, Arbeit und Urlaub miteinander zu verbinden – besonders im Winter. Doch viele Arbeitgeber gestatten das nicht.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T05:59:00+00:00",
+"sum": "Viele Arbeitnehmer wünschen sich, Arbeit und Urlaub miteinander zu verbinden – besonders im Winter. Doch viele Arbeitgeber gestatten das nicht."
+},
+{
+"id": "9316cff64662",
+"title": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
+"link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
+"text": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt. Welche Folgen hat das für den Arbeitsmarkt und für die Stadt? Von Jimmy Both und Lars Ohlinger.",
+"img": "https://images.tagesschau.de/image/88a8a702-57f8-49b7-a14a-3aa03cc9c4c6/AAABmnwvSxc/AAABnSSvrFg/16x9-big/ford-saarlouis-114.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T05:58:00+00:00",
+"sum": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt. Welche Folgen hat das für den Arbeitsmarkt und für die Stadt? Von Jimmy Both und Lars Ohlinger."
+},
+{
+"id": "5c71c7e6a5ca",
+"title": "Wenn Kinder Angehörige pflegen – «Mein Ziel ist, dass es andere Young Carers besser haben als ich»",
+"link": "https://www.srf.ch/sendungen/unterhaltungssendungen/wenn-kinder-angehoerige-pflegen-mein-ziel-ist-dass-es-andere-young-carers-besser-haben-als-ich",
+"text": "Natasha Hunziker pflegte mit 8 Jahren ihre kranke Mutter. Heute macht sie mit ihrem Verein auf Young Carers aufmerksam.",
+"img": "https://www.srf.ch/static/cms/images//320ws/915e03.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2026-12-17T05:57:27+00:00",
+"sum": "Natasha Hunziker pflegte mit 8 Jahren ihre kranke Mutter. Heute macht sie mit ihrem Verein auf Young Carers aufmerksam."
+},
+{
+"id": "6977c7c30c5e",
+"title": "Beschwerde im Sampling-Streit um Kraftwerk-Beat unzulässig",
+"link": "https://www.heise.de/news/Beschwerde-im-Sampling-Streit-um-Kraftwerk-Beat-unzulaessig-11563834.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Seit fast 30 Jahren wandert der Streit um ein Kraftwerk-Sample durch die Instanzen. Das Bundesverfassungsgericht setzt wohl den Schlusspunkt.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T05:53:00+00:00",
+"sum": "Seit fast 30 Jahren wandert der Streit um ein Kraftwerk-Sample durch die Instanzen. Das Bundesverfassungsgericht setzt wohl den Schlusspunkt."
+},
+{
+"id": "588c17487db5",
+"title": "Europäische Zentralbank – Spanier Hernández de Cos wird neuer EZB-Präsident",
+"link": "https://www.srf.ch/news/wirtschaft/europaeische-zentralbank-spanier-hernandez-de-cos-wird-neuer-ezb-praesident",
+"text": "Hernández de Cos folgt auf Christine Lagarde, die zum 7. Februar 2027 vorzeitig von ihrem Posten abtritt.",
+"img": "https://www.srf.ch/static/cms/images//320ws/d04d958.webp",
+"source": "SRF",
+"topic": "Wirtschaft",
+"date": "2026-12-17T05:47:26+00:00",
+"sum": "Hernández de Cos folgt auf Christine Lagarde, die zum 7. Februar 2027 vorzeitig von ihrem Posten abtritt."
+},
+{
+"id": "9bccc483f602",
+"title": "Epstein-Files – Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
+"link": "https://www.srf.ch/news/international/epstein-files-trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein",
+"text": "Der US-Präsident legt sein Veto gegen ein Gesetz zur Herausgabe weiterer Dokumente um Sexualstraftäter Epstein ein.",
+"img": "https://www.srf.ch/static/cms/images//320ws/082bec.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-17T05:38:47+00:00",
+"sum": "Der US-Präsident legt sein Veto gegen ein Gesetz zur Herausgabe weiterer Dokumente um Sexualstraftäter Epstein ein."
+},
+{
+"id": "13cec6b89aef",
+"title": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+"link": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+"text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
+"img": "https://images.tagesschau.de/image/a6ddbe4a-ce6d-4b63-ab4b-c5957fb5e1e0/AAABooLgfOs/AAABnSSvrFg/16x9-big/eu-gipfel-678.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T05:35:21+00:00",
+"sum": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro."
+},
+{
+"id": "39842ca069aa",
+"title": "Teslas Cybercab-Robotaxi verirrt sich in Fussgängerpromenade",
+"link": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Kurz nach dem Debüt der fahrerlosen Cybercabs in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T05:34:00+00:00",
+"sum": "Kurz nach dem Debüt der fahrerlosen Cybercabs in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand."
+},
+{
+"id": "99ef90b335c8",
+"title": "Kosten beim Eigenheim – Vorsicht beim Hauskauf: Die Tücken der Grundstückgewinnsteuer",
+"link": "https://www.srf.ch/news/schweiz/kosten-beim-eigenheim-vorsicht-beim-hauskauf-die-tuecken-der-grundstueckgewinnsteuer",
+"text": "Wer sein Haus oder seine Wohnung mit Gewinn verkauft, zahlt Steuern. Doch mitunter geht die Rechnung an den Käufer.",
+"img": "https://www.srf.ch/static/cms/images//320ws/c423d0.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2026-12-17T05:24:18+00:00",
+"sum": "Wer sein Haus oder seine Wohnung mit Gewinn verkauft, zahlt Steuern. Doch mitunter geht die Rechnung an den Käufer."
+},
+{
+"id": "79faf1f3f8c4",
+"title": "BEKB investiert 200 Millionen Franken in die IT und schafft über 100 Stellen",
+"link": "https://www.finews.ch/news/banken/75082-bekb-berner-kantonalbank-strategie-2030-armin-brun-anlagegeschaeft-it-investitionen-stellenaufbau",
+"text": "Die Berner Kantonalbank will ihre Abhängigkeit vom Zinsgeschäft reduzieren. Mit ihrer neuen Strategie 2030 setzt sich die Bank ambitionierte Rendite- und Effizienzziele. Gleichzeitig investiert sie massiv in Technologie und Personal.",
+"img": "https://www.finews.ch/images/news/2026/12/BEKB_Bundesplatz_.png",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-17T05:22:03+00:00",
+"sum": "Die Berner Kantonalbank will ihre Abhängigkeit vom Zinsgeschäft reduzieren. Mit ihrer neuen Strategie 2030 setzt sich die Bank ambitionierte Rendite- und Effizienzziele. Gleichzeitig investiert sie massiv in Technologie und Personal."
+},
+{
+"id": "7114df7321e3",
+"title": "Donnerstag: Milliardenstrafe für Google, Straffreiheit für Sicherheitsforscher",
+"link": "https://www.heise.de/news/Donnerstag-Milliardenstrafe-fuer-Google-Straffreiheit-fuer-Sicherheitsforscher-11563816.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Teurer KI-Zwang für Kinder + Forderung nach Computerstrafrechtsreform + Millionen-Diebstahl von Nvidia-Chips + EA und Scopely als Teil von Savvy + #heiseshow",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T05:15:00+00:00",
+"sum": "Teurer KI-Zwang für Kinder + Forderung nach Computerstrafrechtsreform + Millionen-Diebstahl von Nvidia-Chips + EA und Scopely als Teil von Savvy + #heiseshow"
+},
+{
+"id": "b86586d5939a",
+"title": "#heiseshow: Digitaler Führerschein, Bücherzerstörung und KI, Jahresrückblick",
+"link": "https://www.heise.de/news/heiseshow-Digitaler-Fuehrerschein-Buecherzerstoerung-und-KI-Jahresrueckblick-11563633.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "In der #heiseshow: Was taugt der digitale Führerschein, warum zerstört Meta Bücher für KI und was waren unsere persönlichen Highlights 2026?",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T05:11:00+00:00",
+"sum": "In der #heiseshow: Was taugt der digitale Führerschein, warum zerstört Meta Bücher für KI und was waren unsere persönlichen Highlights 2026?"
+},
+{
+"id": "adbdfa133ede",
+"title": "Missbrauch von Kassenleistungen: Teure Geschenke",
+"link": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
+"text": "Dubiose Firmen schicken Bettauflagen und andere Hilfsmittel an Pflegebedürftige - auf Kosten der Krankenkassen. Das Modell lädt ein zum Betrug. Nach Recherchen von NDR, WDR und SZ zahlen die Kassen dafür in diesem Jahr rund 720 Millionen Euro.",
+"img": "https://images.tagesschau.de/image/38f98ee4-c864-408b-8e61-e597a762775e/AAABon9QKtU/AAABnSSvrFg/16x9-big/pflege-zu-hause-102.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T05:00:47+00:00",
+"sum": "Dubiose Firmen schicken Bettauflagen und andere Hilfsmittel an Pflegebedürftige - auf Kosten der Krankenkassen. Das Modell lädt ein zum Betrug. Nach Recherchen von NDR, WDR und SZ zahlen die Kassen dafür in diesem Jahr rund 720 Millionen Euro."
+},
+{
+"id": "331535a363f7",
+"title": "Hells Angels und Neonazis: Verfassungsschutz warnt vor Bedrohungspotenzial",
+"link": "https://www.tagesschau.de/investigativ/monitor/organisierte-kriminalitaet-hells-angels-neonazis-100.html",
+"text": "Neonazis sind in Deutschland tief in die Strukturen der Hells Angels vorgedrungen. Monitor-Recherchen zeigen zudem: Die Verbindungen reichen bis in die Politik und das insbesondere in Sachsen-Anhalt, wo jetzt die AfD regiert.",
+"img": "https://images.tagesschau.de/image/d71cd827-906c-4976-9764-6dafeb33822a/AAABon9HJeQ/AAABnSSvrFg/16x9-big/hells-angels-128.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T05:00:38+00:00",
+"sum": "Neonazis sind in Deutschland tief in die Strukturen der Hells Angels vorgedrungen. Monitor-Recherchen zeigen zudem: Die Verbindungen reichen bis in die Politik und das insbesondere in Sachsen-Anhalt, wo jetzt die AfD regiert."
+},
+{
+"id": "d7b45acef557",
+"title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+"link": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+"text": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
+"img": "https://images.tagesschau.de/image/bc030d39-ed78-45bb-aade-90dffe954deb/AAABooJfdGc/AAABnSSvrFg/16x9-big/rwe-kraftwerk-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T05:00:28+00:00",
+"sum": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber."
+},
+{
+"id": "45c65858e9e9",
+"title": "Nachfolge von António Guterres – Die UNO droht führungslos ins neue Jahr zu taumeln",
+"link": "https://www.srf.ch/news/international/nachfolge-von-antonio-guterres-die-uno-droht-fuehrungslos-ins-neue-jahr-zu-taumeln",
+"text": "Die UNO ist in einer Führungskrise: Generalsekretär António Guterres tritt ab, eine Nachfolge ist nicht in Sicht.",
+"img": "https://www.srf.ch/static/cms/images//320ws/c76473.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-17T04:53:59+00:00",
+"sum": "Die UNO ist in einer Führungskrise: Generalsekretär António Guterres tritt ab, eine Nachfolge ist nicht in Sicht."
+},
+{
+"id": "e409ac086191",
+"title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+"link": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+"text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+"img": "https://images.tagesschau.de/image/23fbd9be-88e5-4908-8806-5b424da8e2e8/AAABooGahqQ/AAABnSSvrFg/16x9-big/ukraine-eu-128.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T04:41:32+00:00",
+"sum": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar."
+},
+{
+"id": "b96cb1cee0cc",
+"title": "Europas Antwort auf SpaceX? Ein finnisches Startup will den italienischen Raketenbauer Avio kaufen, aber Rom zögert",
+"link": "https://www.nzz.ch/wirtschaft/europas-antwort-auf-space-x-ein-finnisches-start-up-will-den-italienischen-raketenbauer-avio-kaufen-aber-rom-zoegert-ld.10093437",
+"text": "In der Regierung von Giorgia Meloni regt sich Widerstand gegen den Ausverkauf einer Schlüsseltechnologie. Doch ein stärkeres Engagement des Rüstungskonzerns Leonardo könnte den Weg für einen europäischen Champion ebnen.",
+"img": "https://img-msp-prod.nzz.ch/2026/12/16/757b9456-0280-45ba-a003-0b6e9b0b67c6.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4949,4949,x0,y823",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-17T04:30:00+00:00",
+"sum": "In der Regierung von Giorgia Meloni regt sich Widerstand gegen den Ausverkauf einer Schlüsseltechnologie. Doch ein stärkeres Engagement des Rüstungskonzerns Leonardo könnte den Weg für einen europäischen Champion ebnen."
+},
+{
+"id": "515b61e36622",
+"title": "INTERVIEW - «Die ganze Wirtschaftsgeschichte seit 1800 ist die Geschichte von zerstörten Arbeitsplätzen», sagt der Ökonom Hans-Joachim Voth",
+"link": "https://www.nzz.ch/wirtschaft/die-ganze-wirtschaftsgeschichte-seit-1800-ist-die-geschichte-von-zerstoerten-arbeitsplaetzen-sagt-der-oekonom-hans-joachim-voth-ld.10038359",
+"text": "Der KI-Boom wird oft mit der industriellen Revolution verglichen. Damals stürmten Arbeiter die Fabriken und zerstörten die Maschinen, die sie ersetzen sollten. Stehen wir jetzt vor ähnlichen Umwälzungen? Ein Wirtschaftshistoriker erklärt.",
+"img": "https://img-msp-prod.nzz.ch/2026/11/23/f3b7da85-e406-45eb-a04f-168a1ccdfbea.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4703,4703,x649,y0",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-17T04:30:00+00:00",
+"sum": "Der KI-Boom wird oft mit der industriellen Revolution verglichen. Damals stürmten Arbeiter die Fabriken und zerstörten die Maschinen, die sie ersetzen sollten. Stehen wir jetzt vor ähnlichen Umwälzungen? Ein Wirtschaftshistoriker erklärt."
+},
+{
+"id": "7b6ff0bfafe6",
+"title": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen",
+"link": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html",
+"text": "Die Bundesregierung hatte eine \"Migrationswende\" angekündigt. Nun soll auch künftig der Schutzstatus von syrischen Frauen und Familien überprüft werden - für Menschen, die teilweise seit mehr als zehn Jahren hier leben. Von I. Schayani und S. Govedarica.",
+"img": "https://images.tagesschau.de/image/86ef1982-8bdf-421a-876a-721382d186b1/AAABooIiTSQ/AAABnSSvrFg/16x9-big/bamf-240.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-17T04:05:54+00:00",
+"sum": "Die Bundesregierung hatte eine \"Migrationswende\" angekündigt. Nun soll auch künftig der Schutzstatus von syrischen Frauen und Familien überprüft werden - für Menschen, die teilweise seit mehr als zehn Jahren hier leben. Von I. Schayani und S. Govedarica."
+},
+{
+"id": "8c523dbad541",
+"title": "200-Millionen-Dollar-Diebstahl von Nvidia-Chips in Südkalifornien gestoppt",
+"link": "https://www.heise.de/news/200-Millionen-Dollar-Diebstahl-von-Nvidia-Chips-in-Suedkalifornien-gestoppt-11563806.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Zwei gestohlene Sattelzüge voller Nvidia-Chips wurden vor der illegalen Ausfuhr sichergestellt. Chip-Exportverbote sorgen für einen kriminellen Wachstumsmarkt.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-17T04:04:00+00:00",
+"sum": "Zwei gestohlene Sattelzüge voller Nvidia-Chips wurden vor der illegalen Ausfuhr sichergestellt. Chip-Exportverbote sorgen für einen kriminellen Wachstumsmarkt."
+},
+{
+"id": "732ecf05ad11",
+"title": "Ölindustrie in Schottland – Was die Energiewende für die Arbeiter von Aberdeen bedeutet",
+"link": "https://www.srf.ch/news/international/oelindustrie-in-schottland-was-die-energiewende-fuer-die-arbeiter-von-aberdeen-bedeutet",
 "text": "Jahrzehntelang brachten fossile Energien Jobs und Wohlstand nach Aberdeen. Die Stadt hadert mit der eigenen Zukunft.",
-"img": "https://www.srf.ch/static/cms/images//320ws/37b4e3.webp",
+"img": "https://www.srf.ch/static/cms/images//320ws/926a07.webp",
 "source": "SRF",
 "topic": "Welt",
 "date": "2026-12-17T01:16:20+00:00",
@@ -31,23 +700,23 @@
 "id": "bf5a315a0e69",
 "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
 "link": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
-"text": "Der Sicherheitsrat der Vereinten Nationen gilt in den grossen Konflikten als blockiert. Auch die Bestimmung eines Nachfolgers für das höchste Diplomatenamt der Welt will nicht gelingen.",
-"img": "https://images.tagesschau.de/image/fe83c0a6-6f83-4751-824f-8513ada7ca81/AAABooFFI1M/AAABnSSvrFg/16x9-big/un-generalsekretaer-120.jpg?width=1920",
+"text": "Der Sicherheitsrat der Vereinten Nationen gilt in den grossen Konflikten als blockiert. Auch auf die Nachfolge für den UN-Spitzenposten kann sich das Gremium weiterhin nicht einigen.",
+"img": "https://images.tagesschau.de/image/7e646128-3ceb-4bbc-980f-60e90d84db17/AAABooLkiAM/AAABnSSvrFg/16x9-big/guterres-374.jpg?width=1920",
 "source": "Tagesschau",
 "topic": "Welt",
 "date": "2026-12-17T00:12:23+00:00",
-"sum": "Der Sicherheitsrat der Vereinten Nationen gilt in den grossen Konflikten als blockiert. Auch die Bestimmung eines Nachfolgers für das höchste Diplomatenamt der Welt will nicht gelingen."
+"sum": "Der Sicherheitsrat der Vereinten Nationen gilt in den grossen Konflikten als blockiert. Auch auf die Nachfolge für den UN-Spitzenposten kann sich das Gremium weiterhin nicht einigen."
 },
 {
-"id": "d8b363e92507",
-"title": "National League am Mitwoch – Langnauer Festspiele in Davos – ZSC verliert erneut",
-"link": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mitwoch-langnauer-festspiele-in-davos-zsc-verliert-erneut",
-"text": "Die SCL Tigers feiern in Davos einen klaren 6:1-Sieg. Leader ZSC verliert in Genf, Biels neuer Trainer bleibt sieglos.",
+"id": "052bcd4bdcdd",
+"title": "National League am Mittwoch – Langnauer Festspiele in Davos – ZSC verliert erneut",
+"link": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mittwoch-langnauer-festspiele-in-davos-zsc-verliert-erneut",
+"text": "Die SCL Tigers feiern in Davos einen klaren 7:1-Sieg. Leader ZSC verliert in Genf, Biels neuer Trainer bleibt sieglos.",
 "img": "https://www.srf.ch/static/cms/images//320ws/93df5a.webp",
 "source": "SRF",
 "topic": "Sport",
 "date": "2026-12-16T23:34:54+00:00",
-"sum": "Die SCL Tigers feiern in Davos einen klaren 6:1-Sieg. Leader ZSC verliert in Genf, Biels neuer Trainer bleibt sieglos."
+"sum": "Die SCL Tigers feiern in Davos einen klaren 7:1-Sieg. Leader ZSC verliert in Genf, Biels neuer Trainer bleibt sieglos."
 },
 {
 "id": "dcc9bcd1057d",
@@ -56,20 +725,9 @@
 "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
 "img": "https://images.tagesschau.de/image/73caf244-5f2a-458f-9fd0-9be76a3603d5/AAABohxA2Y0/AAABnSSvrFg/16x9-big/de-cos-106.jpg?width=1920",
 "source": "Tagesschau",
-"topic": "Welt",
+"topic": "Wirtschaft",
 "date": "2026-12-16T23:29:23+00:00",
 "sum": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde."
-},
-{
-"id": "d237a13e4742",
-"title": "UN-Soldaten bei israelischem Beschuss getötet",
-"link": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-"text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor.",
-"img": "https://images.tagesschau.de/image/1c79ce08-0812-4b7b-803c-ede9632c2b57/AAABon_3pRU/AAABnSSvrFg/16x9-big/un-golanhoehen-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-16T23:08:28+00:00",
-"sum": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor."
 },
 {
 "id": "0d8e4fca93d7",
@@ -105,17 +763,6 @@
 "sum": "Die Genferinnen verlieren zum Abschluss der Ligaphase gegen Paris FC 0:1 und verpassen das europäische Überwintern."
 },
 {
-"id": "8c8a41b4c3da",
-"title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-"link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
-"text": "Der Vorschlag für die neue SPD-Führung steht: Nach Manuela Schwesig nominierten SPD-Präsidium und Vorstand auch Ex-Arbeitsminister Hubertus Heil einstimmig für die künftige Doppelspitze. Über die Neuaufstellung entscheidet ein Bundesparteitag Mitte Januar.",
-"img": "https://images.tagesschau.de/image/65b2e04b-e548-4d0e-b94d-9d957d9fa5e1/AAABon5cZMk/AAABnSSvrFg/16x9-big/schwesig-heil-102.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-16T21:37:14+00:00",
-"sum": "Der Vorschlag für die neue SPD-Führung steht: Nach Manuela Schwesig nominierten SPD-Präsidium und Vorstand auch Ex-Arbeitsminister Hubertus Heil einstimmig für die künftige Doppelspitze. Über die Neuaufstellung entscheidet ein Bundesparteitag Mitte Januar."
-},
-{
 "id": "5b30a6553b44",
 "title": "Kindern KI aufgezwungen: Google zahlt 1 Milliarde US-Dollar Strafe",
 "link": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -147,17 +794,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-16T20:32:23+00:00",
 "sum": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland."
-},
-{
-"id": "bca45b34365f",
-"title": "551. Spiel in der NLA – Dramatische Partie: Winkler neuer Rekordmann in der Handball-Liga",
-"link": "https://www.srf.ch/sport/mehr-sport/handball/551-spiel-in-der-nla-dramatische-partie-winkler-neuer-rekordmann-in-der-handball-liga",
-"text": "Wacker-Goalie Marc Winkler ist mit 551 neuer Liga-Rekordspieler. Im Spiel gegen Suhr-Aarau gibt's eine Punkteteilung.",
-"img": "https://www.srf.ch/static/cms/images//320ws/ea88f39.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-16T20:32:14+00:00",
-"sum": "Wacker-Goalie Marc Winkler ist mit 551 neuer Liga-Rekordspieler. Im Spiel gegen Suhr-Aarau gibt's eine Punkteteilung."
 },
 {
 "id": "6df2a728c52f",
@@ -215,39 +851,6 @@
 "sum": "Tech-Plattformen sollen aktiv Desinformation und die Verbreitung von illegalen Inhalten unterbinden müssen."
 },
 {
-"id": "77bb171a7a9e",
-"title": "Savvy Entertainment: Saudi-Arabien bringt EA und Savvy Games unter ein Dach",
-"link": "https://www.heise.de/news/Savvy-Entertainment-Saudi-Arabien-bringt-EA-und-Savvy-Games-unter-ein-Dach-11563716.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Der saudische Staatsfonds PIF will EA (Electronic Arts) und Savvy Games unter dem Namen Savvy Entertainment bündeln. Chef wird EA-CEO Andrew Wilson.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T19:29:00+00:00",
-"sum": "Der saudische Staatsfonds PIF will EA (Electronic Arts) und Savvy Games unter dem Namen Savvy Entertainment bündeln. Chef wird EA-CEO Andrew Wilson."
-},
-{
-"id": "62cbc4bf6bee",
-"title": "Weitere Sport-News – Halbfinalisten an der Handball-EM der Frauen bekannt",
-"link": "https://www.srf.ch/sport/mehr-sport/weitere-sport-news-halbfinalisten-an-der-handball-em-der-frauen-bekannt",
-"text": "Hier finden Sie die weiteren Sport-News des Tages in kompakter Form.",
-"img": "https://www.srf.ch/static/cms/images//320ws/f6282c.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-16T19:03:10+00:00",
-"sum": "Hier finden Sie die weiteren Sport-News des Tages in kompakter Form."
-},
-{
-"id": "429884237b1d",
-"title": "Top 10: Das beste Tablet im Test – Samsung Galaxy Tab S12 Ultra vor iPad Pro M5",
-"link": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-tablet-im-test-samsung-galaxy-tab-s12-ultra-vor-ipad-pro-m5/xdbnr3b?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Auf der Couch surfen, spielen, arbeiten oder Netflix schauen: Das gelingt perfekt mit einem Tablet. Wir zeigen die zehn besten Modelle mit Android und iPadOS.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T19:00:00+00:00",
-"sum": "Auf der Couch surfen, spielen, arbeiten oder Netflix schauen: Das gelingt perfekt mit einem Tablet. Wir zeigen die zehn besten Modelle mit Android und iPadOS."
-},
-{
 "id": "8b0a1b919cdb",
 "title": "Möglicher Totenkult: Warum Neandertaler ihre Toten zerlegten – und warum nicht",
 "link": "https://www.spektrum.de/news/neandertaler-zerlegten-ihre-toten-aber-anders-als-ihre-beute/2359241",
@@ -279,17 +882,6 @@
 "topic": "Sport",
 "date": "2026-12-16T18:39:34+00:00",
 "sum": "Das Spengler-Cup-Team Langnaus steht. Sportchef Pascal Müller erklärt, wie er die Ergänzungsspieler rekrutiert hat."
-},
-{
-"id": "e305aca39f10",
-"title": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-"link": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-"text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
-"img": "https://images.tagesschau.de/image/aa8372bc-f274-488a-b869-45822110a775/AAABm2_kr88/AAABnSSvrFg/16x9-big/putin-1432.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-16T18:37:22+00:00",
-"sum": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz."
 },
 {
 "id": "10ff0a4e5ff7",
@@ -325,17 +917,6 @@
 "sum": "Der amtierende Champions-League-Sieger schlägt den südafrikanischen Vertreter dank Toren von Torres und Ndjantou."
 },
 {
-"id": "8c09101c8c8e",
-"title": "FAQ: Grundlegende Fragen und Antworten zum digitalen Führerschein",
-"link": "https://www.heise.de/ratgeber/FAQ-Grundlegende-Fragen-und-Antworten-zum-digitalen-Fuehrerschein-11528137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Ausser dem Fahrzeugschein kann man nun auch den Führerschein in der i-Kfz-App speichern. Wir beantworten die wichtigsten Fragen aus Nutzersicht.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T17:57:00+00:00",
-"sum": "Ausser dem Fahrzeugschein kann man nun auch den Führerschein in der i-Kfz-App speichern. Wir beantworten die wichtigsten Fragen aus Nutzersicht."
-},
-{
 "id": "c8c2e437e42a",
 "title": "Anzeige: Dyson-Sauger nur noch heute reduziert, Alternative kostet befristet 133 Euro",
 "link": "https://www.golem.de/news/anzeige-dyson-sauger-nur-noch-heute-reduziert-alternative-kostet-befristet-133-euro-2612-216472.html",
@@ -367,50 +948,6 @@
 "topic": "Tech",
 "date": "2026-12-16T17:45:01+00:00",
 "sum": "Mit Microsoft Power Automate lassen sich wiederkehrende Aufgaben ohne Programmierung automatisieren. Ein zweitägiger Workshop vermittelt den Aufbau eigener Workflows. ( Golem Karrierewelt , Server-Applikationen )"
-},
-{
-"id": "a6b7f1dd56f1",
-"title": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
-"link": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
-"text": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka am Donnerstag mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Julia Borutta.",
-"img": "https://images.tagesschau.de/image/b7b8fe48-20f4-473b-9662-d5b0dcd1e7ce/AAABon_nhFc/AAABnSSvrFg/16x9-big/kolinka-gedenken-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-16T17:43:45+00:00",
-"sum": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka am Donnerstag mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Julia Borutta."
-},
-{
-"id": "6eaa588ae0ff",
-"title": "Angst vor KI-Katastrophen: Vier US-Bundesstaaten verklagen KI-Konzerne",
-"link": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Vier US-Bundesstaaten wollen per Klage einen Entwicklungsstopp riskanter KI erwirken. Sie führen die Warnungen der KI-Chefs gegen deren Unternehmen ins Feld.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T17:30:00+00:00",
-"sum": "Vier US-Bundesstaaten wollen per Klage einen Entwicklungsstopp riskanter KI erwirken. Sie führen die Warnungen der KI-Chefs gegen deren Unternehmen ins Feld."
-},
-{
-"id": "030c0bb4b9db",
-"title": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
-"link": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html",
-"text": "Nach wie vor sind die Aufnahmeprogramme für gefährdete Menschen aus Afghanistan nicht abgeschlossen. Nun durften weitere vier Familien und eine Frau nach Deutschland einreisen. Mehrere Hundert warten weiterhin. Von Claudia Kornmeier.",
-"img": "https://images.tagesschau.de/image/6690a37e-04e4-4931-b9da-cbf149ffc51a/AAABon-wUOY/AAABnSSvrFg/16x9-big/familien-afghanistan-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-16T17:25:32+00:00",
-"sum": "Nach wie vor sind die Aufnahmeprogramme für gefährdete Menschen aus Afghanistan nicht abgeschlossen. Nun durften weitere vier Familien und eine Frau nach Deutschland einreisen. Mehrere Hundert warten weiterhin. Von Claudia Kornmeier."
-},
-{
-"id": "27fa04846379",
-"title": "Marktbericht: Wo bleibt die Weihnachtsrally?",
-"link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
-"text": "Zins- und KI-Sorgen drücken weiter auf die Stimmung am Aktienmarkt. Eine Weihnachtsrally ist damit weiter nicht in Sicht. Der DAX fiel vor dem morgigen Zinsentscheid der EZB weiter zurück.",
-"img": "https://images.tagesschau.de/image/df6d3e71-6d86-4884-8ec5-0ec4f74037bd/AAABkgoDi6I/AAABnSSvrFg/16x9-big/boersenhaendler-frankfurter-boerse-103.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-16T17:15:11+00:00",
-"sum": "Zins- und KI-Sorgen drücken weiter auf die Stimmung am Aktienmarkt. Eine Weihnachtsrally ist damit weiter nicht in Sicht. Der DAX fiel vor dem morgigen Zinsentscheid der EZB weiter zurück."
 },
 {
 "id": "69f5eb772342",
@@ -479,17 +1016,6 @@
 "sum": "Hier finden Sie die wichtigsten Ski-Kurzmeldungen des Tages."
 },
 {
-"id": "1a4c181f8802",
-"title": "Verbreitung und Risiken von ECC mit 256 Bit",
-"link": "https://www.heise.de/news/Verbreitung-und-Risiken-von-ECC-mit-256-Bit-11556180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Das Vertrauen in die enorm verbreitete elliptische Kurve P-256 schwindet rasant, wie auch allgemein in Kryptosysteme dieser Art – eine Bestandsaufnahme.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T16:55:00+00:00",
-"sum": "Das Vertrauen in die enorm verbreitete elliptische Kurve P-256 schwindet rasant, wie auch allgemein in Kryptosysteme dieser Art – eine Bestandsaufnahme."
-},
-{
 "id": "76140d8b110a",
 "title": "Hochansteckende Krankheit – Masern-Alarm in Basel: Spitalbesucher gesucht",
 "link": "https://www.srf.ch/news/schweiz/hochansteckende-krankheit-masern-alarm-in-basel-spitalbesucher-gesucht",
@@ -523,28 +1049,6 @@
 "sum": "Das kabellose Mikrofon DJI Mic Mini mit zwei Sendern und einem Empfänger gibt es mit Ladeschale zum Aktionspreis bei Amazon. ( Technik/Hardware , DJI )"
 },
 {
-"id": "c26d807bb6a4",
-"title": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
-"link": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
-"text": "Er war schon Generalsekretär und Vize-Fraktionschef der SPD - jetzt soll Hubertus Heil neben Manuela Schwesig an die Parteispitze rücken. Wofür steht der Mann, der seit 1988 Mitglied der SPD ist? Von Georg Schwarte.",
-"img": "https://images.tagesschau.de/image/212db7e9-67b1-4a84-8f1b-364d725947d6/AAABon9D64o/AAABnSSvrFg/16x9-big/heil-248.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-16T16:31:34+00:00",
-"sum": "Er war schon Generalsekretär und Vize-Fraktionschef der SPD - jetzt soll Hubertus Heil neben Manuela Schwesig an die Parteispitze rücken. Wofür steht der Mann, der seit 1988 Mitglied der SPD ist? Von Georg Schwarte."
-},
-{
-"id": "7fa96cb2d2a4",
-"title": "heise+ | Wie Mehrfamilienhäuser mit Glasfaser ausgestattet werden sollen",
-"link": "https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-"text": "Die Glasfaser zieht zunehmend in ganze Wohnblöcke ein. Damit rückt die DSL-Abschaltung immer näher – und die des TV-Kabels gleich mit.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T16:30:00+00:00",
-"sum": "Die Glasfaser zieht zunehmend in ganze Wohnblöcke ein. Damit rückt die DSL-Abschaltung immer näher – und die des TV-Kabels gleich mit."
-},
-{
 "id": "2d281fd30a07",
 "title": "Saudi-Arabien: Electronic Arts soll in Savvy Entertainment aufgehen",
 "link": "https://www.golem.de/news/saudi-arabien-electronic-arts-soll-in-savvy-entertainment-aufgehen-2612-216466.html",
@@ -554,39 +1058,6 @@
 "topic": "Tech",
 "date": "2026-12-16T16:21:01+00:00",
 "sum": "Saudi-Arabiens Staatsfonds PIF bündelt seine Spielefirmen. Neben EA gehört auch der in Köln gegründete E-Sport-Veranstalter ESL dazu. ( Electronic Arts , Spiele )"
-},
-{
-"id": "aaa73d0775ad",
-"title": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
-"link": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T16:13:00+00:00",
-"sum": "Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht."
-},
-{
-"id": "94bf686ccb0e",
-"title": "Ubiquiti stellt UniFi Remote vor",
-"link": "https://www.heise.de/news/Ubiquiti-stellt-UniFi-Remote-vor-11563528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Ubiquiti erweitert den UniFi Site Manager um Remote Desktop für PCs und Macs. Eine neue KVM-Box erlaubt den Zugriff bis ins BIOS.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T16:12:00+00:00",
-"sum": "Ubiquiti erweitert den UniFi Site Manager um Remote Desktop für PCs und Macs. Eine neue KVM-Box erlaubt den Zugriff bis ins BIOS."
-},
-{
-"id": "064a947e5988",
-"title": "i-Kfz-App: Schon 150.000 digitale Führerscheine",
-"link": "https://www.heise.de/news/i-Kfz-App-Schon-150-000-digitale-Fuehrerscheine-11563547.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "150.000 Führerscheine haben Bundesbürger schon in die i-Kfz-App gefüttert – ganz zur Freude der verantwortlichen Minister. Fragen bleiben dennoch offen.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T16:08:00+00:00",
-"sum": "150.000 Führerscheine haben Bundesbürger schon in die i-Kfz-App gefüttert – ganz zur Freude der verantwortlichen Minister. Fragen bleiben dennoch offen."
 },
 {
 "id": "b5861319ede8",
@@ -600,17 +1071,6 @@
 "sum": "Jahrelang wurde verhandelt, im Januar gab es die Einigung, nun steht die Unterschrift auf dem Papier: Die EU und Indien unterzeichneten ein Freihandelsabkommen. Was regelt es? Und wie eng sind die gegenseitigen Handelsbeziehungen bislang?"
 },
 {
-"id": "6f2e3d5c0c73",
-"title": "Sachsen-Anhalt: Landtag bringt Kündigung von Medienstaatsverträgen auf den Weg",
-"link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html",
-"text": "Der Landtag in Sachsen-Anhalt hat grünes Licht für einen ersten Antrag zur Kündigung der Medienstaatsverträge gegeben. 43 der 82 anwesenden Abgeordneten stimmten für die Vorlage der regierenden AfD, 39 dagegen.",
-"img": "https://images.tagesschau.de/image/254bd01c-de4a-4708-8d3b-269d34309a37/AAABon9im84/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-408.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-16T16:04:23+00:00",
-"sum": "Der Landtag in Sachsen-Anhalt hat grünes Licht für einen ersten Antrag zur Kündigung der Medienstaatsverträge gegeben. 43 der 82 anwesenden Abgeordneten stimmten für die Vorlage der regierenden AfD, 39 dagegen."
-},
-{
 "id": "2d211f8bd6b9",
 "title": "Superheat I2C: Startup stellt GPU-beheizten Wasserboiler vor",
 "link": "https://www.golem.de/news/superheat-i2c-startup-stellt-gpu-beheizten-wasserboiler-vor-2612-216469.html",
@@ -620,28 +1080,6 @@
 "topic": "Tech",
 "date": "2026-12-16T16:04:01+00:00",
 "sum": "Der Boiler soll mit der Abwärme von KI-Inferenz Wasser erhitzen. Die Ankündigung wirft allerdings einige Fragen auf, und Kunden könnten draufzahlen. ( KI , Computer )"
-},
-{
-"id": "ba1821b8e289",
-"title": "Datenabfluss bei Abrechnungsdienstleister im Gesundheitswesen",
-"link": "https://www.heise.de/news/Datenabfluss-bei-Abrechnungsdienstleister-im-Gesundheitswesen-11560623.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Mehrere Unternehmen der Dr.-Güldener-Gruppe melden den Abfluss von Patientendaten. Bankdaten sind nach aktuellem Stand nicht betroffen.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T16:04:00+00:00",
-"sum": "Mehrere Unternehmen der Dr.-Güldener-Gruppe melden den Abfluss von Patientendaten. Bankdaten sind nach aktuellem Stand nicht betroffen."
-},
-{
-"id": "0cf2ea2aad6b",
-"title": "Es fehlt weiterhin an Geld – Eine Schwimm-EM in Basel wird immer unrealistischer",
-"link": "https://www.srf.ch/sport/mehr-sport/schwimmen/es-fehlt-weiterhin-an-geld-eine-schwimm-em-in-basel-wird-immer-unrealistischer-1",
-"text": "Es hätte der erste Schwimm-Grossanlass in der Schweiz werden sollen. Aus der Kurzbahn-EM 2027 wird aber wohl nichts.",
-"img": "https://www.srf.ch/static/cms/images//320ws/e1afee3.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-16T16:01:35+00:00",
-"sum": "Es hätte der erste Schwimm-Grossanlass in der Schweiz werden sollen. Aus der Kurzbahn-EM 2027 wird aber wohl nichts."
 },
 {
 "id": "4753f2bc4e1d",
@@ -688,28 +1126,6 @@
 "sum": "Ob die Kündigung der Rundfunkstaatsverträge so einfach geht, ist noch unklar und die Experten sind sich uneins darüber."
 },
 {
-"id": "9c020f0b3bcc",
-"title": "Anzeige: Multifunktionsdrucker von Canon für nur 37,81 Euro bei Amazon",
-"link": "https://www.golem.de/news/anzeige-multifunktionsdrucker-von-canon-fuer-nur-37-81-euro-bei-amazon-2612-216468.html",
-"text": "Der Multifunktionsdrucker Canon Pixma TS4150I mit WLAN, Apple Airprint und automatischem Duplexdruck ist bei Amazon reduziert. ( Drucker , Canon )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216468&page=1&ts=1797435781",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-16T15:43:01+00:00",
-"sum": "Der Multifunktionsdrucker Canon Pixma TS4150I mit WLAN, Apple Airprint und automatischem Duplexdruck ist bei Amazon reduziert. ( Drucker , Canon )"
-},
-{
-"id": "5993cd600874",
-"title": "Sachsen-Anhalt: AfD und BSW beschliessen Kündigungsvorhaben der Medienstaatverträge",
-"link": "https://www.golem.de/news/sachsen-anhalt-afd-und-bsw-beschliessen-kuendigungsvorhaben-der-medienstaatvertraege-2612-216467.html",
-"text": "Ein deutlich kleinerer \"Grundfunk\" statt ARD, ZDF und Deutschlandradio: Die Kritik an den Umbauplänen der AfD in Sachsen-Anhalt ist gross. ( Fernsehen , Politik )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216467&page=1&ts=1797435182",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-16T15:33:02+00:00",
-"sum": "Ein deutlich kleinerer \"Grundfunk\" statt ARD, ZDF und Deutschlandradio: Die Kritik an den Umbauplänen der AfD in Sachsen-Anhalt ist gross. ( Fernsehen , Politik )"
-},
-{
 "id": "863af157a606",
 "title": "EU und Indien unterzeichnen Freihandelsabkommen",
 "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
@@ -719,28 +1135,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-16T15:27:13+00:00",
 "sum": "Die EU und Indien haben das Abkommen für die grösste Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faisst."
-},
-{
-"id": "71cd7caa476c",
-"title": "Anzeige: Xbox-Wireless-Controller in Carbon Black jetzt unter 50 Euro bei Amazon",
-"link": "https://www.golem.de/news/anzeige-xbox-wireless-controller-in-carbon-black-jetzt-unter-50-euro-bei-amazon-2612-216465.html",
-"text": "Der Xbox-Wireless-Controller läuft an PC, Smartphone und Konsole, hält bis zu 40 Stunden mit AA-Zellen und ist wieder im Angebot. ( Technik/Hardware , Spielekonsole )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216465&page=1&ts=1797433682",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-16T15:08:02+00:00",
-"sum": "Der Xbox-Wireless-Controller läuft an PC, Smartphone und Konsole, hält bis zu 40 Stunden mit AA-Zellen und ist wieder im Angebot. ( Technik/Hardware , Spielekonsole )"
-},
-{
-"id": "6eaadece68de",
-"title": "Bosgame M5 im Test: Potenter Mini-PC für lokale KI mit 128 GB RAM für 3000 Euro",
-"link": "https://www.heise.de/bestenlisten/testbericht/bosgame-m5-im-test-potenter-mini-pc-fuer-lokale-ki-mit-128-gb-ram-fuer-3000-euro/m4szpdc?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Ryzen AI Max+ 395, 128 GB RAM und eine starke Radeon-iGPU: Der Workstation-Mini-PC Bosgame M5 bringt grosse KI-Modelle lokal auf den Schreibtisch.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T15:00:00+00:00",
-"sum": "Ryzen AI Max+ 395, 128 GB RAM und eine starke Radeon-iGPU: Der Workstation-Mini-PC Bosgame M5 bringt grosse KI-Modelle lokal auf den Schreibtisch."
 },
 {
 "id": "346eafbba454",
@@ -765,39 +1159,6 @@
 "sum": "Können Lerneffekte und Standardisierungen die Kosten neuer Reaktoren massgeblich senken? Die Meinungen sind geteilt."
 },
 {
-"id": "96f89f1414cd",
-"title": "KI-Desaster: Prepper rüsten sich für Ausfälle",
-"link": "https://www.heise.de/news/KI-Desaster-Prepper-ruesten-sich-fuer-Ausfaelle-11560059.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Die Sorge vor KI-Schäden und Cyberangriffen auf kritische Infrastrukturen treibt Behörden und Tech-Prepper um. Londons KI-Minister rät zum Backup-Bankkonto.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T14:57:00+00:00",
-"sum": "Die Sorge vor KI-Schäden und Cyberangriffen auf kritische Infrastrukturen treibt Behörden und Tech-Prepper um. Londons KI-Minister rät zum Backup-Bankkonto."
-},
-{
-"id": "afeab3dc25cc",
-"title": "Goldbarren und Rolex für Trump – Zollstreit mit den USA: Kommission stellt Mängel fest",
-"link": "https://www.srf.ch/news/schweiz/goldbarren-und-rolex-fuer-trump-zollstreit-mit-den-usa-kommission-stellt-maengel-fest",
-"text": "Die Kommission kritisiert etwa, dass Schweizer Wirtschaftsvertreter Zugang zu vertraulichen Informationen erhielten.",
-"img": "https://www.srf.ch/static/cms/images//320ws/75a451.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-16T14:52:06+00:00",
-"sum": "Die Kommission kritisiert etwa, dass Schweizer Wirtschaftsvertreter Zugang zu vertraulichen Informationen erhielten."
-},
-{
-"id": "e750760d5098",
-"title": "Europäische Raumfahrt: Zehn Milliarden Euro für europäische Raumkapseln",
-"link": "https://www.golem.de/news/europaeische-raumfahrt-zehn-milliarden-euro-fuer-europaeische-raumkapseln-2612-216464.html",
-"text": "Die Mitglieder der Esa beschliessen, selbst Astronauten in den Orbit befördern zu wollen. Das wird aber noch dauern. ( ESA , Nasa )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216464&page=1&ts=1797432542",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-16T14:49:02+00:00",
-"sum": "Die Mitglieder der Esa beschliessen, selbst Astronauten in den Orbit befördern zu wollen. Das wird aber noch dauern. ( ESA , Nasa )"
-},
-{
 "id": "4c763e9553c8",
 "title": "E-Trottinett, Velo und Auto – Wer berauscht fährt, zahlt am Ende selbst",
 "link": "https://www.srf.ch/news/schweiz/e-trottinett-velo-und-auto-wer-berauscht-faehrt-zahlt-am-ende-selbst",
@@ -809,81 +1170,15 @@
 "sum": "Ob am Steuer oder auf dem Beifahrersitz: Fahren im Rausch hat juristische und finanzielle Folgen. Die BFU gibt Auskunft."
 },
 {
-"id": "59f95aa7e858",
-"title": "Legoland: Europas Dienste greifen Russland digital an",
-"link": "https://www.golem.de/news/legoland-europas-dienste-greifen-russland-digital-an-2612-216463.html",
-"text": "Europäische Geheimdienste unterstützen die Ukraine offenbar weit umfangreicher als bislang bekannt. Unter dem Codenamen Legoland soll es auch um Sabotage gehen. ( Geheimdienste , Cyberwar )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216463&page=1&ts=1797431522",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-16T14:32:02+00:00",
-"sum": "Europäische Geheimdienste unterstützen die Ukraine offenbar weit umfangreicher als bislang bekannt. Unter dem Codenamen Legoland soll es auch um Sabotage gehen. ( Geheimdienste , Cyberwar )"
-},
-{
-"id": "aa4699f34a01",
-"title": "Anzeige: Ankers beliebtes 70-Watt-Ladegerät mit Klappstecker bei Amazon im Angebot",
-"link": "https://www.golem.de/news/anzeige-ankers-beliebtes-70-watt-ladegeraet-mit-klappstecker-bei-amazon-im-angebot-2612-216459.html",
-"text": "Es ist ideal für Reisen und lädt schnell bis zu drei Geräte: Das kompakte Klappstecker-Ladegerät von Anker gibt es bei Amazon im Angebot. ( Anker , Amazon )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216459&page=1&ts=1797430562",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-16T14:16:02+00:00",
-"sum": "Es ist ideal für Reisen und lädt schnell bis zu drei Geräte: Das kompakte Klappstecker-Ladegerät von Anker gibt es bei Amazon im Angebot. ( Anker , Amazon )"
-},
-{
-"id": "4d17b90c67b2",
-"title": "Northvolt-Pleite: Lyten will erst ein Rechenzentrum in Heide bauen",
-"link": "https://www.golem.de/news/northvolt-pleite-lyten-will-erst-ein-rechenzentrum-in-heide-bauen-2612-216461.html",
-"text": "Nach dem Aus für Northvolt soll Lyten die Baustelle bei Heide übernehmen. Vor Ort ist zunächst ein Rechenzentrum geplant - doch die Gemeinden erwarten mehr. ( Wirtschaft , Rechenzentrum )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216461&page=1&ts=1797430441",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-16T14:14:01+00:00",
-"sum": "Nach dem Aus für Northvolt soll Lyten die Baustelle bei Heide übernehmen. Vor Ort ist zunächst ein Rechenzentrum geplant - doch die Gemeinden erwarten mehr. ( Wirtschaft , Rechenzentrum )"
-},
-{
 "id": "cc40c88fc920",
 "title": "Wohnungswirtschaft begrüsst Pläne gegen Vergesellschaftungen",
 "link": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
 "text": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüsst die Pläne - und drängt auf schnelle Umsetzung.",
 "img": "https://images.tagesschau.de/image/d10d2f2d-44a7-40fb-ad08-e3d5dadd79a9/AAABlgYNlFU/AAABnSSvrFg/16x9-big/haeuser-berlin-101.jpg?width=1920",
 "source": "Tagesschau",
-"topic": "Welt",
+"topic": "Wirtschaft",
 "date": "2026-12-16T14:02:51+00:00",
 "sum": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüsst die Pläne - und drängt auf schnelle Umsetzung."
-},
-{
-"id": "1382eab0380d",
-"title": "heise+ | Datenprodukte für agentische Analysen: Formal richtig, fachlich falsch",
-"link": "https://www.heise.de/hintergrund/Datenprodukte-fuer-agentische-Analysen-Formal-richtig-fachlich-falsch-11559572.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-"text": "Agenten liefern bei Datenanalysen oft plausible, aber fachlich falsche Antworten. Eine zertifizierte Semantikschicht mit Kontrollpunkt kann das verhindern.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-16T14:00:00+00:00",
-"sum": "Agenten liefern bei Datenanalysen oft plausible, aber fachlich falsche Antworten. Eine zertifizierte Semantikschicht mit Kontrollpunkt kann das verhindern."
-},
-{
-"id": "0f071d034685",
-"title": "Ukraine und Russland setzen Gefangenenaustausch fort",
-"link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
-"text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang grösste Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
-"img": "https://images.tagesschau.de/image/bc86fc63-6c3d-4ae7-8ce3-cbeeedd06302/AAABon8kye4/AAABnSSvrFg/16x9-big/ukraine-russland-gefangenenaustausch-132.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-16T13:57:27+00:00",
-"sum": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang grösste Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden."
-},
-{
-"id": "0494c7ee1dbb",
-"title": "Anzeige: iPhone 18 Pro und Apple Watch Ultra 4 im Tarif ohne Datenlimit bei o2 sichern",
-"link": "https://www.golem.de/news/anzeige-iphone-18-pro-und-apple-watch-ultra-4-im-tarif-ohne-datenlimit-bei-o2-sichern-2612-216460.html",
-"text": "Volle Apple-Power und ein Tarif quasi ohne Datenbegrenzung: Bei o2 können sich Interessenten jetzt selbst ein Weihnachtsgeschenk machen. ( O2 , Apple )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216460&page=1&ts=1797429421",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-16T13:57:01+00:00",
-"sum": "Volle Apple-Power und ein Tarif quasi ohne Datenbegrenzung: Bei o2 können sich Interessenten jetzt selbst ein Weihnachtsgeschenk machen. ( O2 , Apple )"
 },
 {
 "id": "16f7b53177d1",
@@ -895,17 +1190,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-16T13:52:45+00:00",
 "sum": "Wer sind diese Geschäftsleute und wie viel Einfluss hatten sie?"
-},
-{
-"id": "ad9a016d4219",
-"title": "Kernfusion: Rätsel der Plasmastabilisierung in Fusionsreaktoren gelöst",
-"link": "https://www.golem.de/news/kernfusion-raetsel-der-plasmastabilisierung-in-fusionsreaktoren-geloest-2612-216458.html",
-"text": "Experimente zur Energieerzeugung in Fusionskraftwerken lieferten teils paradoxe Ergebnisse. Die Erklärung könnte die praktische Nutzung ermöglichen. ( Kernfusion , Supercomputer )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216458&page=1&ts=1797428762",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-16T13:46:02+00:00",
-"sum": "Experimente zur Energieerzeugung in Fusionskraftwerken lieferten teils paradoxe Ergebnisse. Die Erklärung könnte die praktische Nutzung ermöglichen. ( Kernfusion , Supercomputer )"
 },
 {
 "id": "9cdbaa9cb519",
@@ -930,35 +1214,13 @@
 "sum": "Das Bundesgericht hat zuletzt mehr mit sich selbst Schlagzeilen gemacht als mit Leiturteilen. Bundesbern hat genug."
 },
 {
-"id": "7c47be2815c9",
-"title": "Reiche verstärkt Gasvorsorge für den Winter",
-"link": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html",
-"text": "Die Gasspeicher sind derzeit vergleichsweise wenig gefüllt. Wirtschaftsministerin Reiche will die Gasversorgung mit Blick auf den Winter nun zusätzlich absichern. Es gebe aber keinen Grund zur Sorge, sagte die CDU-Politikerin.",
-"img": "https://images.tagesschau.de/image/84b2782d-3ce0-41d3-b8fe-89aee6ccf69b/AAABon7PT7I/AAABnSSvrFg/16x9-big/reiche-260.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Wirtschaft",
-"date": "2026-12-16T13:16:05+00:00",
-"sum": "Die Gasspeicher sind derzeit vergleichsweise wenig gefüllt. Wirtschaftsministerin Reiche will die Gasversorgung mit Blick auf den Winter nun zusätzlich absichern. Es gebe aber keinen Grund zur Sorge, sagte die CDU-Politikerin."
-},
-{
-"id": "2a3b72fe5611",
-"title": "News aus dem Skisport – Monney wieder bester Schweizer – auch Odermatt schnell",
-"link": "https://www.srf.ch/sport/mehr-sport/wintersport/news-aus-dem-skisport-monney-wieder-bester-schweizer-auch-odermatt-schnell",
-"text": "Hier finden Sie die wichtigsten Ski-Kurzmeldungen des Tages.",
-"img": "https://www.srf.ch/static/cms/images//320ws/877a06.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-16T13:07:34+00:00",
-"sum": "Hier finden Sie die wichtigsten Ski-Kurzmeldungen des Tages."
-},
-{
 "id": "e11dc9ae598a",
 "title": "Marktbericht: EZB vor weiterer Zinserhöhung",
 "link": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
 "text": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung.",
 "img": "https://images.tagesschau.de/image/a6552e39-faba-4ed3-9dc2-ac5cf71506f1/AAABon5OCII/AAABnSSvrFg/16x9-big/ezb-524.jpg?width=1920",
 "source": "Tagesschau",
-"topic": "Welt",
+"topic": "Wirtschaft",
 "date": "2026-12-16T13:04:58+00:00",
 "sum": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung."
 },
@@ -991,53 +1253,20 @@
 "text": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst.",
 "img": "https://images.tagesschau.de/image/10a8302b-2022-4942-8be3-df30cd84c9ac/AAABon52sWQ/AAABnSSvrFg/16x9-big/rentner-324.jpg?width=1920",
 "source": "Tagesschau",
-"topic": "Welt",
+"topic": "Wirtschaft",
 "date": "2026-12-16T12:21:52+00:00",
 "sum": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst."
 },
 {
-"id": "4fff0f6c49c9",
-"title": "Verschärfungen im Asylwesen – Ständerat sagt Nein zur SVP-Grenzschutzinitiative",
-"link": "https://www.srf.ch/news/schweiz/verschaerfungen-im-asylwesen-staenderat-sagt-nein-zur-svp-grenzschutzinitiative",
-"text": "Die kleine Kammer folgt mit grosser Mehrheit der Empfehlung des Bundesrates und will auch keinen Gegenvorschlag.",
-"img": "https://www.srf.ch/static/cms/images//320ws/2e7401.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-16T12:19:30+00:00",
-"sum": "Die kleine Kammer folgt mit grosser Mehrheit der Empfehlung des Bundesrates und will auch keinen Gegenvorschlag."
-},
-{
-"id": "b922b5e82929",
-"title": "Grossbritannien: BBC soll nach deutschem Vorbild finanziert werden",
-"link": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
-"text": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
-"img": "https://images.tagesschau.de/image/2eca1993-e003-4f59-926c-735fcf2e8679/AAABon5wjHk/AAABnSSvrFg/16x9-big/bbc-gebaeude-100.jpg?width=1920",
-"source": "Tagesschau",
+"id": "faab5b6eb449",
+"title": "US-Investmentbank gibt Zürich den Vorzug vor London",
+"link": "https://www.finews.ch/news/banken/75073-investmentbank-vermoegensverwalterin-oppenheimer-zuerich-europaeisches-privatkundengeschaeft-finma-bewilligung",
+"text": "Die New Yorker Investmentbank und Vermögensverwalterin Oppenheimer baut in Zürich ihr europäisches Privatkundengeschäft auf. Der US-Finanzkonzern hat von der Finma die entsprechende Bewilligung erhalten. Eine eigene Gesellschaft kümmert sich künftig um amerikanische Kunden.",
+"img": "https://www.finews.ch/images/news/2026/12/op.jpg",
+"source": "finews",
 "topic": "Wirtschaft",
-"date": "2026-12-16T11:59:54+00:00",
-"sum": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen."
-},
-{
-"id": "ee159696e0dd",
-"title": "Riverside Festival Aarburg AG – Zu gross: Aarburg verbannt drei beliebte Openair-Festivals",
-"link": "https://www.srf.ch/news/schweiz/riverside-festival-aarburg-ag-zu-gross-aarburg-verbannt-drei-beliebte-openair-festivals",
-"text": "Die Veranstaltungsdichte im Aargauer Dorf sei zu gross, sagt der Stadtrat und sagt bekannten Anlässen ab.",
-"img": "https://www.srf.ch/static/cms/images//320ws/81f770.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-16T11:27:28+00:00",
-"sum": "Die Veranstaltungsdichte im Aargauer Dorf sei zu gross, sagt der Stadtrat und sagt bekannten Anlässen ab."
-},
-{
-"id": "b875e9e77b26",
-"title": "Gender Pay Gap 2026 leicht verringert",
-"link": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html",
-"text": "Die sogenannte Gender Pay Gap ist 2026 etwas kleiner geworden. Im unteren Lohnsegment ist der Abstand gering, während bei den Spitzenposten Frauen im Schnitt deutlich weniger verdienen als Männer.",
-"img": "https://images.tagesschau.de/image/69d2f50e-03a0-4dd7-a3c6-256ced5553ec/AAABldovaj8/AAABnSSvrFg/16x9-big/frauen-fuehrungskraefte-108.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Wirtschaft",
-"date": "2026-12-16T11:05:05+00:00",
-"sum": "Die sogenannte Gender Pay Gap ist 2026 etwas kleiner geworden. Im unteren Lohnsegment ist der Abstand gering, während bei den Spitzenposten Frauen im Schnitt deutlich weniger verdienen als Männer."
+"date": "2026-12-16T11:25:52+00:00",
+"sum": "Die New Yorker Investmentbank und Vermögensverwalterin Oppenheimer baut in Zürich ihr europäisches Privatkundengeschäft auf. Der US-Finanzkonzern hat von der Finma die entsprechende Bewilligung erhalten. Eine eigene Gesellschaft kümmert sich künftig um amerikanische Kunden."
 },
 {
 "id": "49725cfedb6a",
@@ -1051,6 +1280,17 @@
 "sum": "Was wäre, wenn Frauen ihre Hormone so einfach messen könnten wie den Puls? Neue Sensoren sollen die Dynamik der Botenstoffe entschlüsseln – und die Medizin grundlegend verändern."
 },
 {
+"id": "2c94fdc147a3",
+"title": "Patrimonium startet mit «Hypotheken Schweiz»",
+"link": "https://www.finews.ch/news/finanzplatz/75070-schweizer-pensionskassen-gruendungsinvestoren-anlagegruppe-patrimonium-anlagestiftung-erstrangige-hypotheken",
+"text": "Mehr als 15 Schweizer Pensionskassen beteiligen sich als Gründungsinvestoren an einer neuen Anlagegruppe der Patrimonium Anlagestiftung. Diese finanziert Schweizer Immobilien mit erstrangigen Hypotheken.",
+"img": "https://www.finews.ch/images/news/2026/12/Wohnliegenschaften_646x388.jpg",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-16T10:45:55+00:00",
+"sum": "Mehr als 15 Schweizer Pensionskassen beteiligen sich als Gründungsinvestoren an einer neuen Anlagegruppe der Patrimonium Anlagestiftung. Diese finanziert Schweizer Immobilien mit erstrangigen Hypotheken."
+},
+{
 "id": "4524066ab00f",
 "title": "Humane Papillomviren: Deutlich weniger Krebserkrankungen nach Einführung der HPV-Impfung",
 "link": "https://www.spektrum.de/news/deutlich-weniger-krebserkrankungen-nach-einfuehren-der-hpv-impfung/2359194",
@@ -1060,6 +1300,28 @@
 "topic": "Wissenschaft",
 "date": "2026-12-16T10:30:00+00:00",
 "sum": "Nur noch halb so viele junge Frauen erkranken an Gebärmutterhalskrebs wie früher. Fachleute sehen darin einen Erfolg der HPV-Impfung. Doch die Impfquoten bleiben niedrig."
+},
+{
+"id": "1a7a7503f7b8",
+"title": "Swiss Re: Rekordschaden «nur» in der Schweiz",
+"link": "https://www.finews.ch/news/versicherungen/75069-versicherte-schaeden-naturkatastrophen-2026-unter-100-milliarden-dollar-schweiz-teuerstes-unwetter",
+"text": "Weltweit sind die versicherten Schäden durch Naturkatastrophen 2026 erstmals seit sieben Jahren unter die Marke von 100 Milliarden Dollar gefallen. Die Schweiz hingegen verzeichnete das teuerste Unwetter dieser Art seit Beginn der Aufzeichnungen.",
+"img": "https://www.finews.ch/images/news/2026/12/unwetter.jpg",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-16T09:29:50+00:00",
+"sum": "Weltweit sind die versicherten Schäden durch Naturkatastrophen 2026 erstmals seit sieben Jahren unter die Marke von 100 Milliarden Dollar gefallen. Die Schweiz hingegen verzeichnete das teuerste Unwetter dieser Art seit Beginn der Aufzeichnungen."
+},
+{
+"id": "389b17cbb01f",
+"title": "Stephan Ruoff: «Der Markt könnte heute einen Tail-Event verdauen»",
+"link": "https://www.finews.ch/news/finanzplatz/75068-ils-stephan-ruoff-schroders-catbonds-tail-event-schadenereignis-finanzplatzzuerich",
+"text": "Heuer sind kaum schwere Schadenereignisse aufgetreten, die für Insurance-linked Securities beziehungsweise Cat Bonds relevant gewesen wären. Das übt Druck auf die Prämien aus. Gleichwohl empfiehlt Stephan Ruoff, der für Schroders arbeitet und den Markt schon seit 30 Jahren kennt, durchinvestiert zu bleiben. Und er erklärt, was den Finanzplatz Zürich in diesem Geschäft weltweit einzigartig macht.",
+"img": "https://www.finews.ch/images/news/2026/12/Stephan-Ruoff-Schroders.jpg",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-16T09:28:10+00:00",
+"sum": "Heuer sind kaum schwere Schadenereignisse aufgetreten, die für Insurance-linked Securities beziehungsweise Cat Bonds relevant gewesen wären. Das übt Druck auf die Prämien aus. Gleichwohl empfiehlt Stephan Ruoff, der für Schroders arbeitet und den Markt schon seit 30 Jahren kennt, durchinvestiert zu bleiben. Und er erklärt, was den Finanzplatz Zürich in diesem Geschäft weltweit einzigartig macht."
 },
 {
 "id": "c71fe3259910",
@@ -1084,6 +1346,17 @@
 "sum": "Update Wirtschaft vom 16.12.2026"
 },
 {
+"id": "e99731910774",
+"title": "Im KI-Zeitalter werden Daten zum Nervensystem der Bank",
+"link": "https://www.finews.ch/news/banken/75065-kuenstliche-intelligenz-ki-banken-datenplattform-datenstrategie-kernbankensystem",
+"text": "«Wir reden über KI-Agenten, Automatisierung und das Banking der Zukunft. Doch je länger ich mich damit beschäftige, desto stärker wird meine Überzeugung, dass der entscheidende Wettbewerbsvorteil in den eigenen Daten liegt», schreibt Katharina Casanova in ihrer neuen Kolumne.",
+"img": "https://www.finews.ch/images/news/2026/12/KatharinaMaren_Kindler_Photography 1.png",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-16T08:43:31+00:00",
+"sum": "«Wir reden über KI-Agenten, Automatisierung und das Banking der Zukunft. Doch je länger ich mich damit beschäftige, desto stärker wird meine Überzeugung, dass der entscheidende Wettbewerbsvorteil in den eigenen Daten liegt», schreibt Katharina Casanova in ihrer neuen Kolumne."
+},
+{
 "id": "117d63fa25aa",
 "title": "Weltrekord – 98-Jähriger schafft 25 Liegestütze am Stück",
 "link": "https://www.srf.ch/news/international/weltrekord-98-jaehriger-schafft-25-liegestuetze-am-stueck",
@@ -1106,15 +1379,15 @@
 "sum": "Der Nvidia-Chef soll die Affären bei einer vertraulichen Anhörung im US-Kongress gestanden haben, wie Medien berichten."
 },
 {
-"id": "702d5ba36f36",
-"title": "Nvidia-Chef Huang räumt Berichten zufolge weitere Affären ein",
-"link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html",
-"text": "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem US-Geheimdienst-Ausschuss weitere Affären eingeräumt haben. US-Präsident Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet.",
-"img": "https://images.tagesschau.de/image/14267450-bb80-4032-9f24-d4e076b83d7f/AAABohG89jg/AAABnSSvrFg/16x9-big/huang-138.jpg?width=1920",
-"source": "Tagesschau",
+"id": "0566e51e58e8",
+"title": "Banque Cramer legt Geldwäscherei-Fall in Italien bei",
+"link": "https://www.finews.ch/news/banken/75060-banque-cramer-mailand-vergleich-geldwaescherei-kaeslin-eichmann",
+"text": "Ein Vergleich beendet das Geldwäscherei-Verfahren in Mailand gegen die Banque Cramer. CEO Fabian Käslin will die Altlasten der Genfer Privatbank hinter sich lassen und holt einen erfahrenen Compliance-Mann in die Geschäftsleitung.",
+"img": "https://www.finews.ch/images/news/2026/12/fabian_kaeslin.jpg",
+"source": "finews",
 "topic": "Wirtschaft",
-"date": "2026-12-16T08:25:27+00:00",
-"sum": "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem US-Geheimdienst-Ausschuss weitere Affären eingeräumt haben. US-Präsident Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet."
+"date": "2026-12-16T08:04:45+00:00",
+"sum": "Ein Vergleich beendet das Geldwäscherei-Verfahren in Mailand gegen die Banque Cramer. CEO Fabian Käslin will die Altlasten der Genfer Privatbank hinter sich lassen und holt einen erfahrenen Compliance-Mann in die Geschäftsleitung."
 },
 {
 "id": "0e138df8f79e",
@@ -1128,6 +1401,28 @@
 "sum": "Um in der Raumfahrt wirklich unabhängig zu werden, will Europa bald auch allein Astronauten ins All bringen. Erste Schritte sind gemacht, doch vieles ist noch ungewiss."
 },
 {
+"id": "7531329e66da",
+"title": "Infrastrukturboom eröffnet Pensionskassen neue Renditechancen",
+"link": "https://www.finews.ch/news/finanzplatz/75058-schweizer-pensionskassen-infrastruktur-eigenkapitalanlagen-finanzierungsbedarf-energiewende-digitalisierung-fremdkapitalanlagen",
+"text": "Rund die Hälfte der Schweizer Pensionskassen investiert in Infrastruktur. Bislang standen dabei vor allem Eigenkapitalanlagen im Vordergrund. Mit dem wachsenden Finanzierungsbedarf für die Energiewende und die Digitalisierung rücken auch Fremdkapitalanlagen in den Fokus.",
+"img": "https://www.finews.ch/images/news/2026/12/solarneu.jpg",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-16T07:58:37+00:00",
+"sum": "Rund die Hälfte der Schweizer Pensionskassen investiert in Infrastruktur. Bislang standen dabei vor allem Eigenkapitalanlagen im Vordergrund. Mit dem wachsenden Finanzierungsbedarf für die Energiewende und die Digitalisierung rücken auch Fremdkapitalanlagen in den Fokus."
+},
+{
+"id": "16709c5adb44",
+"title": "Geplante «Lex-UBS» hat deutlichen Rückhalt in der Bevölkerung",
+"link": "https://www.finews.ch/news/banken/75056-lex-ubs-umfrage-yougov-zustimmung-verschaerfung",
+"text": "Die Ergebnisse der aktuellen YouGov-Umfrage hätten laut Sessions-Fahrplan eigentlich mitten in die Nationalratsdebatte um die «Lex-UBS» platzen sollen. Doch da das Thema nun erst für den März auf der Traktandenliste steht, werden die Parlamentarier genügend Zeit haben, sich über die Ergebnisse zu beugen. Das wird sicher auch in der Teppichetage der UBS geschehen.",
+"img": "https://www.finews.ch/images/news/Standard-Bilder/ubs-image1.jpg",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-16T07:55:08+00:00",
+"sum": "Die Ergebnisse der aktuellen YouGov-Umfrage hätten laut Sessions-Fahrplan eigentlich mitten in die Nationalratsdebatte um die «Lex-UBS» platzen sollen. Doch da das Thema nun erst für den März auf der Traktandenliste steht, werden die Parlamentarier genügend Zeit haben, sich über die Ergebnisse zu beugen. Das wird sicher auch in der Teppichetage der UBS geschehen."
+},
+{
 "id": "fda56e7738fd",
 "title": "DIE NEUESTEN ENTWICKLUNGEN - Nvidia-Affäre: Huang räumt laut Medienberichten weitere Affären mit Ausländerinnen ein",
 "link": "https://www.nzz.ch/wirtschaft/nvidia-affaere-nvidia-fuerchtet-erhebliche-strafen-wegen-taiwan-lieferungen-ld.10058640",
@@ -1137,17 +1432,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-16T07:34:09+00:00",
 "sum": "Der Nvidia-Chef Jensen Huang hatte eine Affäre mit einer mutmasslichen chinesischen Spionin. Er trat von seinem Posten zurück, kehrte dann aber als CEO zurück. Das Neueste zum Fall."
-},
-{
-"id": "456237aa5186",
-"title": "Sparen fürs Alter: Das bietet der ETF-Markt",
-"link": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
-"text": "Wenig Risiko, niedrige Kosten: Anleger greifen gerne zu breit gestreuten Aktienfonds, sogenannten ETFs. Der Markt wandelt sich. Was hat er zu bieten, wenn es um das staatliche Altersvorsorgedepot geht? Von Sebastian Schreiber.",
-"img": "https://images.tagesschau.de/image/8d712ed9-72d9-4c8c-a251-df54db23ca88/AAABonkcdNo/AAABnSSvrFg/16x9-big/privatanleger-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Wirtschaft",
-"date": "2026-12-16T07:31:18+00:00",
-"sum": "Wenig Risiko, niedrige Kosten: Anleger greifen gerne zu breit gestreuten Aktienfonds, sogenannten ETFs. Der Markt wandelt sich. Was hat er zu bieten, wenn es um das staatliche Altersvorsorgedepot geht? Von Sebastian Schreiber."
 },
 {
 "id": "d18af9bc3880",
@@ -1183,6 +1467,17 @@
 "sum": "Wie kann der Wesir im Märchenschach zur unteren rechten Ecke des Bretts gelangen?"
 },
 {
+"id": "8f8c65875c15",
+"title": "Prominentes Bankerinnen-Trio steht hinter neuem Zürcher Vermögensverwalter",
+"link": "https://www.finews.ch/news/finanzplatz/75052-women-wealth-management-zuerich-carine-frick-delaloye-bente-roth-edith-aldewereld-aquila-vermoegensverwaltung",
+"text": "Ein hochkarätiges Frauentrio aus der Finanzbranche hat in Zürich den Vermögensverwalter Women Wealth Management gegründet. Zu den Initiantinnen zählen die ehemalige Chefin der Aquila Bank, eine frühere Profihandballerin sowie die Mitgründerin von Women in Sustainable Finance.",
+"img": "https://www.finews.ch/images/news/2026/12/Trio_.png",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-16T06:23:42+00:00",
+"sum": "Ein hochkarätiges Frauentrio aus der Finanzbranche hat in Zürich den Vermögensverwalter Women Wealth Management gegründet. Zu den Initiantinnen zählen die ehemalige Chefin der Aquila Bank, eine frühere Profihandballerin sowie die Mitgründerin von Women in Sustainable Finance."
+},
+{
 "id": "b1bedf295187",
 "title": "Gut essen für’s Klima?",
 "link": "https://www.spektrum.de/podcast/mission-energiewende-gut-essen-fuers-klima/2358985",
@@ -1205,15 +1500,15 @@
 "sum": "Ein deutscher Reisender hat in Brasilien versucht, rund 1000 einheimische Ameisennester nach Deutschland zu schmuggeln."
 },
 {
-"id": "6aa1df2b09b3",
-"title": "Eine Prise Advent: Der symbolträchtige Zimtstern",
-"link": "https://www.spektrum.de/news/eine-prise-advent-der-symboltraechtige-zimtstern/2348403",
-"text": "Nach dem markanten Duft von Zimt sind sogar Moleküle benannt. Das 16. Türchen klärt, warum der Geruch mit anderen weihnachtlichen Düften verwandt ist.",
-"img": "https://static.spektrum.de/fm/912/thumbnails/Adventskalender16zu9_16.jpg.8430723.jpg?f=1280x720",
-"source": "Spektrum",
-"topic": "Wissenschaft",
-"date": "2026-12-16T06:00:00+00:00",
-"sum": "Nach dem markanten Duft von Zimt sind sogar Moleküle benannt. Das 16. Türchen klärt, warum der Geruch mit anderen weihnachtlichen Düften verwandt ist."
+"id": "d6975bbf5831",
+"title": "Bain & Company bekommt einen neuen Schweiz-Chef",
+"link": "https://www.finews.ch/news/finanzplatz/75046-bain-company-schweiz-massimo-lusardi-adrien-bron-unternehmensberater",
+"text": "Nach mehr als sieben Jahren an der Spitze von Bain & Company Schweiz gibt Massimo Lusardi die Führung ab. Sein Nachfolger ist bereits seit 2005 beim Unternehmensberater.",
+"img": "https://www.finews.ch/images/news/2026/12/BainCompany_Adrien_Bron.png",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-16T05:47:36+00:00",
+"sum": "Nach mehr als sieben Jahren an der Spitze von Bain & Company Schweiz gibt Massimo Lusardi die Führung ab. Sein Nachfolger ist bereits seit 2005 beim Unternehmensberater."
 },
 {
 "id": "8360ae131343",
@@ -1293,17 +1588,6 @@
 "sum": "Im Rahmen der Verleumdungsklage, die US-Präsident Trump gegen die BBC anstrengt, will er unter Eid aussagen."
 },
 {
-"id": "184fa158556e",
-"title": "Berlin – Syrer in Deutschland: zurückkehren oder bleiben?",
-"link": "https://www.srf.ch/news/dialog/berlin-syrer-in-deutschland-zurueckkehren-oder-bleiben",
-"text": "Nach Assads Sturz wollen viele Geflüchtete aus Syrien Deutschland nicht verlassen. Warum? Ein Einblick in die Subkultur.",
-"img": "https://www.srf.ch/static/cms/images//320ws/853ca47.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-15T20:18:49+00:00",
-"sum": "Nach Assads Sturz wollen viele Geflüchtete aus Syrien Deutschland nicht verlassen. Warum? Ein Einblick in die Subkultur."
-},
-{
 "id": "abbaf562396b",
 "title": "Haaland an der Spitze abgelöst – 250 Mio. Euro: Yamal stellt Marktwert-Rekord auf",
 "link": "https://www.srf.ch/sport/fussball/internationale-ligen/haaland-an-der-spitze-abgeloest-250-mio-euro-yamal-stellt-marktwert-rekord-auf",
@@ -1315,28 +1599,6 @@
 "sum": "Spaniens Welt- und Europameister Lamine Yamal ist der erste Profi mit einem Marktwert von 250 Millionen Euro."
 },
 {
-"id": "e9ea4d4369eb",
-"title": "Botschafterin in Israel – Marokko und Israel nähern sich an – warum gerade jetzt?",
-"link": "https://www.srf.ch/news/international/botschafterin-in-israel-marokko-und-israel-naehern-sich-an-warum-gerade-jetzt",
-"text": "Marokko entsendet erstmals eine Botschafterin nach Israel. Was diese Annäherung bedeutet – eine Einordnung.",
-"img": "https://www.srf.ch/static/cms/images//320ws/74f25a.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-15T20:04:22+00:00",
-"sum": "Marokko entsendet erstmals eine Botschafterin nach Israel. Was diese Annäherung bedeutet – eine Einordnung."
-},
-{
-"id": "a9d2c1c1b3b1",
-"title": "G20-Gipfel in Miami – Eine grosse Show, doch ohne Drehbuch und Regie",
-"link": "https://www.srf.ch/news/international/g20-gipfel-in-miami-eine-grosse-show-doch-ohne-drehbuch-und-regie",
-"text": "Der G20-Gipfel war anders: Nie inszenierte sich ein Gastgeber so schamlos, selten waren Beschlüsse so aussichtslos.",
-"img": "https://www.srf.ch/static/cms/images//320ws/e047ed.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-15T19:17:27+00:00",
-"sum": "Der G20-Gipfel war anders: Nie inszenierte sich ein Gastgeber so schamlos, selten waren Beschlüsse so aussichtslos."
-},
-{
 "id": "bdb5b4b1dc53",
 "title": "Wirtschaft vor acht vom 15.12.2026",
 "link": "https://www.tagesschau.de/video/video-1701790.html",
@@ -1346,17 +1608,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-15T19:00:02+00:00",
 "sum": "Wirtschaft vor acht vom 15.12.2026"
-},
-{
-"id": "3d20d1d97c93",
-"title": "Nach Fall um Ambris Järventie – Braucht es im Schweizer Eishockey härtere Strafen?",
-"link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/nach-fall-um-ambris-jaerventie-braucht-es-im-schweizer-eishockey-haertere-strafen",
-"text": "Ambri hadert nach dem Järventie-Out mit dem Strafmass gegen Freiburgs Glauser. Die Folge ist eine Grundsatz-Diskussion.",
-"img": "https://www.srf.ch/static/cms/images//320ws/261e5a.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-15T18:17:50+00:00",
-"sum": "Ambri hadert nach dem Järventie-Out mit dem Strafmass gegen Freiburgs Glauser. Die Folge ist eine Grundsatz-Diskussion."
 },
 {
 "id": "46d4facfbc33",
@@ -1379,17 +1630,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-15T16:45:40+00:00",
 "sum": "Teslas Fahrassistent steht kurz vor der Zulassung in der gesamten EU. Jahre nach dem Start in den USA."
-},
-{
-"id": "be26a5af646d",
-"title": "Zukünftige Euro-Scheine: Das sind die Vögel auf unseren neuen Banknoten",
-"link": "https://www.spektrum.de/news/das-sind-die-voegel-auf-unseren-neuen-banknoten/2359007",
-"text": "Die Europäische Zentralbank hat bekannt gegeben, welche Motive künftig auf den Euro-Scheinen zu sehen sein werden. Wir stellen die sechs prominent abgebildeten Vogelarten vor.",
-"img": "https://static.spektrum.de/fm/912/thumbnails/banknote-design-proposal-h-200-front.jpg.8434945.jpg?f=1280x720",
-"source": "Spektrum",
-"topic": "Wissenschaft",
-"date": "2026-12-15T16:00:00+00:00",
-"sum": "Die Europäische Zentralbank hat bekannt gegeben, welche Motive künftig auf den Euro-Scheinen zu sehen sein werden. Wir stellen die sechs prominent abgebildeten Vogelarten vor."
 },
 {
 "id": "806f9dfcddee",
@@ -1436,17 +1676,6 @@
 "sum": "Bei öffentlichen Ausschreibungen sollen in der EU künftig europäische Firmen teilweise bevorzugt werden. Die Schweiz fürchtete lange einen Nachteil für ihre Unternehmen. Doch die EU hat ein Einsehen."
 },
 {
-"id": "0c7d8b8864cc",
-"title": "T-Rex Arme sorgen für Überraschung: Seltsamer Dinosaurier stellt Evolution der Vögel in Frage",
-"link": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
-"text": "Auf dem Weg vom Raubdinosaurier zum Vogel wurden aus Vorderbeinen Flügel. Ein ungewöhnlicher Fossilfund zeigt, dass die Entwicklung nicht so geradlinig verlief wie angenommen.",
-"img": "https://static.spektrum.de/fm/912/thumbnails/Dinosaurier_Teaser_21x9.jpg.8435132.jpg?f=1280x720",
-"source": "Spektrum",
-"topic": "Wissenschaft",
-"date": "2026-12-15T14:30:00+00:00",
-"sum": "Auf dem Weg vom Raubdinosaurier zum Vogel wurden aus Vorderbeinen Flügel. Ein ungewöhnlicher Fossilfund zeigt, dass die Entwicklung nicht so geradlinig verlief wie angenommen."
-},
-{
 "id": "c96fdf44e2c1",
 "title": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
 "link": "https://www.tagesschau.de/video/video-1701584.html",
@@ -1458,6 +1687,17 @@
 "sum": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems"
 },
 {
+"id": "6f2aa0b6310a",
+"title": "Davos Lodge rollt dem Pionier des Private Equity den roten Teppich aus",
+"link": "https://www.finews.ch/news/finanzplatz/75044-davos-lodge-wef-davos-2027-david-rubenstein-carlyle-group-globale-kapitalstroeme-private-equity",
+"text": "Die Davos Lodge ehrt Carlyle-Mitgründer David Rubenstein am Rande des WEF 2027 für sein Lebenswerk. Die Würdigung des Private-Equity-Pioniers bildet den Rahmen für eine Debatte darüber, wohin das Kapital in einer sich wandelnden Weltwirtschaft künftig fliesst.",
+"img": "https://www.finews.ch/images/news/2026/12/David_Rubenstein_646x388.jpg",
+"source": "finews",
+"topic": "Wirtschaft",
+"date": "2026-12-15T14:06:59+00:00",
+"sum": "Die Davos Lodge ehrt Carlyle-Mitgründer David Rubenstein am Rande des WEF 2027 für sein Lebenswerk. Die Würdigung des Private-Equity-Pioniers bildet den Rahmen für eine Debatte darüber, wohin das Kapital in einer sich wandelnden Weltwirtschaft künftig fliesst."
+},
+{
 "id": "306b4dd7467d",
 "title": "Letzter Wille des Milliardärs – Warren Buffett vermacht langjährigen Angestellten Millionen",
 "link": "https://www.srf.ch/news/international/usa/letzter-wille-des-milliardaers-warren-buffett-vermacht-langjaehrigen-angestellten-millionen",
@@ -1467,61 +1707,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-15T13:03:16+00:00",
 "sum": "Vor rund zwei Wochen verstarb der US-Milliardär. Nun sind Details aus seinem Testament bekannt geworden."
-},
-{
-"id": "6e17256c7fd1",
-"title": "Entzündungen: Der unterschätzte Auslöser von Herzinfarkt und Schlaganfall",
-"link": "https://www.spektrum.de/news/entzuendungen-was-herzkrankheiten-wirklich-vorantreibt/2319564",
-"text": "Viele Erkrankungen des Herz-Kreislauf-Systems könnten in erster Linie auf Überreaktionen des Immunsystems beruhen.",
-"img": "https://static.spektrum.de/fm/912/thumbnails/GettyImages-2289105652.jpg.8433999.jpg?f=1280x720",
-"source": "Spektrum",
-"topic": "Wissenschaft",
-"date": "2026-12-15T13:00:00+00:00",
-"sum": "Viele Erkrankungen des Herz-Kreislauf-Systems könnten in erster Linie auf Überreaktionen des Immunsystems beruhen."
-},
-{
-"id": "51522a61a636",
-"title": "Bis zu 30 000 Arbeitslose zusätzlich: Warum der KI-Effekt die Schweiz früher trifft als viele andere Länder",
-"link": "https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170",
-"text": "Eine neue Studie misst einen markanten Anstieg der Arbeitslosigkeit in der Schweiz seit der Einführung von Chat-GPT. Akademiker sind doppelt so häufig betroffen. Die Kosten gehen schon jetzt in die Milliarden.",
-"img": "https://img-msp-prod.nzz.ch/2026/11/10/e4f266ca-1434-45cf-908d-b956e05d732a.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3139,3139,x1186,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-15T12:56:57+00:00",
-"sum": "Eine neue Studie misst einen markanten Anstieg der Arbeitslosigkeit in der Schweiz seit der Einführung von Chat-GPT. Akademiker sind doppelt so häufig betroffen. Die Kosten gehen schon jetzt in die Milliarden."
-},
-{
-"id": "d04673221bd3",
-"title": "Warren Buffetts Erbe geht auch an seine Angestellten",
-"link": "https://www.nzz.ch/wirtschaft/warren-buffetts-erbe-geht-auch-an-seine-angestellten-ld.10093009",
-"text": "Nach dem Tod des US-Investors Warren Buffett fliesst ein Grossteil seines Vermögens in wohltätige Zwecke. Das nun vorliegende Testament zeigt, wer sonst begünstigt wird.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/02/12878c08-8929-4e56-80cb-c61413a5b402.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3530,3530,x942,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-15T12:16:36+00:00",
-"sum": "Nach dem Tod des US-Investors Warren Buffett fliesst ein Grossteil seines Vermögens in wohltätige Zwecke. Das nun vorliegende Testament zeigt, wer sonst begünstigt wird."
-},
-{
-"id": "0ee57e7d1e05",
-"title": "Tierversuche: Zahl der Versuchstiere in Deutschland weiter gesunken",
-"link": "https://www.spektrum.de/news/tierversuche-2025-erneut-weniger-versuchstiere-in-deutschland/2358972",
-"text": "Mäuse bleiben die am häufigsten verwendeten Versuchstiere, auch wenn ihre Zahl leicht sank. Bei Ratten und Kaninchen zeigt sich ein anderer Trend.",
-"img": "https://static.spektrum.de/fm/912/thumbnails/AdobeStock_166977103_Ausschnitt.jpg.5420926.jpg?f=1280x720",
-"source": "Spektrum",
-"topic": "Wissenschaft",
-"date": "2026-12-15T11:30:00+00:00",
-"sum": "Mäuse bleiben die am häufigsten verwendeten Versuchstiere, auch wenn ihre Zahl leicht sank. Bei Ratten und Kaninchen zeigt sich ein anderer Trend."
-},
-{
-"id": "0c9d08a04be6",
-"title": "Sternengeschichten Spezial Dezember 2026",
-"link": "https://www.spektrum.de/podcast/sternengeschichten-sternengeschichten-spezial-dezember-2026/2358886",
-"text": "In der Podcast-Folge geht es um die Entdeckung eines Himmelskörpers im Sonnensystem, die von einer KI gemacht wurde. 🎙️",
-"img": "https://static.spektrum.de/fm/912/thumbnails/Banner-Sosy.1208335.jpg.2932581.jpg?f=1280x720",
-"source": "Spektrum",
-"topic": "Wissenschaft",
-"date": "2026-12-15T10:14:00+00:00",
-"sum": "In der Podcast-Folge geht es um die Entdeckung eines Himmelskörpers im Sonnensystem, die von einer KI gemacht wurde. 🎙️"
 },
 {
 "id": "6c96703684b4",
@@ -1577,28 +1762,6 @@
 "topic": "Tech",
 "date": "2026-12-15T01:28:40+00:00",
 "sum": "Die Firma hinter Chat-GPT stellt eine neue Schnittstelle vor, mit der die KI unsere Computerbildschirme sehen und rasend schnell steuern kann. Körperlich behinderte Menschen dürften davon profitieren – ebenso wie jeder, der schon einmal mit seinem Computer gerungen hat."
-},
-{
-"id": "5debe326020b",
-"title": "Vögel, Flüsse und Gebäude – So sollen die neuen Euro-Noten aussehen",
-"link": "https://www.srf.ch/news/international/voegel-fluesse-und-gebaeude-so-sollen-die-neuen-euro-noten-aussehen",
-"text": "Vögel sollen künftig die Euro-Banknoten zieren. Das hat die Europäische Zentralbank entschieden.",
-"img": "https://www.srf.ch/static/cms/images//320ws/a3f0ce.webp",
-"source": "SRF",
-"topic": "Wirtschaft",
-"date": "2026-12-14T18:02:00+00:00",
-"sum": "Vögel sollen künftig die Euro-Banknoten zieren. Das hat die Europäische Zentralbank entschieden."
-},
-{
-"id": "1b6fab2e3dbd",
-"title": "Fragwürdige Messungen – Schweizer Skigebiete übertreiben bei Pistenkilometern",
-"link": "https://www.srf.ch/news/dialog/fragwuerdige-messungen-schweizer-skigebiete-uebertreiben-bei-pistenkilometern",
-"text": "Schweizer Skigebiete werben mit deutlich mehr Pistenkilometern, als unabhängige Messungen ergeben.",
-"img": "https://www.srf.ch/static/cms/images//320ws/64c987.webp",
-"source": "SRF",
-"topic": "Wirtschaft",
-"date": "2026-12-14T14:32:59+00:00",
-"sum": "Schweizer Skigebiete werben mit deutlich mehr Pistenkilometern, als unabhängige Messungen ergeben."
 },
 {
 "id": "7ebbee0050ff",
