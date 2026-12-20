@@ -1,8 +1,197 @@
 {
-"updated": "2026-12-19T23:06:33+00:00",
+"updated": "2026-12-20T05:10:15+00:00",
 "ai": false,
-"errors": [],
+"errors": [
+"finews/Wirtschaft: mismatched tag: line 93, column 2"
+],
 "items": [
+{
+"id": "c059c57a3b2e",
+"title": "Heimkino-Jahresrückblick: Die besten Restaurationen 2026",
+"link": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Die-besten-Restaurationen-2026-11566559.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Wenn Streaming-Slop nervt, locken aufpolierte Klassiker in 4K. Wir stellen die wichtigsten Restaurationen des Jahres vor.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-20T05:02:00+00:00",
+"sum": "Wenn Streaming-Slop nervt, locken aufpolierte Klassiker in 4K. Wir stellen die wichtigsten Restaurationen des Jahres vor."
+},
+{
+"id": "35cab8899815",
+"title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
+"link": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+"text": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
+"img": "https://images.tagesschau.de/image/3df344b2-0241-4d35-8973-0770907f2b77/AAABoo7v_lE/AAABnSSvrFg/16x9-big/festnahme-194.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-20T04:53:55+00:00",
+"sum": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen."
+},
+{
+"id": "622ac23466e4",
+"title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
+"link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+"text": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Auch die SPD meldet sich zu Wort.",
+"img": "https://images.tagesschau.de/image/4b3cf55b-794a-498e-b14a-be3a6d9ee9a6/AAABopGLlcQ/AAABnSSvrFg/16x9-big/oezdemir-304.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-20T04:40:12+00:00",
+"sum": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Auch die SPD meldet sich zu Wort."
+},
+{
+"id": "6cd4ab8ae210",
+"title": "Die grosszügige Ex-Frau von Jeff Bezos: Spenden, «bis der Safe leer ist», mit MacKenzie Scott",
+"link": "https://www.nzz.ch/wirtschaft/die-grosszuegige-ex-frau-von-jeff-bezos-spenden-bis-der-safe-leer-ist-mit-mackenzie-scott-ld.10096437",
+"text": "Nach der Trennung von Bezos erhielt MacKenzie Scott ein Viertel seiner Amazon-Aktien. Das machte sie zu einer der reichsten Frauen der Welt.",
+"img": "https://img-msp-prod.nzz.ch/2026/12/18/8ef60ebf-20d4-4d8b-83bd-e802154ec4e9.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=984,984,x1438,y0",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-20T04:30:00+00:00",
+"sum": "Nach der Trennung von Bezos erhielt MacKenzie Scott ein Viertel seiner Amazon-Aktien. Das machte sie zu einer der reichsten Frauen der Welt."
+},
+{
+"id": "b056950cdc64",
+"title": "Alle gegen Gantner",
+"link": "https://www.nzz.ch/wirtschaft/alle-gegen-gantner-ld.10094209",
+"text": "Vor einem Jahr half der Private-Equity-Unternehmer Alfred Gantner der Schweiz aus der Zollkrise. Nun droht ihm in Washington eine Vorladung des Kongresses – und an der Börse haben sich Leerverkäufer auf sein Lebenswerk eingeschossen.",
+"img": "https://img-msp-prod.nzz.ch/2026/03/05/f358f68a-02b9-489c-b1a7-06b0503ee6d6.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2125,2125,x644,y2011",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-20T04:30:00+00:00",
+"sum": "Vor einem Jahr half der Private-Equity-Unternehmer Alfred Gantner der Schweiz aus der Zollkrise. Nun droht ihm in Washington eine Vorladung des Kongresses – und an der Börse haben sich Leerverkäufer auf sein Lebenswerk eingeschossen."
+},
+{
+"id": "5245329eb53d",
+"title": "Vom Bauklotz zum Unterhaltungs-Imperium: Wie Lego zum zweiten Disney werden will",
+"link": "https://www.nzz.ch/wirtschaft/vom-baukloetzchen-zum-entertainment-imperium-wie-der-lego-clan-zum-zweiten-disney-werden-will-ld.10094137",
+"text": "Die dänische Lego-Familie kauft ihre Freizeitparks zurück. Ihr milliardenschweres Family-Office besitzt in der Schweiz Büros, Firmenanteile und verbaut Lego-Zimmer in einem Hotel im Bündnerland.",
+"img": "https://img-msp-prod.nzz.ch/2026/12/19/93721613-613a-44a9-8e83-6a0ff1f3225d.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3484,3484,x325,y0",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-20T04:30:00+00:00",
+"sum": "Die dänische Lego-Familie kauft ihre Freizeitparks zurück. Ihr milliardenschweres Family-Office besitzt in der Schweiz Büros, Firmenanteile und verbaut Lego-Zimmer in einem Hotel im Bündnerland."
+},
+{
+"id": "197556d8886f",
+"title": "Wird Anthropic das neue Google? Das sind die Pläne der KI-Firma für die Schweiz",
+"link": "https://www.nzz.ch/wirtschaft/wird-anthropic-das-neue-google-die-ki-firma-hat-in-der-schweiz-grosse-plaene-ld.10092915",
+"text": "Der Bürochef der milliardenschweren KI-Firma gehört zu den Top-KI-Forschern. Er nimmt erstmals zu Anthropics Expansion Stellung.",
+"img": "https://img-msp-prod.nzz.ch/2026/12/17/557da171-9e71-49c8-a171-8c6d01d74320.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1553,1553,x2739,y344",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-20T04:30:00+00:00",
+"sum": "Der Bürochef der milliardenschweren KI-Firma gehört zu den Top-KI-Forschern. Er nimmt erstmals zu Anthropics Expansion Stellung."
+},
+{
+"id": "15bcdedc5ca0",
+"title": "Mehr Biss als Vorsatz fürs neue Jahr",
+"link": "https://www.nzz.ch/wirtschaft/mehr-biss-als-vorsatz-fuers-neue-jahr-ld.10092866",
+"text": "Mit künstlicher Intelligenz ist die Abkürzung oft nur einen Klick entfernt. Gerade deshalb könnte Beharrlichkeit an Bedeutung gewinnen.",
+"img": "https://img-msp-prod.nzz.ch/2026/09/22/35440333-8231-40cb-967c-6b33b2568917.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1792,1792,x448,y0",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-20T04:30:00+00:00",
+"sum": "Mit künstlicher Intelligenz ist die Abkürzung oft nur einen Klick entfernt. Gerade deshalb könnte Beharrlichkeit an Bedeutung gewinnen."
+},
+{
+"id": "371254adf384",
+"title": "Pekings weisser Elefant: Über die teuerste Brücke der Welt fährt fast nie ein Auto",
+"link": "https://www.nzz.ch/wirtschaft/pekings-weisser-elefant-ueber-die-teuerste-bruecke-der-welt-faehrt-fast-nie-ein-auto-ld.10086138",
+"text": "Mit der 55 Kilometer langen Hongkong-Zhuhai-Macau-Brücke wollte Chinas Regierung die Integration der beiden früheren Kolonien mit dem chinesischen Festland vorantreiben. Doch es blieb bei einem Symbol.",
+"img": "https://img-msp-prod.nzz.ch/2026/12/11/3581b1a6-3d00-4cad-9c1c-56c72f477192.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2250,2250,x318,y0",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-20T04:30:00+00:00",
+"sum": "Mit der 55 Kilometer langen Hongkong-Zhuhai-Macau-Brücke wollte Chinas Regierung die Integration der beiden früheren Kolonien mit dem chinesischen Festland vorantreiben. Doch es blieb bei einem Symbol."
+},
+{
+"id": "1f74f25855f7",
+"title": "Tarnung, viele Eier und rasante Kindheit: Das Rebhuhn steckt in einer Strategiekrise",
+"link": "https://www.nzz.ch/wissenschaft/tarnung-viele-eier-und-rasante-kindheit-das-rebhuhn-steckt-in-einer-strategiekrise-ld.10092978",
+"text": "Seit 2019 ist das Rebhuhn in der Schweiz ausgestorben. Zum Verhängnis geworden ist dem unscheinbaren Vogel eine immer intensivere Landwirtschaft. Die Kolumne «Wild und wundersam».",
+"img": "https://img-msp-prod.nzz.ch/2026/12/15/64cd9f9b-b588-45cb-b85c-eb393bb7c2bb.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=937,937,x3568,y790",
+"source": "NZZ",
+"topic": "Wissenschaft",
+"date": "2026-12-20T04:30:00+00:00",
+"sum": "Seit 2019 ist das Rebhuhn in der Schweiz ausgestorben. Zum Verhängnis geworden ist dem unscheinbaren Vogel eine immer intensivere Landwirtschaft. Die Kolumne «Wild und wundersam»."
+},
+{
+"id": "8178dfc34738",
+"title": "Zwei Kernreaktoren in der Schweiz könnten 80 Jahre in Betrieb bleiben. Die Sicherheit lasse sich trotz der Alterung gewährleisten, sagen Wissenschafter",
+"link": "https://www.nzz.ch/wissenschaft/zwei-kernreaktoren-in-der-schweiz-koennten-80-jahre-in-betrieb-bleiben-die-sicherheit-lasse-sich-trotz-der-alterung-gewaehrleisten-sagen-wissenschafter-ld.10092912",
+"text": "Bei Reaktoren, die in die Jahre kommen, müssen nach und nach viele Bauteile ausgetauscht werden. Bei dem zentralen Druckbehälter ist das aber nicht möglich. Ihn muss man besonders genau überwachen.",
+"img": "https://img-msp-prod.nzz.ch/2026/12/16/e656262c-cd09-401a-b3d6-d9f31e65eddc.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1212,1212,x4184,y2875",
+"source": "NZZ",
+"topic": "Wissenschaft",
+"date": "2026-12-20T04:30:00+00:00",
+"sum": "Bei Reaktoren, die in die Jahre kommen, müssen nach und nach viele Bauteile ausgetauscht werden. Bei dem zentralen Druckbehälter ist das aber nicht möglich. Ihn muss man besonders genau überwachen."
+},
+{
+"id": "ea19ba583e72",
+"title": "Die Renaissance des Übersinnlichen: Wunder haben Konjunktur",
+"link": "https://www.nzz.ch/wissenschaft/laut-vatikan-gab-es-im-20-jahrhundert-mehr-wunder-denn-je-wo-der-boom-herkommt-ld.10089747",
+"text": "Lahme heilen, Wasser in Wein verwandeln: Solche Dinge hat Jesus bewirkt. Ist die Welt ­inzwischen entzaubert? Nein. Die katholische Kirche registrierte noch nie so viele Wunder wie im 20. Jahrhundert.",
+"img": "https://img-msp-prod.nzz.ch/2026/12/14/6e36b3a5-52ed-4295-b3b0-097dcb79e7b8.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=741,741,x2864,y1812",
+"source": "NZZ",
+"topic": "Wissenschaft",
+"date": "2026-12-20T04:30:00+00:00",
+"sum": "Lahme heilen, Wasser in Wein verwandeln: Solche Dinge hat Jesus bewirkt. Ist die Welt ­inzwischen entzaubert? Nein. Die katholische Kirche registrierte noch nie so viele Wunder wie im 20. Jahrhundert."
+},
+{
+"id": "d99430fe74e8",
+"title": "Revolutionen in der Wissenschaft: Wer macht künftig die grossen Entdeckungen – und was bleibt für uns?",
+"link": "https://www.nzz.ch/wissenschaft/revolutionen-in-der-wissenschaft-wer-macht-kuenftig-die-grossen-entdeckungen-und-was-bleibt-fuer-uns-ld.10083261",
+"text": "Ob Einstein oder Darwin: Erst im Nachhinein zeigte sich, dass ihre Erkenntnisse die Welt auf den Kopf stellten. Woran wir erkennen, in welchen wissenschaftlichen Umbrüchen wir heute stecken.",
+"img": "https://img-msp-prod.nzz.ch/2026/12/15/6aba6591-f554-4e7c-9b34-03adada59717.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1242,1242,x2293,y0",
+"source": "NZZ",
+"topic": "Wissenschaft",
+"date": "2026-12-20T04:30:00+00:00",
+"sum": "Ob Einstein oder Darwin: Erst im Nachhinein zeigte sich, dass ihre Erkenntnisse die Welt auf den Kopf stellten. Woran wir erkennen, in welchen wissenschaftlichen Umbrüchen wir heute stecken."
+},
+{
+"id": "5c948f3f7050",
+"title": "Hohe Kosten für den Steuerauszug bei der Bank: Kunden sollten sich dies nicht gefallen lassen",
+"link": "https://www.nzz.ch/finanzen/hohe-bankgebuehren-fuer-steuerauszuege-tipps-fuer-anleger-die-steuererklaerung-ld.10096755",
+"text": "Manche Finanzinstitute verlangen hohe Gebühren für den Steuerauszug, auf dem die Wertschriftenpositionen für die Steuererklärung aufgelistet sind. Wer sich nicht «melken» lassen will, sollte einen Wechsel des Anbieters erwägen.",
+"img": "https://img-msp-prod.nzz.ch/2022/03/15/6938e94f-d016-4b05-8cb6-45b7c8f97aeb.jpeg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5504,5504,x1376,y0",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-20T04:30:00+00:00",
+"sum": "Manche Finanzinstitute verlangen hohe Gebühren für den Steuerauszug, auf dem die Wertschriftenpositionen für die Steuererklärung aufgelistet sind. Wer sich nicht «melken» lassen will, sollte einen Wechsel des Anbieters erwägen."
+},
+{
+"id": "94f297a9c647",
+"title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+"link": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+"text": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Strasse. Es kam erneut zu Zusammenstössen mit der Polizei.",
+"img": "https://images.tagesschau.de/image/cf8cfeca-91f5-44c8-b163-b55298f15401/AAABopCSFbM/AAABnSSvrFg/16x9-big/israel-protest-150.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-20T02:36:21+00:00",
+"sum": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Strasse. Es kam erneut zu Zusammenstössen mit der Polizei."
+},
+{
+"id": "b7a829b47799",
+"title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+"link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+"text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
+"img": "https://images.tagesschau.de/image/8d8f51a3-ba26-4d62-b11f-81a222fccc90/AAABopD-C10/AAABnSSvrFg/16x9-big/serbien-298.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-20T01:08:18+00:00",
+"sum": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich."
+},
+{
+"id": "78b0e1030103",
+"title": "Beim Stand von 1:0 – FC Basel – FC Zürich wegen Starkregens abgebrochen",
+"link": "https://www.srf.ch/sport/fussball/super-league/beim-stand-von-1-0-fc-basel-fc-zuerich-wegen-starkregens-abgebrochen",
+"text": "Der mit Spannung erwartete Super-League-Klassiker muss nach einer Viertelstunde unter- und dann ganz abgebrochen werden.",
+"img": "https://www.srf.ch/static/cms/images//320ws/0de2b1f.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-19T23:39:14+00:00",
+"sum": "Der mit Spannung erwartete Super-League-Klassiker muss nach einer Viertelstunde unter- und dann ganz abgebrochen werden."
+},
 {
 "id": "d352e9ccc02f",
 "title": "Wawrinka-Abschied in Genf – Show und Spass – und eine letzte Backhand zum «Fedrinka»-Sieg",
@@ -79,17 +268,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-19T20:52:18+00:00",
 "sum": "Die Schweizer Treibstoff-Importeure haben rund 3 Rappen pro Liter zu viel auf den Preis an der Zapfsäule geschlagen. Politiker reagieren entrüstet, und doch dürfte die Branche damit durchkommen."
-},
-{
-"id": "78b0e1030103",
-"title": "Beim Stand von 1:0 – FC Basel – FC Zürich wegen Starkregens abgebrochen",
-"link": "https://www.srf.ch/sport/fussball/super-league/beim-stand-von-1-0-fc-basel-fc-zuerich-wegen-starkregens-abgebrochen",
-"text": "Der mit Spannung erwartete Super-League-Klassiker muss nach einer Viertelstunde unter- und dann ganz abgebrochen werden.",
-"img": "https://www.srf.ch/static/cms/images//320ws/0de2b1f.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-19T20:47:57+00:00",
-"sum": "Der mit Spannung erwartete Super-League-Klassiker muss nach einer Viertelstunde unter- und dann ganz abgebrochen werden."
 },
 {
 "id": "0ee3c0ea2791",
@@ -422,17 +600,6 @@
 "sum": "Hier finden Sie die weiteren Sport-News des Tages in kompakter Form."
 },
 {
-"id": "35cab8899815",
-"title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
-"link": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
-"text": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
-"img": "https://images.tagesschau.de/image/3df344b2-0241-4d35-8973-0770907f2b77/AAABoo7v_lE/AAABnSSvrFg/16x9-big/festnahme-194.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-19T15:33:42+00:00",
-"sum": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen."
-},
-{
 "id": "6f41d259bc34",
 "title": "Internationale Studie – Sind Nachhaltigkeit und eine hohe Lebensqualität unvereinbar?",
 "link": "https://www.srf.ch/news/wirtschaft/internationale-studie-sind-nachhaltigkeit-und-eine-hohe-lebensqualitaet-unvereinbar",
@@ -596,17 +763,6 @@
 "topic": "Schweiz",
 "date": "2026-12-19T12:27:01+00:00",
 "sum": "Das Vorgehen der Schweiz im Zollstreit mit den USA könnte für die Seco-Chefin Helene Budliger rechtliche Folgen haben."
-},
-{
-"id": "486d269db4c5",
-"title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-"link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
-"text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
-"img": "https://images.tagesschau.de/image/114c531f-0c56-4653-afa9-3956597e1b73/AAABoo1Xi3o/AAABnSSvrFg/16x9-big/rumaenien-366.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-19T12:25:03+00:00",
-"sum": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich."
 },
 {
 "id": "5a45f1175ef4",
@@ -851,17 +1007,6 @@
 "sum": "Provider müssen IP-Adressen künftig drei Monate lang speichern, auch ohne Verdacht. Der Bundesdatenschutzbeauftragte hält das für zu lange. ( Vorratsdatenspeicherung , Datenschutz )"
 },
 {
-"id": "f358600b85ee",
-"title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
-"link": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
-"text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
-"img": "https://images.tagesschau.de/image/7776bee1-cf2b-4960-b428-079e26737d5f/AAABoo1kr4Y/AAABnSSvrFg/16x9-big/chuck-schumer-126.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-19T08:21:55+00:00",
-"sum": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp."
-},
-{
 "id": "44309cda3e96",
 "title": "Waffendeal mit Israel – Warum schlägt das Rüstungsgeschäft in Deutschland kaum Wellen?",
 "link": "https://www.srf.ch/news/international/waffendeal-mit-israel-warum-schlaegt-das-ruestungsgeschaeft-in-deutschland-kaum-wellen",
@@ -983,17 +1128,6 @@
 "sum": "Von Lebkuchen über Vanillekipferl bis zum Gänsebraten: Unsere liebsten Weihnachtsleckereien sind kleine chemische Wunderwerke. Wie entstehen der Geschmack und Duft von Weihnachten? 🎙️"
 },
 {
-"id": "f8a691f0fff4",
-"title": "Kommentar: Wer programmiert hier wen arbeitslos?",
-"link": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Ein Informatikstudium galt lange als Jobgarantie. Mit dem Siegeszug der KI ist diese Gewissheit dahin, meint Oliver Diedrich.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-19T06:00:00+00:00",
-"sum": "Ein Informatikstudium galt lange als Jobgarantie. Mit dem Siegeszug der KI ist diese Gewissheit dahin, meint Oliver Diedrich."
-},
-{
 "id": "95c95445b2e3",
 "title": "Eine Prise Advent: Ein Hauch von Printen",
 "link": "https://www.spektrum.de/news/eine-prise-advent-ein-hauch-von-printen/2348397",
@@ -1058,17 +1192,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-19T04:30:00+00:00",
 "sum": "Sie dämpfen jeden Schritt, halten uns im Gleichgewicht und werden seit Jahrhunderten in enge Korsetts gezwängt: Unsere Füsse sind ein evolutionäres Meisterwerk. Erst wenn sie schmerzen, merken wir, wie viel von ihnen abhängt. Die Kolumne «Hauptsache, gesund»."
-},
-{
-"id": "aaa80cf4b7d8",
-"title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-"link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
-"text": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
-"img": "https://images.tagesschau.de/image/b421c218-3d84-491a-a503-f8a7659bd6fe/AAABooqaN8o/AAABnSSvrFg/16x9-big/breitscheidplatz-156.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-19T04:00:25+00:00",
-"sum": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck."
 },
 {
 "id": "3988539f0b8e",
@@ -1401,28 +1524,6 @@
 "sum": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme."
 },
 {
-"id": "fa2b4ea84b2c",
-"title": "Kontinuität bei SNB-Spitze, Wechsel im Bankrat",
-"link": "https://www.finews.ch/news/banken/75126-snb-nationalbank-bundesrat-martin-schlegel-direktorium-wiederwahl-bankrat-rosalie-beuret-siess",
-"text": "Der Bundesrat hat das gesamte Erweiterte Direktorium der Schweizerischen Nationalbank für weitere sechs Jahre im Amt bestätigt. Zu einem personellen Wechsel kommt es hingegen im Bankrat.",
-"img": "https://www.finews.ch/images/news/2026/12/Banrat_snb.png",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-18T11:23:07+00:00",
-"sum": "Der Bundesrat hat das gesamte Erweiterte Direktorium der Schweizerischen Nationalbank für weitere sechs Jahre im Amt bestätigt. Zu einem personellen Wechsel kommt es hingegen im Bankrat."
-},
-{
-"id": "83a1b308fc29",
-"title": "Bank of Japan hebt Leitzins auf höchsten Stand seit 1995",
-"link": "https://www.nzz.ch/wirtschaft/bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995-ld.10096529",
-"text": "Japans Notenbank hält mit dem US-Fed mit. In der schon dritten Zinsanhebung seit Juni erhöht sie den Leitzins auf 1,5 Prozent. Die Yen-Schwäche schürt Spekulationen über neue Eingriffe am Devisenmarkt.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/18/dcbd9d5f-e06e-42cb-9ec7-728df04865f7.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5149,5149,x1155,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-18T10:50:00+00:00",
-"sum": "Japans Notenbank hält mit dem US-Fed mit. In der schon dritten Zinsanhebung seit Juni erhöht sie den Leitzins auf 1,5 Prozent. Die Yen-Schwäche schürt Spekulationen über neue Eingriffe am Devisenmarkt."
-},
-{
 "id": "615543d6d16d",
 "title": "Wie Kinder Armut erleben – «Ich hätte gerne ein eigenes Zimmer mit Tür»",
 "link": "https://www.srf.ch/news/wirtschaft/wie-kinder-armut-erleben-ich-haette-gerne-ein-eigenes-zimmer-mit-tuer",
@@ -1434,17 +1535,6 @@
 "sum": "Kinder sind besonders häufig armutsgefährdet. Doch die Armut ist in der reichen Schweiz oft unsichtbar."
 },
 {
-"id": "0d8e4fca93d7",
-"title": "MELDUNGEN WIRTSCHAFT - Hacker stehlen Daten von Galaxus-Kunden",
-"link": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
-"text": "Die neuesten Meldungen aus der Wirtschaft.",
-"img": "https://img-msp-prod.nzz.ch/2026/06/29/08f3fc24-e138-40c6-bde9-82bf7b8fe3fd.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-18T10:31:27+00:00",
-"sum": "Die neuesten Meldungen aus der Wirtschaft."
-},
-{
 "id": "c30b79d561b5",
 "title": "Nach Zugeständnissen der Regierung: Bundesrat beschliesst Spritpreisdeckel",
 "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
@@ -1454,39 +1544,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-18T10:23:08+00:00",
 "sum": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen."
-},
-{
-"id": "e723aad64707",
-"title": "Bei Société Générale Schweiz übernimmt Vertriebsleiter als Länderchef",
-"link": "https://www.finews.ch/news/banken/75123-societe-generale-schweiz-laendertchef-enrico-vietti",
-"text": "Die französische Grossbank Société Générale stellt ihre Schweizer Führung neu auf. Der neue Länderchef ist seit 26 Jahren beim französischen Finanzkonzern.",
-"img": "https://www.finews.ch/images/news/2026/12/Enrico_14161.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-18T10:21:00+00:00",
-"sum": "Die französische Grossbank Société Générale stellt ihre Schweizer Führung neu auf. Der neue Länderchef ist seit 26 Jahren beim französischen Finanzkonzern."
-},
-{
-"id": "28be286f0c48",
-"title": "AXA Schweiz bekommt einen neuen VRP",
-"link": "https://www.finews.ch/news/versicherungen/75122-axa-schweiz-vrp-thomas-gerber-antimo-perretta",
-"text": "Bei der AXA Schweiz wird es im kommenden Frühjahr einen Wechsel an der Spitze des Verwaltungsrates geben. Der designierte Nachfolger von Antimo Perretta wurde nun in das Gremium gewählt.",
-"img": "https://www.finews.ch/images/news/2026/12/axa-vrp.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-18T09:51:52+00:00",
-"sum": "Bei der AXA Schweiz wird es im kommenden Frühjahr einen Wechsel an der Spitze des Verwaltungsrates geben. Der designierte Nachfolger von Antimo Perretta wurde nun in das Gremium gewählt."
-},
-{
-"id": "42cc79178808",
-"title": "Gericht hat entschieden: Spital Wetzikon geht in Konkurs",
-"link": "https://www.finews.ch/news/finanzplatz/75119-spital-wetzikon-gzo-konkurs-gericht",
-"text": "Das Bezirksgericht Hinwil hat den Nachlassvertrag des Gesundheitszentrums Zürcher Oberland abgelehnt. Damit ist der Weg in den Konkurs besiegelt.",
-"img": "https://www.finews.ch/images/news/Standard-Bilder/GZO-Spital-Wetzikon_031.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-18T09:12:48+00:00",
-"sum": "Das Bezirksgericht Hinwil hat den Nachlassvertrag des Gesundheitszentrums Zürcher Oberland abgelehnt. Damit ist der Weg in den Konkurs besiegelt."
 },
 {
 "id": "1388012af68f",
@@ -1511,50 +1568,6 @@
 "sum": "Netflix hat sich in den USA die Übertragungsrechte für die nächsten beiden Männer- und Frauen-Weltmeisterschaften bis 2034 gesichert. Dafür soll der Konzern mehrere Milliarden Dollar geboten haben."
 },
 {
-"id": "5fe0ab1a770d",
-"title": "Bei Hypoteq wird der Technologiechef zum CEO",
-"link": "https://www.finews.ch/news/finanzplatz/75118-hypoteq-fisnik-salihu-marco-circelli-hypothekenplattform-makler-finanzierungspartner",
-"text": "Die Zürcher Hypothekenplattform Hypoteq hat die Nachfolge von Marco Circelli intern geregelt. Der neue Firmenchef Fisnik Salihu setzt auf ein Geschäftsmodell, bei dem das eigene Unternehmen im Hintergrund bleibt.",
-"img": "https://www.finews.ch/images/news/2026/12/Fisnik_Salihu.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-18T08:03:48+00:00",
-"sum": "Die Zürcher Hypothekenplattform Hypoteq hat die Nachfolge von Marco Circelli intern geregelt. Der neue Firmenchef Fisnik Salihu setzt auf ein Geschäftsmodell, bei dem das eigene Unternehmen im Hintergrund bleibt."
-},
-{
-"id": "f4033aa5330a",
-"title": "Deutsche V-Bank erhält grünes Licht für Schweizer Depotbank",
-"link": "https://www.finews.ch/news/banken/75116-v-bank-schweiz-zuerich-depotbank-finma-bankbewilligung-vermoegensverwalter-richard-manger",
-"text": "Der Wettbewerb im Schweizer Depotbankgeschäft verschärft sich. Die Münchner V-Bank hat von der Finma die Bewilligung für ihre Zürcher Tochter erhalten. Mehr als 100 unabhängige Vermögensverwalter haben bereits ihr Interesse an einer Zusammenarbeit bekundet.",
-"img": "https://www.finews.ch/images/news/2026/12/Richard Manger_.png",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-18T07:39:27+00:00",
-"sum": "Der Wettbewerb im Schweizer Depotbankgeschäft verschärft sich. Die Münchner V-Bank hat von der Finma die Bewilligung für ihre Zürcher Tochter erhalten. Mehr als 100 unabhängige Vermögensverwalter haben bereits ihr Interesse an einer Zusammenarbeit bekundet."
-},
-{
-"id": "1c8b0ec407bd",
-"title": "KI in der Vermögensverwaltung: Wo Anleger die Grenze ziehen",
-"link": "https://www.finews.ch/news/finanzplatz/75111-pwc-studie-vermoegensverwaltung-2026",
-"text": "Die Kundinnen und Kunden in der Vermögensverwaltung setzten immer öfter auf Künstliche Intelligenz, um sich über Anlagethemen zu informieren. Auch auf Unternehmensseite wird auf KI gesetzt. Trotzdem bleiben laut einer Studie der Unternehmensberatung PwC die persönlichen Beziehungen bei der Frage des Vertrauens entscheidend.",
-"img": "https://www.finews.ch/images/news/Standard-Bilder/beratung-asset-management-vermögen-shutter.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-18T06:26:39+00:00",
-"sum": "Die Kundinnen und Kunden in der Vermögensverwaltung setzten immer öfter auf Künstliche Intelligenz, um sich über Anlagethemen zu informieren. Auch auf Unternehmensseite wird auf KI gesetzt. Trotzdem bleiben laut einer Studie der Unternehmensberatung PwC die persönlichen Beziehungen bei der Frage des Vertrauens entscheidend."
-},
-{
-"id": "b274e3d6119f",
-"title": "Institutionelle Anleger sehen Bitcoin zunehmend als strategisches Reservevermögen",
-"link": "https://www.finews.ch/news/finanzplatz/75105-bitcoin-umfrage-institutionelle-akzeptanz",
-"text": "Die Krypotwährung Bitcoin hat sich einer Umfrage zufolge bei professionelle Anleger und vermögende Privatpersonen als Anlageklasse etabliert. Trotz der hohen Volatilität steige die Akzeptanz als Beimischung zum Portfolio.",
-"img": "https://www.finews.ch/images/news/Standard-Bilder/bitcoin-shutter.webp",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-18T05:40:35+00:00",
-"sum": "Die Krypotwährung Bitcoin hat sich einer Umfrage zufolge bei professionelle Anleger und vermögende Privatpersonen als Anlageklasse etabliert. Trotz der hohen Volatilität steige die Akzeptanz als Beimischung zum Portfolio."
-},
-{
 "id": "3591cd243945",
 "title": "Börsenskandale: Was können die Anleger daraus lernen?",
 "link": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
@@ -1564,39 +1577,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-18T05:08:12+00:00",
 "sum": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber."
-},
-{
-"id": "3552cba06530",
-"title": "Keine chinesischen Autos für 15 Jahre: Die USA wollen ihre Fahrzeugbauer vor günstiger Konkurrenz schützen",
-"link": "https://www.nzz.ch/wirtschaft/keine-chinesischen-autos-fuer-15-jahre-die-usa-wollen-ihre-fahrzeugbauer-vor-guenstiger-konkurrenz-schuetzen-ld.10095715",
-"text": "Der Kongress will mit dem Verbot auch verhindern, dass China Autos und Software als Spionagewerkzeug missbrauchen kann. Der amerikanische Markt wird zunehmend zur protegierten Insel.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/17/2c594937-7af4-4acf-99d9-5530998dc6c1.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3667,3667,x1194,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-18T04:30:00+00:00",
-"sum": "Der Kongress will mit dem Verbot auch verhindern, dass China Autos und Software als Spionagewerkzeug missbrauchen kann. Der amerikanische Markt wird zunehmend zur protegierten Insel."
-},
-{
-"id": "276f5f815b41",
-"title": "UBS und EU-Banken geraten wegen Regulierung noch weiter ins Hintertreffen",
-"link": "https://www.nzz.ch/wirtschaft/ubs-und-europaeische-grossbanken-geraten-wegen-regulierung-noch-weiter-ins-hintertreffen-ld.10095296",
-"text": "Die von US-Präsident Donald Trump vorangetriebene Deregulierung des Finanzsektors verschafft US-Banken einen Wettbewerbsvorteil. In der Schweiz und in Europa priorisieren die Behörden die Sicherheit.",
-"img": "https://img-msp-prod.nzz.ch/2026/10/31/f7d008cf-9475-46f5-a343-9ef72e76917e.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3907,3907,x1123,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-18T04:30:00+00:00",
-"sum": "Die von US-Präsident Donald Trump vorangetriebene Deregulierung des Finanzsektors verschafft US-Banken einen Wettbewerbsvorteil. In der Schweiz und in Europa priorisieren die Behörden die Sicherheit."
-},
-{
-"id": "cb39e278f476",
-"title": "Peter Weber will den Händler Spar retten – kann das gelingen? «Wir können schon rechnen», sagt der neue Besitzer",
-"link": "https://www.nzz.ch/wirtschaft/peter-weber-will-den-haendler-spar-retten-kann-das-gelingen-wir-koennen-schon-rechnen-sagt-der-neue-besitzer-ld.10056081",
-"text": "Die Investition in die Schweizer Spar-Läden hatte sich für die ehemaligen Eigentümer aus Südafrika nicht gelohnt. Nun will es ein Finanzmarktexperte mit Unterstützung von Basler Familien besser machen.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/15/ec7dca09-c316-43ec-ae8c-586773f79ba8.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3998,3998,x94,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-18T04:30:00+00:00",
-"sum": "Die Investition in die Schweizer Spar-Läden hatte sich für die ehemaligen Eigentümer aus Südafrika nicht gelohnt. Nun will es ein Finanzmarktexperte mit Unterstützung von Basler Familien besser machen."
 },
 {
 "id": "923c6330b469",
@@ -1630,17 +1610,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-17T17:52:20+00:00",
 "sum": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack."
-},
-{
-"id": "c8fac61e5c54",
-"title": "Insiderhandel ist kein Kavaliersdelikt mehr. Der Finanzchef des Pharmazulieferers Skan tritt ab",
-"link": "https://www.nzz.ch/wirtschaft/insiderhandel-ist-kein-kavaliersdelikt-mehr-der-finanzchef-des-pharmazulieferers-skan-tritt-ab-ld.10095346",
-"text": "Ein Topmanager beim Baselbieter Anlagenbauer Skan hat beim Aktienkauf angeblich Insiderwissen genutzt. Das Bundesstrafgericht verurteilte ihn zu einer bedingten Gefängnisstrafe. Die meisten Fälle von Insiderhandel werden nicht bekannt.",
-"img": "https://img-msp-prod.nzz.ch/2021/9/17/eaec7337-d47d-4d0d-9ff4-091d4c81dc3f.jpeg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2961,2961,x0,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-17T15:54:17+00:00",
-"sum": "Ein Topmanager beim Baselbieter Anlagenbauer Skan hat beim Aktienkauf angeblich Insiderwissen genutzt. Das Bundesstrafgericht verurteilte ihn zu einer bedingten Gefängnisstrafe. Die meisten Fälle von Insiderhandel werden nicht bekannt."
 },
 {
 "id": "d7b45acef557",
@@ -1687,17 +1656,6 @@
 "sum": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger."
 },
 {
-"id": "4d244183f48c",
-"title": "EZB erhöht Leitzinsen – BoE überrascht mit Pause",
-"link": "https://www.finews.ch/news/finanzplatz/75101-ezb-boe-zinsentscheidung-dezember-2026",
-"text": "Die Europäische Zentralbank hat die Leitzinsen wie erwartet angehoben. In London hat die Bank of England entgegen den Erwartungen eine Pause eingelegt.",
-"img": "https://www.finews.ch/images/news/Standard-Bilder/zinsen-notenbanken-shutter1.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-17T12:50:08+00:00",
-"sum": "Die Europäische Zentralbank hat die Leitzinsen wie erwartet angehoben. In London hat die Bank of England entgegen den Erwartungen eine Pause eingelegt."
-},
-{
 "id": "f2e6f1cc88e1",
 "title": "Wegen KI-Boom – Wieso der Leiterplatten-Mangel für die Wirtschaft ein Problem ist",
 "link": "https://www.srf.ch/news/wirtschaft/wegen-ki-boom-wieso-der-leiterplatten-mangel-fuer-die-wirtschaft-ein-problem-ist",
@@ -1718,50 +1676,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-17T10:21:37+00:00",
 "sum": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023."
-},
-{
-"id": "5bf689502f14",
-"title": "Postfinance besetzt zwei Positionen in der Geschäftsleitung neu",
-"link": "https://www.finews.ch/news/banken/75094-postfinance-geschaeftsleitung-privatkunden-coo",
-"text": "Postfinance beruft zwei neue Geschäftsleitungsmitglieder. Der Chief Compliance Officer ist neu auf der obersten Managementebene angesiedelt und kommt von Julius Bär.",
-"img": "https://www.finews.ch/images/news/Standard-Bilder/postfinance.webp",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-17T09:47:19+00:00",
-"sum": "Postfinance beruft zwei neue Geschäftsleitungsmitglieder. Der Chief Compliance Officer ist neu auf der obersten Managementebene angesiedelt und kommt von Julius Bär."
-},
-{
-"id": "ce274e4caaf7",
-"title": "Peter Becker: «Hyperscaler werden nach den Financials zur wichtigsten Branche»",
-"link": "https://www.finews.ch/news/finanzplatz/75092-peter-becker-capitalgroup-hyperscaler-unternehmensanleihen-investmentgrade-staatsanleihen-crowdingout-frankreich",
-"text": "Die Bedeutung der Hyperscaler für die Wirtschaft nimmt laufend zu. Allerdings gibt es für den Begriff bis heute keine international anerkannte Definition. Peter Becker von Capital Group analysiert, wie sich der Anleihenmarkt durch den KI-Boom verändert hat. Und er nennt das Renditeniveau für französische Staatspapiere, bei dem die Europäische Zentralbank aktiv werden würde.",
-"img": "https://www.finews.ch/images/news/2026/12/Peter-Becker-Capital-Group.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-17T09:30:14+00:00",
-"sum": "Die Bedeutung der Hyperscaler für die Wirtschaft nimmt laufend zu. Allerdings gibt es für den Begriff bis heute keine international anerkannte Definition. Peter Becker von Capital Group analysiert, wie sich der Anleihenmarkt durch den KI-Boom verändert hat. Und er nennt das Renditeniveau für französische Staatspapiere, bei dem die Europäische Zentralbank aktiv werden würde."
-},
-{
-"id": "8afe376b0401",
-"title": "Minus drei Grad statt flüssigen Stickstoffs: So nah war man einem Supraleiter bei Raumtemperatur noch nie",
-"link": "https://www.nzz.ch/wissenschaft/minus-drei-grad-statt-fluessigem-stickstoff-so-nah-war-man-einem-supraleiter-bei-raumtemperatur-noch-nie-ld.10092012",
-"text": "Forscher haben ein Material entdeckt, das bei minimaler Kühlung seinen elektrischen Widerstand verliert. Praktischen Anwendungen in Stromnetzen steht aber eine entscheidende Hürde im Weg.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/16/a67cea6b-e19c-4c34-9d1f-d38a3d1b0d33.png?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=843,843,x132,y372",
-"source": "NZZ",
-"topic": "Wissenschaft",
-"date": "2026-12-17T07:54:25+00:00",
-"sum": "Forscher haben ein Material entdeckt, das bei minimaler Kühlung seinen elektrischen Widerstand verliert. Praktischen Anwendungen in Stromnetzen steht aber eine entscheidende Hürde im Weg."
-},
-{
-"id": "1a637b2b1e9f",
-"title": "Familienvermögen: Was die nächste Generation wirklich erben sollte",
-"link": "https://www.finews.ch/news/finanzplatz/75088-arya-banque-privee-shanu-hinduja-familienvermoegen-nachfolge-urteilskraft",
-"text": "Familienvermögen über Generationen hinweg zu bewahren, erfordert mehr als finanzielle Disziplin. Ebenso wichtig ist es, jene Urteilskraft und Werte weiterzugeben, die einen verantwortungsvollen Umgang mit dem Vermögen erst ermöglichen, schreibt Shanu S.P. Hinduja von ARYA Banque Privée.",
-"img": "https://www.finews.ch/images/news/2026/12/Shanu S.P. Hinduja.png",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-17T07:47:52+00:00",
-"sum": "Familienvermögen über Generationen hinweg zu bewahren, erfordert mehr als finanzielle Disziplin. Ebenso wichtig ist es, jene Urteilskraft und Werte weiterzugeben, die einen verantwortungsvollen Umgang mit dem Vermögen erst ermöglichen, schreibt Shanu S.P. Hinduja von ARYA Banque Privée."
 },
 {
 "id": "ad2b211410c8",
@@ -1795,17 +1709,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-17T05:47:26+00:00",
 "sum": "Hernández de Cos folgt auf Christine Lagarde, die zum 7. Februar 2027 vorzeitig von ihrem Posten abtritt."
-},
-{
-"id": "dcc9bcd1057d",
-"title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-"link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
-"text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
-"img": "https://images.tagesschau.de/image/73caf244-5f2a-458f-9fd0-9be76a3603d5/AAABohxA2Y0/AAABnSSvrFg/16x9-big/de-cos-106.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Wirtschaft",
-"date": "2026-12-16T23:29:23+00:00",
-"sum": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde."
 }
 ]
 }
