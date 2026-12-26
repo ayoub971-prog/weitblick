@@ -1,8 +1,85 @@
 {
-"updated": "2026-12-26T00:06:53+00:00",
+"updated": "2026-12-26T06:00:11+00:00",
 "ai": false,
 "errors": [],
 "items": [
+{
+"id": "390f34a080c9",
+"title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
+"link": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-26T05:30:00+00:00",
+"sum": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten."
+},
+{
+"id": "c0c1a4462d45",
+"title": "Eierengpass in der Schweiz: Bürokratie und hohe Nachfrage treiben Importe in die Höhe",
+"link": "https://www.nzz.ch/wirtschaft/eier-engpass-in-der-schweiz-buerokratie-und-hohe-nachfrage-treiben-importe-in-die-hoehe-ld.10100238",
+"text": "Der Eierkonsum steigt. Doch die heimische Produktion kann nicht Schritt halten. Platzmangel, Vorschriften und Einsprachen erschweren den Bau neuer Hühnerställe.",
+"img": "https://img-msp-prod.nzz.ch/2026/11/14/ba6ba099-17e0-48fc-ab3d-b49767308f0f.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2264,2264,x703,y256",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-26T04:30:00+00:00",
+"sum": "Der Eierkonsum steigt. Doch die heimische Produktion kann nicht Schritt halten. Platzmangel, Vorschriften und Einsprachen erschweren den Bau neuer Hühnerställe."
+},
+{
+"id": "9cd60a354a2e",
+"title": "SERIE - Dieses Münchner Unternehmen revolutioniert mit KI die Arbeitswelt – und jetzt auch die Polizei",
+"link": "https://www.nzz.ch/wirtschaft/dieses-muenchner-unternehmen-revolutioniert-mit-ki-die-arbeitswelt-und-jetzt-auch-die-polizei-ld.10086546",
+"text": "Celonis ist eines der wertvollsten Startups Deutschlands. Es will beweisen, dass deutsche Tech-Firmen den Amerikanern sehr wohl etwas entgegensetzen können. Teil 3 der NZZ-Weihnachtsserie «Woher kommt Deutschlands Wohlstand in Zukunft?»",
+"img": "https://img-msp-prod.nzz.ch/2026/12/15/8cb440ba-ae7a-43cf-9c60-5007c627bd1a.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
+"source": "NZZ",
+"topic": "Wirtschaft",
+"date": "2026-12-26T04:30:00+00:00",
+"sum": "Celonis ist eines der wertvollsten Startups Deutschlands. Es will beweisen, dass deutsche Tech-Firmen den Amerikanern sehr wohl etwas entgegensetzen können. Teil 3 der NZZ-Weihnachtsserie «Woher kommt Deutschlands Wohlstand in Zukunft?»"
+},
+{
+"id": "4c9c03346a20",
+"title": "Chile schliesst Kupfermine wegen Umweltzerstörung",
+"link": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+"text": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.",
+"img": "https://images.tagesschau.de/image/0218edf3-e4bd-4829-8957-0c80f2a571b3/AAABoq_iZhQ/AAABnSSvrFg/16x9-big/chile-kupfermine-102.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-26T02:51:34+00:00",
+"sum": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand."
+},
+{
+"id": "b4a4ba2cbdd3",
+"title": "Finnland meldet Luftraumverletzung durch Russland",
+"link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+"text": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Aussenministerium.",
+"img": "https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-26T02:51:00+00:00",
+"sum": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Aussenministerium."
+},
+{
+"id": "59a68cc37701",
+"title": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+"link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+"text": "Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben.",
+"img": "https://images.tagesschau.de/image/605179ec-172a-406b-9ea9-9b766edba7bf/AAABorDNdx0/AAABnSSvrFg/16x9-big/kiew-604.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-26T02:50:56+00:00",
+"sum": "Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben."
+},
+{
+"id": "2397f176f273",
+"title": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
+"link": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-26T00:39:00+00:00",
+"sum": "Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen."
+},
 {
 "id": "249d9462de74",
 "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
@@ -184,7 +261,7 @@
 "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
 "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
 "text": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
-"img": "https://images.tagesschau.de/image/a37984fa-3a25-4c63-bb9b-6c523c98d563/AAABoq9lpN0/AAABnSSvrFg/16x9-big/wdr-das-haus-in-juelich-wird-abgerissen-100.jpg?width=1920",
+"img": "https://images.tagesschau.de/image/a37984fa-3a25-4c63-bb9b-6c523c98d563/AAABorDkWc0/AAABnSSvrFg/16x9-big/wdr-das-haus-in-juelich-wird-abgerissen-100.jpg?width=1920",
 "source": "Tagesschau",
 "topic": "Welt",
 "date": "2026-12-25T16:11:00+00:00",
@@ -598,17 +675,6 @@
 "sum": "Im Kosovo leben über 93 Prozent Muslime. Doch sie feiern Weihnachten mit viel Leidenschaft und Lichterglanz."
 },
 {
-"id": "cff14bdcf32a",
-"title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
-"link": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
-"text": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
-"img": "https://images.tagesschau.de/image/6d47d418-bda5-4ceb-b210-22f821d91833/AAABoqiBNeQ/AAABnSSvrFg/16x9-big/klingbeil-merz-174.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-25T08:23:47+00:00",
-"sum": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald."
-},
-{
 "id": "c30af9d946e6",
 "title": "Rainer Goebel: High-Res fMRI in Clinical Application",
 "link": "https://www.spektrum.de/video/rainer-goebel-high-res-fmri-in-clinical-application/2360298",
@@ -618,17 +684,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-25T08:15:26+00:00",
 "sum": "Rainer Goebel gab beim Ehrensymposium für Henning Scheich am LIN in Magdeburg einen beeindruckenden Einblick in die Forschung zum Einsatz von fMRI zB bei Depres"
-},
-{
-"id": "7f0ffb952d59",
-"title": "Astronauten im Ausseneinsatz zur Reparatur der ISS",
-"link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
-"text": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Ausseneinsatz aufbrechen - konnten das Problem aber noch nicht lösen.",
-"img": "https://images.tagesschau.de/image/63da1c7b-6080-4e3f-9fd7-435dbda3137d/AAABoqwvBME/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-102.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-25T08:05:40+00:00",
-"sum": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Ausseneinsatz aufbrechen - konnten das Problem aber noch nicht lösen."
 },
 {
 "id": "da4bac5b2b03",
@@ -673,17 +728,6 @@
 "topic": "Tech",
 "date": "2026-12-25T08:00:00+00:00",
 "sum": ".NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer."
-},
-{
-"id": "b5ffd510a26c",
-"title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmassnahmen",
-"link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
-"text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
-"img": "https://images.tagesschau.de/image/80ed989c-d3e8-47cc-9e2b-90cb8c5b8492/AAABoqwlTd4/AAABnSSvrFg/16x9-big/usa-trump-246.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-25T07:40:55+00:00",
-"sum": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe."
 },
 {
 "id": "bd2423218a78",
@@ -895,17 +939,6 @@
 "sum": "Die Redaktionen von heise wünschen eine erfreuliche, erholsame und friedliche Zeit zwischen den Jahren. Wir halten Sie in den kommenden Tagen auf dem Laufenden."
 },
 {
-"id": "b50397c83768",
-"title": "Top 10: Speicher für Balkonkraftwerk im Test – ohne Cloud, lokal steuerbar",
-"link": "https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Wir zeigen die besten Speicher für Balkonkraftwerke. Viele Modelle lassen sich inzwischen lokal über Home Assistant ansteuern.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-24T15:58:00+00:00",
-"sum": "Wir zeigen die besten Speicher für Balkonkraftwerke. Viele Modelle lassen sich inzwischen lokal über Home Assistant ansteuern."
-},
-{
 "id": "423c38344f42",
 "title": "1. Station nach YB-Entlassung – Zurück im Trainerbusiness: Contini übernimmt den FC Aarau",
 "link": "https://www.srf.ch/sport/fussball/challenge-league/1-station-nach-yb-entlassung-zurueck-im-trainerbusiness-contini-uebernimmt-den-fc-aarau",
@@ -915,17 +948,6 @@
 "topic": "Sport",
 "date": "2026-12-24T15:41:04+00:00",
 "sum": "Der 52-Jährige ist nach rund einem Jahr ohne Anstellung neu für den Challenge-League-Achten verantwortlich."
-},
-{
-"id": "a0fcb247283a",
-"title": "WhatsApp: Private Chats werden postquantensicher",
-"link": "https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Meta will die Umstellung seiner Dienste auf postquantensichere Verschlüsselung bis Ende 2027 vollzogen haben. Den Anfang machen Einzelchats in WhatsApp.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-24T15:21:00+00:00",
-"sum": "Meta will die Umstellung seiner Dienste auf postquantensichere Verschlüsselung bis Ende 2027 vollzogen haben. Den Anfang machen Einzelchats in WhatsApp."
 },
 {
 "id": "c0bcaffd8a69",
@@ -1575,83 +1597,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-23T06:23:23+00:00",
 "sum": "Raiffeisen Schweiz treibt den Ausbau des Firmenkundengeschäfts auch personell voran. Ein erfahrener Spezialist der UBS übernimmt im kommenden Frühjahr die Leitung des Bereichs KMU & Firmenkundenzentren."
-},
-{
-"id": "7d2bc85859b2",
-"title": "Wenn Unternehmen für einen guten Zweck spenden",
-"link": "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
-"text": "Deutsche Unternehmen spenden jedes Jahr rund zwei Milliarden Euro. Warum die Firmen solche freiwilligen Zuwendungen leisten - und wer davon besonders profitiert. Von Antonia Marquardt.",
-"img": "https://images.tagesschau.de/image/473d79ed-446d-48b6-bbaa-ee35b2264129/AAABoolfRO8/AAABnSSvrFg/16x9-big/euro-342.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Wirtschaft",
-"date": "2026-12-23T05:45:09+00:00",
-"sum": "Deutsche Unternehmen spenden jedes Jahr rund zwei Milliarden Euro. Warum die Firmen solche freiwilligen Zuwendungen leisten - und wer davon besonders profitiert. Von Antonia Marquardt."
-},
-{
-"id": "26b12af3a44b",
-"title": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
-"link": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
-"text": "In den USA bauen grosse Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
-"img": "https://images.tagesschau.de/image/ad1a8866-b145-4c60-a1cf-7c6de8a57743/AAABop1HlYI/AAABnSSvrFg/16x9-big/drohne-534.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Wirtschaft",
-"date": "2026-12-23T05:43:58+00:00",
-"sum": "In den USA bauen grosse Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow."
-},
-{
-"id": "5db4f8d29788",
-"title": "LGT schlägt bei den Australian Open auf",
-"link": "https://www.finews.ch/news/banken/75181-ubs-formel-1-bnp-paribas-french-open-internationale-banken-grossveranstaltungen-liechtensteinische-lgt-internationale-tennisbuehne",
-"text": "Ob UBS in der Formel 1 oder BNP Paribas bei den French Open: Internationale Banken nutzen sportliche Grossveranstaltungen als Plattform für die Kundenpflege und zur Stärkung ihrer Marke. Nun setzt auch die liechtensteinische LGT verstärkt auf die internationale Tennisbühne.",
-"img": "https://www.finews.ch/images/news/2026/12/ao.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-23T05:26:54+00:00",
-"sum": "Ob UBS in der Formel 1 oder BNP Paribas bei den French Open: Internationale Banken nutzen sportliche Grossveranstaltungen als Plattform für die Kundenpflege und zur Stärkung ihrer Marke. Nun setzt auch die liechtensteinische LGT verstärkt auf die internationale Tennisbühne."
-},
-{
-"id": "bc909a541f43",
-"title": "400 000 Dollar Gewinn mit einer Wette auf Maduros Festnahme: Jetzt verbietet der amerikanische Kongress Wetten auf Krieg und Tod",
-"link": "https://www.nzz.ch/wirtschaft/400-000-dollar-gewinn-mit-einer-wette-auf-maduros-festnahme-jetzt-verbietet-der-amerikanische-kongress-wetten-auf-krieg-und-tod-ld.10099509",
-"text": "Auf Onlinewettbörsen setzen Nutzer Milliardenbeträge ein. Bisher haben sie vor allem durch zwielichtige Geschäfte Schlagzeilen gemacht. Jetzt sollen die Plattformen strenger reguliert werden.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/22/96d50150-6bc7-4a45-a380-1aacfcc876b9.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1261,1261,x21,y1239",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-23T04:30:00+00:00",
-"sum": "Auf Onlinewettbörsen setzen Nutzer Milliardenbeträge ein. Bisher haben sie vor allem durch zwielichtige Geschäfte Schlagzeilen gemacht. Jetzt sollen die Plattformen strenger reguliert werden."
-},
-{
-"id": "e4f03f144b15",
-"title": "INTERVIEW - «Das neue Konzept war von Anfang an schlecht durchdacht», sagt der neue Globus-Chef zum Problemfall am Bellevue",
-"link": "https://www.nzz.ch/wirtschaft/das-neue-konzept-war-von-anfang-an-schlecht-durchdacht-sagt-der-neue-globus-chef-zum-problemfall-am-bellevue-ld.10086335",
-"text": "Die krisengeschüttelte Warenhauskette Globus schafft den Turnaround. Pierluigi Cocchini, Europa-Chef der thailändischen Globus-Eigentümerin, spricht über seinen Sanierungskurs, die Krise der Luxusmarken und den Schweizer Appetit auf Panettone.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/22/9fa06cd6-2bdd-43d5-a05a-c4241860b00b.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2836,2836,x1950,y35",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-23T04:30:00+00:00",
-"sum": "Die krisengeschüttelte Warenhauskette Globus schafft den Turnaround. Pierluigi Cocchini, Europa-Chef der thailändischen Globus-Eigentümerin, spricht über seinen Sanierungskurs, die Krise der Luxusmarken und den Schweizer Appetit auf Panettone."
-},
-{
-"id": "839e7d1d5f29",
-"title": "Eine Frau verfiel 30 Jahre lang regelmässig in eine Art Winterschlaf",
-"link": "https://www.nzz.ch/wissenschaft/forscher-entdecken-frau-erlebte-30-jahre-lang-winterschlaf-phasen-ld.10098621",
-"text": "Der Zustand der Patientin ähnelte teilweise dem Winterschlaf von Tieren. Von der Post-mortem-Analyse ihres Gehirns könnten Schwerkranke ebenso wie Astronauten profitieren. Vor allem eine besondere Gehirnregion wies mehrere Anomalien auf.",
-"img": "https://img-msp-prod.nzz.ch/2021/11/17/fbdab139-b6e9-4ebf-b9d6-f6e078a0331b.jpeg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2166,2166,x692,y0",
-"source": "NZZ",
-"topic": "Wissenschaft",
-"date": "2026-12-23T04:30:00+00:00",
-"sum": "Der Zustand der Patientin ähnelte teilweise dem Winterschlaf von Tieren. Von der Post-mortem-Analyse ihres Gehirns könnten Schwerkranke ebenso wie Astronauten profitieren. Vor allem eine besondere Gehirnregion wies mehrere Anomalien auf."
-},
-{
-"id": "6f334aa9f9f9",
-"title": "KOMMENTAR - Das Thema Masken hat die Gesellschaft gespalten – noch immer werden sie viel zu selten getragen",
-"link": "https://www.nzz.ch/meinung/das-thema-masken-hat-die-gesellschaft-gespalten-noch-immer-werden-sie-viel-zu-selten-getragen-ld.10094297",
-"text": "Für die Wissenschaft gibt es keinen Zweifel: Wenn erkältete Menschen Masken tragen, stecken sie weniger Menschen an. Deshalb wäre es höflich, sie aufzusetzen. Warum macht es dann fast niemand?",
-"img": "https://img-msp-prod.nzz.ch/2026/11/07/d2c2cc75-3398-4f21-9389-a8da808a991b.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4311,4311,x1078,y0",
-"source": "NZZ",
-"topic": "Wissenschaft",
-"date": "2026-12-23T04:25:00+00:00",
-"sum": "Für die Wissenschaft gibt es keinen Zweifel: Wenn erkältete Menschen Masken tragen, stecken sie weniger Menschen an. Deshalb wäre es höflich, sie aufzusetzen. Warum macht es dann fast niemand?"
 }
 ]
 }
