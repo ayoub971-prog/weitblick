@@ -1,18 +1,150 @@
 {
-"updated": "2026-12-27T18:53:57+00:00",
+"updated": "2026-12-27T23:58:20+00:00",
 "ai": false,
 "errors": [],
 "items": [
 {
-"id": "b42c3f3c8458",
-"title": "Premier League am Sonntag – Manchester United verlässt dank 2:0-Sieg das Tabellenende",
-"link": "https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-manchester-united-verlaesst-dank-2-0-sieg-das-tabellenende",
+"id": "33a5bb924bba",
+"title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+"link": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+"text": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
+"img": "https://images.tagesschau.de/image/bf207a77-7b7d-44aa-beb6-560ca97ea374/AAABorlixGg/AAABnSSvrFg/16x9-big/radomir-saicic-108.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-27T23:36:34+00:00",
+"sum": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen."
+},
+{
+"id": "7bc028b9594b",
+"title": "Präsidentschaftswahl – Laut vorläufigen Daten: Saicic gewinnt Wahl in Serbien klar",
+"link": "https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar",
+"text": "Der Favorit Saicic soll 83.7 Prozent der Stimmen erhalten haben. Aufgestellt hatte ihn die Studentenbewegung.",
+"img": "https://www.srf.ch/static/cms/images//320ws/33215b.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-27T22:09:59+00:00",
+"sum": "Der Favorit Saicic soll 83.7 Prozent der Stimmen erhalten haben. Aufgestellt hatte ihn die Studentenbewegung."
+},
+{
+"id": "0573891d3e98",
+"title": "Darts-WM in London – Schindlers 9-Darter, Greaves weiter: Historisches im «Ally Pally»",
+"link": "https://www.srf.ch/sport/mehr-sport/darts-wm-in-london-schindlers-9-darter-greaves-weiter-historisches-im-ally-pally",
+"text": "Der Deutsche Martin Schindler erreicht mit einem 9-Darter einen Meilenstein. Beau Greaves schreibt weiter Geschichte.",
+"img": "https://www.srf.ch/static/cms/images//320ws/185f2e.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-27T22:08:00+00:00",
+"sum": "Der Deutsche Martin Schindler erreicht mit einem 9-Darter einen Meilenstein. Beau Greaves schreibt weiter Geschichte."
+},
+{
+"id": "fb6d401d56a5",
+"title": "Höchste Pleite seit 1984 – 1:11-Klatsche: HC Davos wird von den «College Boys» vorgeführt",
+"link": "https://www.srf.ch/sport/eishockey/spengler-cup/hoechste-pleite-seit-1984-1-11-klatsche-hc-davos-wird-von-den-college-boys-vorgefuehrt",
+"text": "Der HC Davos geht in seinem ersten Spiel am Spengler Cup gegen die US Collegiate Selects sang- und klanglos unter.",
+"img": "https://www.srf.ch/static/cms/images//320ws/4ee9baf.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-27T21:39:14+00:00",
+"sum": "Der HC Davos geht in seinem ersten Spiel am Spengler Cup gegen die US Collegiate Selects sang- und klanglos unter."
+},
+{
+"id": "d4e727c47530",
+"title": "Premier League am Sonntag – Manchester United verlässt Tabellenende – Arsenal patzt",
+"link": "https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-manchester-united-verlaesst-tabellenende-arsenal-patzt",
 "text": "Das Team von Mauricio Pochettino kann nach dem Heimsieg gegen Dan Ndoyes Nottingham etwas aufatmen.",
 "img": "https://www.srf.ch/static/cms/images//320ws/7c0c47.webp",
 "source": "SRF",
 "topic": "Sport",
-"date": "2026-12-27T18:40:17+00:00",
+"date": "2026-12-27T20:54:11+00:00",
 "sum": "Das Team von Mauricio Pochettino kann nach dem Heimsieg gegen Dan Ndoyes Nottingham etwas aufatmen."
+},
+{
+"id": "5590a4cb0e65",
+"title": "Kuba-Konflikt – US-Abgeordnete warnen Trump vor Militärschlag gegen Kuba",
+"link": "https://www.srf.ch/news/international/kuba-konflikt-us-abgeordnete-warnen-trump-vor-militaerschlag-gegen-kuba",
+"text": "Ein Angriff auf Kuba ohne Kongress wäre illegal, warnen Demokraten. Auch einige Republikaner sind besorgt.",
+"img": "https://www.srf.ch/static/cms/images//320ws/27e190.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-27T20:38:41+00:00",
+"sum": "Ein Angriff auf Kuba ohne Kongress wäre illegal, warnen Demokraten. Auch einige Republikaner sind besorgt."
+},
+{
+"id": "d2d5fb7af72e",
+"title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
+"link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
+"text": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
+"img": "https://images.tagesschau.de/image/9d7048ea-7f4e-4492-921a-1eca406ed856/AAABorj0ha8/AAABnSSvrFg/16x9-big/usa-kriegsschiff-kuba-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-27T20:12:12+00:00",
+"sum": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?"
+},
+{
+"id": "67d70c614d25",
+"title": "40C3: Warum die EU-Staaten die EUDI-Wallet-Frist gerissen haben",
+"link": "https://www.heise.de/news/40C3-Warum-die-EU-Staaten-die-EUDI-Wallet-Frist-gerissen-haben-11572233.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Bianca Kastl erklärt auf dem 40C3, warum die EU-Staaten die EUDI-Wallet-Frist verpasst haben und was bei Funktionen und Zertifizierung noch offen ist.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-27T19:51:00+00:00",
+"sum": "Bianca Kastl erklärt auf dem 40C3, warum die EU-Staaten die EUDI-Wallet-Frist verpasst haben und was bei Funktionen und Zertifizierung noch offen ist."
+},
+{
+"id": "e856352f85b7",
+"title": "Final Four in Kriens – Kadetten Schaffhausen zum 12. Mal Cupsieger",
+"link": "https://www.srf.ch/sport/mehr-sport/handball/final-four-in-kriens-kadetten-schaffhausen-zum-12-mal-cupsieger",
+"text": "Titelverteidigung geglückt: Die Kadetten Schaffhausen besiegen Stäfa im Final klar und holen wie schon 2025 den Cupsieg.",
+"img": "https://www.srf.ch/static/cms/images//320ws/5d4a11.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-27T19:32:20+00:00",
+"sum": "Titelverteidigung geglückt: Die Kadetten Schaffhausen besiegen Stäfa im Final klar und holen wie schon 2025 den Cupsieg."
+},
+{
+"id": "bf2a2e3a22fa",
+"title": "Erneut Tote bei russischen Angriffen in der Ukraine",
+"link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+"text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+"img": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-27T19:19:57+00:00",
+"sum": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein."
+},
+{
+"id": "e6cb4c1ced4f",
+"title": "Technikrennen in Gosau – Nach 34 Jahren sind die Frauen zurück in Oberösterreich",
+"link": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/technikrennen-in-gosau-nach-34-jahren-sind-die-frauen-zurueck-in-oberoesterreich",
+"text": "Am Montag und Dienstag kommt das 2000-Seelen-Dorf Gosau zu seiner Weltcup-Premiere.",
+"img": "https://www.srf.ch/static/cms/images//320ws/ca6875.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-27T19:03:38+00:00",
+"sum": "Am Montag und Dienstag kommt das 2000-Seelen-Dorf Gosau zu seiner Weltcup-Premiere."
+},
+{
+"id": "8566ecef427b",
+"title": "Die besten Saugroboter im Test: Aufzug für die Wischmopps, Greifarm für Socken",
+"link": "https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-die-wischmopps-greifarm-fuer-socken/2dxtvlp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Saugroboter mit Wischfunktion erleichtern den Alltag. Wir zeigen die besten Modelle mit Reinigungsstation aus über 150 Tests.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-27T19:00:00+00:00",
+"sum": "Saugroboter mit Wischfunktion erleichtern den Alltag. Wir zeigen die besten Modelle mit Reinigungsstation aus über 150 Tests."
+},
+{
+"id": "619e0b98e9d0",
+"title": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
+"link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
+"text": "Tausende Menschen wollten in Kameruns Hauptstadt zu einem Rap-Konzert. Der Andrang wurde unterschätzt, es kam zu einer Massenpanik. Die Zahl der Toten und Verletzten könnte noch steigen.",
+"img": "https://images.tagesschau.de/image/ee90da30-c000-423b-974c-e1db158aaa2a/AAABorgzzig/AAABnSSvrFg/16x9-big/konzert-jaunde-tiakola-massenpanik-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-27T18:56:23+00:00",
+"sum": "Tausende Menschen wollten in Kameruns Hauptstadt zu einem Rap-Konzert. Der Andrang wurde unterschätzt, es kam zu einer Massenpanik. Die Zahl der Toten und Verletzten könnte noch steigen."
 },
 {
 "id": "bba9bf5491a8",
@@ -41,7 +173,7 @@
 "title": "Nordrhein-Westfalen: Polizei findet nach Explosion Sprengstoff in Wohnhaus",
 "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html",
 "text": "Nach einer Explosion im nordrhein-westfälischen Jülich hat die Polizei Sprengstoff in einem Wohnhaus gefunden. Der 18-jährige Sohn wird vermisst, die Rettungskräfte vermuten ihn unter den Trümmern. Das Haus ist einsturzgefährdet.",
-"img": "https://images.tagesschau.de/image/7c3243ba-fffb-43ef-a0ef-15a81f0d9c68/AAABorjPUos/AAABnSSvrFg/16x9-big/wdr-drohnenaufnahme-explosion-juelich-100.jpg?width=1920",
+"img": "https://images.tagesschau.de/image/7c3243ba-fffb-43ef-a0ef-15a81f0d9c68/AAABorkYsh4/AAABnSSvrFg/16x9-big/wdr-drohnenaufnahme-explosion-juelich-100.jpg?width=1920",
 "source": "Tagesschau",
 "topic": "Welt",
 "date": "2026-12-27T18:13:00+00:00",
@@ -136,17 +268,6 @@
 "sum": "Ein erster Anlauf war an Heiligabend trotz mehrerer Stunden Arbeit gescheitert - jetzt haben Astronauten der Internationalen Raumstation einen neuen Versuch gestartet, ein defektes Kühlsystem zu reparieren."
 },
 {
-"id": "619e0b98e9d0",
-"title": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
-"link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
-"text": "Tausende Menschen wollten in Kameruns Hauptstadt zu einem Rap-Konzert. Der Andrang wurde unterschätzt, es kam zu einer Massenpanik. Die Zahl der Toten und Verletzten könnte noch steigen.",
-"img": "https://images.tagesschau.de/image/ee90da30-c000-423b-974c-e1db158aaa2a/AAABorgzzig/AAABnSSvrFg/16x9-big/konzert-jaunde-tiakola-massenpanik-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-27T16:03:38+00:00",
-"sum": "Tausende Menschen wollten in Kameruns Hauptstadt zu einem Rap-Konzert. Der Andrang wurde unterschätzt, es kam zu einer Massenpanik. Die Zahl der Toten und Verletzten könnte noch steigen."
-},
-{
 "id": "c33345459860",
 "title": "Bitkom: Drohnenshows gewinnen an Zustimmung",
 "link": "https://www.heise.de/news/Bitkom-Drohnenshows-gewinnen-an-Zustimmung-11572161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -200,17 +321,6 @@
 "topic": "Schweiz",
 "date": "2026-12-27T15:30:44+00:00",
 "sum": "Sportliche Grossereignisse, kulturelle Premieren und jede Menge Jubiläen: ein Überblick über die Höhepunkte."
-},
-{
-"id": "bf2a2e3a22fa",
-"title": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
-"link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-"text": "Bei erneuten Angriffen sind in der Ukraine mindestens vier Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
-"img": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-27T15:19:49+00:00",
-"sum": "Bei erneuten Angriffen sind in der Ukraine mindestens vier Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein."
 },
 {
 "id": "9b1f5dea5c05",
@@ -763,17 +873,6 @@
 "sum": "Schweizer Touristinnen und Touristen machen einen grossen Bogen um die USA. Die Zahl der Gäste aus der Schweiz sinkt."
 },
 {
-"id": "e02f9f9d4614",
-"title": "Beim 4:0 gegen Utah – Fiala mit Doppelpack für die Kings",
-"link": "https://www.srf.ch/sport/eishockey/nhl/beim-4-0-gegen-utah-fiala-mit-doppelpack-fuer-die-kings",
-"text": "Kevin Fiala hat die L.A. Kings zu einem wichtigen Sieg geführt. Die übrigen NHL-Schweizer skorten nicht.",
-"img": "https://www.srf.ch/static/cms/images//320ws/5d7bf4.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-27T07:09:09+00:00",
-"sum": "Kevin Fiala hat die L.A. Kings zu einem wichtigen Sieg geführt. Die übrigen NHL-Schweizer skorten nicht."
-},
-{
 "id": "c754bd9d6516",
 "title": "Andreas Caminada – Der Spitzenkoch gibt Einblick in sein Gastro-Reich",
 "link": "https://www.srf.ch/news/wirtschaft/andreas-caminada-der-spitzenkoch-gibt-einblick-in-sein-gastro-reich",
@@ -783,28 +882,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-27T06:57:05+00:00",
 "sum": "Der Bündner Koch hat in den letzten Jahren eines der erfolgreichsten kulinarischen Ökosysteme der Schweiz aufgebaut."
-},
-{
-"id": "099c2ef96ff4",
-"title": "Ein 3:7 im Startspiel – U20-WM in Kanada: Nati verliert klar gegen den Gastgeber",
-"link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/ein-3-7-im-startspiel-u20-wm-in-kanada-nati-verliert-klar-gegen-den-gastgeber",
-"text": "Das Schweizer U20-Nationalteam ist mit einer 3:7-Niederlage gegen Kanada in die Junioren-WM gestartet.",
-"img": "https://www.srf.ch/static/cms/images//320ws/0ccea6.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-27T06:51:20+00:00",
-"sum": "Das Schweizer U20-Nationalteam ist mit einer 3:7-Niederlage gegen Kanada in die Junioren-WM gestartet."
-},
-{
-"id": "83ab90ad2dbd",
-"title": "Missing Link: Smart Meter eingebaut, Daten gesperrt – Transparenz Fehlanzeige",
-"link": "https://www.heise.de/hintergrund/Missing-Link-Smart-Meter-eingebaut-Daten-gesperrt-Transparenz-Fehlanzeige-11571583.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Intelligente Stromzähler sollen Verbrauchern helfen, ihren Energiebedarf zu verstehen und auf Preise zu reagieren. Doch bei der Verbrauchstransparenz hapert es.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-27T06:41:00+00:00",
-"sum": "Intelligente Stromzähler sollen Verbrauchern helfen, ihren Energiebedarf zu verstehen und auf Preise zu reagieren. Doch bei der Verbrauchstransparenz hapert es."
 },
 {
 "id": "812628fefa5b",
@@ -992,39 +1069,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-27T04:30:00+00:00",
 "sum": "Es ist der grosse Hype in Pharmaindustrie und Medizin: Nutzer von Ozempic und Mounjaro berichten, sie würden weniger Lust auf Drogen verspüren, von Alkohol bis Crystal Meth. Nun wird geprüft: Halten die Medikamente, was sie Abhängigen versprechen?"
-},
-{
-"id": "184ad85d83b7",
-"title": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
-"link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
-"text": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun den Vucic-Nachfolger. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
-"img": "https://images.tagesschau.de/image/20e9c0c6-e1f6-4bec-b910-6f4f6ed7f0f8/AAABorbtHWE/AAABnSSvrFg/16x9-big/radomir-saicic-104.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-27T04:03:54+00:00",
-"sum": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun den Vucic-Nachfolger. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos."
-},
-{
-"id": "efa1a17d2787",
-"title": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
-"link": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
-"text": "Die einen suchen Abkühlung im Wasser, die anderen fliehen vor den Fluten. In mehreren südamerikanischen Ländern sorgt Extremwetter für Hitze und Überschwemmungen. Das Klimaphänomen El Niño hat in diesem Jahr besonders heftige Auswirkungen.",
-"img": "https://images.tagesschau.de/image/b52728e8-92b2-4f13-9558-79788760b999/AAABorVywrU/AAABnSSvrFg/16x9-big/brasilien-hitze-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-27T03:51:34+00:00",
-"sum": "Die einen suchen Abkühlung im Wasser, die anderen fliehen vor den Fluten. In mehreren südamerikanischen Ländern sorgt Extremwetter für Hitze und Überschwemmungen. Das Klimaphänomen El Niño hat in diesem Jahr besonders heftige Auswirkungen."
-},
-{
-"id": "8c95d35c474f",
-"title": "VR-Brillen im Jahresrückblick – Was die Generation 2026 leistet",
-"link": "https://www.heise.de/hintergrund/VR-Brillen-im-Jahresrueckblick-Was-die-Generation-2026-leistet-11570269.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Valve bringt „Half-Life: Alyx“ auf einen Mobile-Chip, während Pimax selbst teure Grafikkarten herausfordert. Was aktuelle VR- und Mixed-Reality-Brillen leisten.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-26T23:00:00+00:00",
-"sum": "Valve bringt „Half-Life: Alyx“ auf einen Mobile-Chip, während Pimax selbst teure Grafikkarten herausfordert. Was aktuelle VR- und Mixed-Reality-Brillen leisten."
 },
 {
 "id": "d48b0cc7fd5e",
@@ -1311,28 +1355,6 @@
 "topic": "Welt",
 "date": "2026-12-25T19:37:13+00:00",
 "sum": "Die Inselregierung stellt 1 Million Euro bereit. Bringt das etwas? Antworten vom SRF-Korrespondenten Franco Battel."
-},
-{
-"id": "6df50692fdce",
-"title": "«Urbi et Orbi» – Papst mahnt Menschlichkeit in Zeiten von Krieg und Krisen",
-"link": "https://www.srf.ch/news/international/urbi-et-orbi-papst-mahnt-menschlichkeit-in-zeiten-von-krieg-und-krisen",
-"text": "In seiner traditionellen Weihnachtsbotschaft lenkt Leo XIV. den Blick auf Kinder in der Ukraine, Gaza und im Sudan.",
-"img": "https://www.srf.ch/static/cms/images//320ws/73ea9f8.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-25T19:18:48+00:00",
-"sum": "In seiner traditionellen Weihnachtsbotschaft lenkt Leo XIV. den Blick auf Kinder in der Ukraine, Gaza und im Sudan."
-},
-{
-"id": "26b0ce6f093d",
-"title": "Vorfall in Nato-Land – Russische Rakete über Finnland: Wie gefährlich ist der Vorfall?",
-"link": "https://www.srf.ch/news/international/vorfall-in-nato-land-russische-rakete-ueber-finnland-wie-gefaehrlich-ist-der-vorfall",
-"text": "Finnland bleibt trotz des Vorfalls ruhig. Warum das so ist und welche Rolle Russland spielt, erklärt der Korrespondent.",
-"img": "https://www.srf.ch/static/cms/images//320ws/17a1ce9.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-25T16:38:15+00:00",
-"sum": "Finnland bleibt trotz des Vorfalls ruhig. Warum das so ist und welche Rolle Russland spielt, erklärt der Korrespondent."
 },
 {
 "id": "8b4491c99993",
