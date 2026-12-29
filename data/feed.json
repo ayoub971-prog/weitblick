@@ -1,14 +1,159 @@
 {
-"updated": "2026-12-28T19:08:33+00:00",
+"updated": "2026-12-29T03:00:22+00:00",
 "ai": false,
-"errors": [],
+"errors": [
+"finews/Wirtschaft: <urlopen error timed out>"
+],
 "items": [
+{
+"id": "1caab7a6bd07",
+"title": "Nordrhein-Westfalen – Wohnhaus in Leverkusen eingestürzt – Personen vermisst",
+"link": "https://www.srf.ch/news/international/nordrhein-westfalen-wohnhaus-in-leverkusen-eingestuerzt-personen-vermisst",
+"text": "In Leverkusen ein Mehrfamilienhaus eingestürzt. Mehrere Menschen werden noch vermisst.",
+"img": "https://www.srf.ch/static/cms/images//320ws/c33efe.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-29T02:52:49+00:00",
+"sum": "In Leverkusen ein Mehrfamilienhaus eingestürzt. Mehrere Menschen werden noch vermisst."
+},
+{
+"id": "8d6fadbae26e",
+"title": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
+"link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+"text": "Die grosse Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.",
+"img": "https://images.tagesschau.de/image/cb64d0c4-6a64-49cb-8538-96242b8be875/AAABor8IOG4/AAABnSSvrFg/16x9-big/kaja-kallas-158.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-29T02:48:07+00:00",
+"sum": "Die grosse Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung."
+},
+{
+"id": "ef9c5084574e",
+"title": "Liveblog: Einsatzkräfte hoffen nach Hauseinsturz in Leverkusen weiter auf Überlebende",
+"link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+"text": "In Leverkusen geht nach dem Einsturz eines Mehrfamilienhauses die Suche nach den Vermissten weiter. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus. Bisher gibt es mindestens zwei Tote und vier Verletzte. Alle Infos im Liveblog.",
+"img": "https://images.tagesschau.de/image/49b28aa4-f624-4794-82ad-d42730d3f8f2/AAABor4uq4E/AAABnSSvrFg/16x9-big/leverkusen-hauseinsturz-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-29T02:42:34+00:00",
+"sum": "In Leverkusen geht nach dem Einsturz eines Mehrfamilienhauses die Suche nach den Vermissten weiter. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus. Bisher gibt es mindestens zwei Tote und vier Verletzte. Alle Infos im Liveblog."
+},
+{
+"id": "06a2b1bb6871",
+"title": "Konflikt zwischen USA und Kuba – US-Aussenminister Rubio soll zu Kuba aussagen",
+"link": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-us-aussenminister-rubio-soll-zu-kuba-aussagen",
+"text": "Der US-Aussenminister ist wegen des Kuba-Angriffs vor den Kongress geladen worden.",
+"img": "https://www.srf.ch/static/cms/images//320ws/d17ce8.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-29T02:15:20+00:00",
+"sum": "Der US-Aussenminister ist wegen des Kuba-Angriffs vor den Kongress geladen worden."
+},
+{
+"id": "38ab83c8ef36",
+"title": "Kein leichtes Jahr für die britische Königsfamilie",
+"link": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+"text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Röhling.",
+"img": "https://images.tagesschau.de/image/b5e1e93d-ebba-482a-9dca-ef574cfb3209/AAABor27DOs/AAABnSSvrFg/16x9-big/mitglieder-britische-koenigsfamilie-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-29T01:52:48+00:00",
+"sum": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Röhling."
+},
+{
+"id": "50cbe062586a",
+"title": "Kubas Präsident schliesst nach US-Angriffen Gespräche unter Zwang aus",
+"link": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
+"text": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
+"img": "https://images.tagesschau.de/image/19e637ea-cc25-49c6-bbb8-fbc1c8587bc6/AAABor9Fswk/AAABnSSvrFg/16x9-big/diaz-canel-130.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-29T01:33:06+00:00",
+"sum": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage."
+},
+{
+"id": "98730c079662",
+"title": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
+"link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+"text": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen. Der UN-Sicherheitsrat will am Dienstag zu einer Sondersitzung zusammenkommen.",
+"img": "https://images.tagesschau.de/image/48dfafac-f1f0-4d8a-a88f-ff9fb2b88526/AAABor6Me-U/AAABnSSvrFg/16x9-big/havanna-demonstration-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-28T22:12:21+00:00",
+"sum": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen. Der UN-Sicherheitsrat will am Dienstag zu einer Sondersitzung zusammenkommen."
+},
+{
+"id": "698d96d28905",
+"title": "Spengler Cup: Gruppe Cattini – Davos zeigt sich verbessert, verliert aber erneut",
+"link": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-gruppe-cattini-davos-zeigt-sich-verbessert-verliert-aber-erneut",
+"text": "Das Team von Josh Holden unterliegt der schwedischen Spitzenmannschaft Frölunda 1:2.",
+"img": "https://www.srf.ch/static/cms/images//320ws/b8c3964.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-28T21:43:08+00:00",
+"sum": "Das Team von Josh Holden unterliegt der schwedischen Spitzenmannschaft Frölunda 1:2."
+},
+{
+"id": "0ea7e769c4e9",
+"title": "Spengler Cup: Gruppe Torriani – Die Tigers stehen dank Sieg gegen Ilves im Halbfinal",
+"link": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-gruppe-torriani-die-tigers-stehen-dank-sieg-gegen-ilves-im-halbfinal",
+"text": "Das Team von Thierry Paterlini gewinnt eine umkämpfte Partie gegen Ilves Tampere mit 2:0.",
+"img": "https://www.srf.ch/static/cms/images//320ws/95e87fe.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-28T21:32:01+00:00",
+"sum": "Das Team von Thierry Paterlini gewinnt eine umkämpfte Partie gegen Ilves Tampere mit 2:0."
+},
+{
+"id": "ebfa135b14ed",
+"title": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt",
+"link": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-28T21:17:00+00:00",
+"sum": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden."
+},
+{
+"id": "9f13ea94ef18",
+"title": "Internationale Reaktionen – So reagiert die Welt auf den US-Angriff auf Kuba",
+"link": "https://www.srf.ch/news/international/internationale-reaktionen-so-reagiert-die-welt-auf-den-us-angriff-auf-kuba",
+"text": "Die meisten Staaten fordern Deeskalation, wenige stützen Trump.",
+"img": "https://www.srf.ch/static/cms/images//320ws/c9f2aa2.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-28T21:11:42+00:00",
+"sum": "Die meisten Staaten fordern Deeskalation, wenige stützen Trump."
+},
+{
+"id": "47721d1e3637",
+"title": "In den Top 100 – Schweizer Käse schneidet im Beliebtheits-Ranking schlecht ab",
+"link": "https://www.srf.ch/news/dialog/in-den-top-100-schweizer-kaese-schneidet-im-beliebtheits-ranking-schlecht-ab",
+"text": "Nur zwei Schweizer Käse schaffen es unter die Top 100 der Welt. Ein Schweizer Käseexperte kritisiert das Online-Ranking.",
+"img": "https://www.srf.ch/static/cms/images//320ws/dc727d.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2026-12-28T19:47:41+00:00",
+"sum": "Nur zwei Schweizer Käse schaffen es unter die Top 100 der Welt. Ein Schweizer Käseexperte kritisiert das Online-Ranking."
+},
+{
+"id": "52bc1f83b68e",
+"title": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
+"link": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Die grossen Suchmaschinen stellen Suchergebnisse inzwischen hinten an, Ausgaben grosser Sprachmodelle kommen zuerst. Das muss so nicht sein.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2026-12-28T19:42:00+00:00",
+"sum": "Die grossen Suchmaschinen stellen Suchergebnisse inzwischen hinten an, Ausgaben grosser Sprachmodelle kommen zuerst. Das muss so nicht sein."
+},
 {
 "id": "153e53c07261",
 "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
 "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
 "text": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
-"img": "https://images.tagesschau.de/image/43425ff4-59f9-409d-8264-a0865bc5d134/AAABorxYUzs/AAABnSSvrFg/16x9-big/havanna-hafen-kuba-100.jpg?width=1920",
+"img": "https://images.tagesschau.de/image/609e5890-ddd7-419c-bb01-520c68c1c7a2/AAABor4ZAVQ/AAABnSSvrFg/16x9-big/usa-kuba-136.jpg?width=1920",
 "source": "Tagesschau",
 "topic": "Welt",
 "date": "2026-12-28T19:02:28+00:00",
@@ -24,17 +169,6 @@
 "topic": "Tech",
 "date": "2026-12-28T19:00:00+00:00",
 "sum": "Ein Tiefeinsteiger-E-Bike ist für Damen und Herren bequem, denn man muss das Bein beim Aufsteigen kaum heben. Wir zeigen die zehn besten aus über 40 Tests."
-},
-{
-"id": "98730c079662",
-"title": "Liveblog zu US-Angriff: ++ Díaz-Canel greift \"Minderheit in Florida\" an ++",
-"link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-"text": "Der kubanischen Präsident Díaz-Canel hat einer \"Minderheit in Florida\" vorgeworfen, über den Umgang der USA mit seinem Land bestimmen zu wollen. EU-Kommissionschefin von der Leyen hat nach dem US-Angriff die Einhaltung des Völkerrechts gefordert.",
-"img": "https://images.tagesschau.de/image/655d6b81-d82b-4513-afed-d6a786d8dfc6/AAABor3ms8g/AAABnSSvrFg/16x9-big/diaz-canel-124.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-28T18:59:07+00:00",
-"sum": "Der kubanischen Präsident Díaz-Canel hat einer \"Minderheit in Florida\" vorgeworfen, über den Umgang der USA mit seinem Land bestimmen zu wollen. EU-Kommissionschefin von der Leyen hat nach dem US-Angriff die Einhaltung des Völkerrechts gefordert."
 },
 {
 "id": "c7706217101e",
@@ -81,17 +215,6 @@
 "sum": "Die USA erhöhen mit dem Militärschlag den Druck auf Kubas Regierung. Wo diese Aktion hinführt, ist unklar."
 },
 {
-"id": "ef9c5084574e",
-"title": "Liveblog: Mindestens zwei Tote nach Hauseinsturz in Leverkusen",
-"link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-"text": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Bisher gibt es mindestens zwei Tote und vier Verletzte, mehrere Menschen werden noch vermisst. Die Unglücksursache ist unklar. Alle Infos im Liveblog,",
-"img": "https://images.tagesschau.de/image/90ed9a15-3ac5-4965-bca4-b1f6fba06e9f/AAABorwgxFg/AAABnSSvrFg/16x9-big/leverkusen-haus-eingestuerzt-suche-104.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-28T18:39:00+00:00",
-"sum": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Bisher gibt es mindestens zwei Tote und vier Verletzte, mehrere Menschen werden noch vermisst. Die Unglücksursache ist unklar. Alle Infos im Liveblog,"
-},
-{
 "id": "e2e9500374f7",
 "title": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
 "link": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -103,9 +226,9 @@
 "sum": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware."
 },
 {
-"id": "ca1d5f86f44f",
-"title": "Nach möglicher Übertragung – Wie funktioniert eine HIV-Notfallbehandlung?",
-"link": "https://www.srf.ch/news/schweiz/nach-moeglicher-uebertragung-wie-funktioniert-eine-hiv-notfallbehandlung",
+"id": "f46a8778238c",
+"title": "Nach möglicher Übertragung – HIV-Notfallbehandlung: Weshalb es schnell gehen muss",
+"link": "https://www.srf.ch/news/schweiz/nach-moeglicher-uebertragung-hiv-notfallbehandlung-weshalb-es-schnell-gehen-muss",
 "text": "Nach einem privaten Sextreffen in Köniz BE wird eine Person gesucht, weil möglicherweise HIV übertragen wurde.",
 "img": "https://www.srf.ch/static/cms/images//320ws/85adc6.webp",
 "source": "SRF",
@@ -134,17 +257,6 @@
 "topic": "Tech",
 "date": "2026-12-28T18:11:01+00:00",
 "sum": "Über eine komplexe Exploit-Kette haben sich zwei Wiener Studenten Zugang zu Starlink-Terminals verschafft. Ein Bericht von Friedhelm Greis ( Starlink , Malware )"
-},
-{
-"id": "f2129dda9663",
-"title": "Konflikt zwischen USA und Kuba – Trump: «Offensivwaffen» in Kuba vollständig zerstört",
-"link": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-trump-offensivwaffen-in-kuba-vollstaendig-zerstoert",
-"text": "Kuba weist die Darstellung Washingtons zurück, wonach kubanische Waffenprogramme eine Gefahr für die USA darstellten.",
-"img": "https://www.srf.ch/static/cms/images//320ws/365fe0.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-28T18:09:26+00:00",
-"sum": "Kuba weist die Darstellung Washingtons zurück, wonach kubanische Waffenprogramme eine Gefahr für die USA darstellten."
 },
 {
 "id": "e4bce45abaeb",
@@ -268,17 +380,6 @@
 "sum": "Google will nicht, dass man seine KI-Modelle gegen Verschlüsselung nutzt, und trifft technische Vorkehrungen."
 },
 {
-"id": "0ea7e769c4e9",
-"title": "Spengler Cup: Gruppe Torriani – Die Tigers stehen dank Sieg gegen Ilves im Halbfinal",
-"link": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-gruppe-torriani-die-tigers-stehen-dank-sieg-gegen-ilves-im-halbfinal",
-"text": "Das Team von Thierry Paterlini gewinnt eine umkämpfte Partie gegen Ilves Tampere mit 2:0.",
-"img": "https://www.srf.ch/static/cms/images//320ws/95e87fe.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-28T16:42:12+00:00",
-"sum": "Das Team von Thierry Paterlini gewinnt eine umkämpfte Partie gegen Ilves Tampere mit 2:0."
-},
-{
 "id": "d5286e9a0ef3",
 "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
 "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
@@ -321,17 +422,6 @@
 "topic": "Tech",
 "date": "2026-12-28T16:24:02+00:00",
 "sum": "Vereine im südfranzösischen Sète können KI-generierte Plakate nicht mehr kostenlos von der städtischen Druckerei anfertigen lassen. ( KI , Software )"
-},
-{
-"id": "505171224476",
-"title": "Internationale Fussball-News – Vogel muss gehen – Australiens WM-Trainer tritt zurück",
-"link": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-vogel-muss-gehen-australiens-wm-trainer-tritt-zurueck",
-"text": "Hier finden Sie die wichtigsten Neuigkeiten aus dem internationalen Fussball.",
-"img": "https://www.srf.ch/static/cms/images//320ws/b07c84a.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-28T16:13:17+00:00",
-"sum": "Hier finden Sie die wichtigsten Neuigkeiten aus dem internationalen Fussball."
 },
 {
 "id": "d6eb897f88a5",
@@ -453,17 +543,6 @@
 "topic": "Tech",
 "date": "2026-12-28T15:27:00+00:00",
 "sum": "Prof. Dennis Özcelik gab beim 40. Chaos Communication Congress in Hamburg einen Überblick zum Hacken eines besonderen Codes, des menschlichen Genoms."
-},
-{
-"id": "61e82f39e341",
-"title": "Nordrhein-Westfalen – Wohnhaus stürzt in Leverkusen ein – zwei Personen tot",
-"link": "https://www.srf.ch/news/international/nordrhein-westfalen-wohnhaus-stuerzt-in-leverkusen-ein-zwei-personen-tot",
-"text": "In der Nacht ist in Leverkusen ein Mehrfamilienhaus eingestürzt. Mehrere Menschen werden noch vermisst.",
-"img": "https://www.srf.ch/static/cms/images//320ws/c33efe.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-28T15:19:45+00:00",
-"sum": "In der Nacht ist in Leverkusen ein Mehrfamilienhaus eingestürzt. Mehrere Menschen werden noch vermisst."
 },
 {
 "id": "5eadcc99a189",
@@ -598,17 +677,6 @@
 "sum": "Bekannte Namen wie Woody Harrelson oder Colin Farrell kriegen keine neuen Folgen mehr: Apple räumt bei seinem Streamingdienst um. Einiges endet mit Cliffhanger."
 },
 {
-"id": "4bc054f45093",
-"title": "Nicht finanzierbar – Basel verliert Schwimm-EM 2027 definitiv",
-"link": "https://www.srf.ch/sport/mehr-sport/schwimmen/nicht-finanzierbar-basel-verliert-schwimm-em-2027-definitiv",
-"text": "Vieles deutete darauf hin, nun steht fest: Im Dezember 2027 wird nicht in der St. Jakobshalle um EM-Gold geschwommen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/30f8b1.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-28T13:27:44+00:00",
-"sum": "Vieles deutete darauf hin, nun steht fest: Im Dezember 2027 wird nicht in der St. Jakobshalle um EM-Gold geschwommen."
-},
-{
 "id": "d8c874ff2558",
 "title": "Anzeige: Nachfüllbarer Drucker von Epson zum Jahresende günstig wie nie bei Amazon",
 "link": "https://www.golem.de/news/anzeige-nachfuellbarer-drucker-von-epson-zum-jahresende-guenstig-wie-nie-bei-amazon-2612-216773.html",
@@ -730,24 +798,13 @@
 "sum": "Clevere Coding-Agenten schreiben und warten Software fast im Alleingang. Wir vergleichen, wie drei beliebte Entwicklungsplattformen KI integrieren. Eine Analyse von Tim Schürmann ( Softwareentwicklung , KI )"
 },
 {
-"id": "f250c4108b47",
-"title": "40C3: Ernüchternde Bestandsaufnahme zu humanoiden Robotern",
-"link": "https://www.heise.de/news/40C3-Humanoide-Roboter-viel-Hype-geringe-Alltagstauglichkeit-11572445.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Hamburger Forscher dämpfen Erwartungen an zweibeinige Roboter: Zwischen Fussballplatz, Haushalt und Fabrikhalle fehlen noch Daten, Safety und offene Hardware.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-28T12:29:00+00:00",
-"sum": "Hamburger Forscher dämpfen Erwartungen an zweibeinige Roboter: Zwischen Fussballplatz, Haushalt und Fabrikhalle fehlen noch Daten, Safety und offene Hardware."
-},
-{
 "id": "e1cc3f5ff9ae",
 "title": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
 "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
 "text": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier.",
 "img": "https://images.tagesschau.de/image/71dfe021-06ff-4382-a08e-334cf5cd5ac9/AAABorwWzFw/AAABnSSvrFg/16x9-big/kuba-404.jpg?width=1920",
 "source": "Tagesschau",
-"topic": "Welt",
+"topic": "Wirtschaft",
 "date": "2026-12-28T12:23:34+00:00",
 "sum": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier."
 },
@@ -761,17 +818,6 @@
 "topic": "Sport",
 "date": "2026-12-28T12:22:24+00:00",
 "sum": "Der Triumph auf der Stelvio bedeutet dem Nidwaldner sichtlich viel. Alexis Monney flucht derweil trotz Rang 3."
-},
-{
-"id": "31362c185cd6",
-"title": "Angriffe der USA: Was Trump von Kuba verlangt",
-"link": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
-"text": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
-"img": "https://images.tagesschau.de/image/85d130a0-a2de-475b-a80d-15b8a4a6f0d5/AAABoryFvi8/AAABnSSvrFg/16x9-big/flaggen-usa-kuba-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-28T12:20:38+00:00",
-"sum": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch."
 },
 {
 "id": "a2336535e06c",
@@ -794,28 +840,6 @@
 "topic": "Welt",
 "date": "2026-12-28T12:15:51+00:00",
 "sum": "Sicherheitsexperte Christoph Schuck zweifelt Trumps Begründung für den US-Angriff an – und warnt vor naiven Hoffnungen."
-},
-{
-"id": "76d681efb2b5",
-"title": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
-"link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
-"text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
-"img": "https://images.tagesschau.de/image/d6470179-a852-478c-8f12-d8b69c8df009/AAABoryABu4/AAABnSSvrFg/16x9-big/trump-5516.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-28T11:53:56+00:00",
-"sum": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat."
-},
-{
-"id": "98f05ae43444",
-"title": "macOS: ChatGPT-App verliert Intel-Unterstützung",
-"link": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Künftig können Besitzer von x86-Apple-Rechnern die Desktop-App von OpenAI nicht mehr nutzen. Doch bei dieser Abkündigung bleibt es nicht.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-28T11:46:00+00:00",
-"sum": "Künftig können Besitzer von x86-Apple-Rechnern die Desktop-App von OpenAI nicht mehr nutzen. Doch bei dieser Abkündigung bleibt es nicht."
 },
 {
 "id": "e826f94d4884",
@@ -994,17 +1018,6 @@
 "sum": "Die neuesten Meldungen aus der Wirtschaft."
 },
 {
-"id": "320481fa5eff",
-"title": "Primärmarkt im Jahr 2026: Die Devise heisst mehr und kürzer",
-"link": "https://www.finews.ch/news/finanzplatz/75200-primaermarkt-dezember-emissionsgeschaeft-schweizerkapitalmarkt-anleihenmarkt-zkb-raiffeisen-jahresrueckblick-auslandsegment-inlandsegment-hyperscaler",
-"text": "Der Schweizer Kapitalmarkt ist in guter Verfassung. Noch nie sind so viele frische Obligationen emittiert worden wie 2026, noch nie waren so viele Anleihen ausstehend. Besonders vital präsentiert sich das Auslandsegment, dank der «Frischzellenzufuhr» durch zwei Hyperscaler.",
-"img": "https://www.finews.ch/images/news/2026/12/SIX-Bond-Event-2026-Sibbern.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-28T05:27:14+00:00",
-"sum": "Der Schweizer Kapitalmarkt ist in guter Verfassung. Noch nie sind so viele frische Obligationen emittiert worden wie 2026, noch nie waren so viele Anleihen ausstehend. Besonders vital präsentiert sich das Auslandsegment, dank der «Frischzellenzufuhr» durch zwei Hyperscaler."
-},
-{
 "id": "abb7d6aa8c70",
 "title": "WWF-Jahresbilanz – Diese Tiere sind die Gewinner und Verlierer 2026",
 "link": "https://www.srf.ch/news/schweiz/wwf-jahresbilanz-diese-tiere-sind-die-gewinner-und-verlierer-2026",
@@ -1135,28 +1148,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-27T16:28:14+00:00",
 "sum": "Der Pullover ist zu gross, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt."
-},
-{
-"id": "a08f5b867c66",
-"title": "Wasserknappheit – Wengen muss vor Lauberhornrennen Wasser sparen",
-"link": "https://www.srf.ch/news/schweiz/wasserknappheit-wengen-muss-vor-lauberhornrennen-wasser-sparen",
-"text": "Wenig Schnee im Winter, kaum Regen im Sommer – nun wird in Wengen BE das Wasser knapp. Ein Augenschein vor Ort.",
-"img": "https://www.srf.ch/static/cms/images//320ws/52c39a.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-27T15:52:13+00:00",
-"sum": "Wenig Schnee im Winter, kaum Regen im Sommer – nun wird in Wengen BE das Wasser knapp. Ein Augenschein vor Ort."
-},
-{
-"id": "9b1f5dea5c05",
-"title": "Vor Auftritt von Rapper – Über 20 Tote bei Gedränge vor Konzert in Kamerun",
-"link": "https://www.srf.ch/news/international/vor-auftritt-von-rapper-ueber-20-tote-bei-gedraenge-vor-konzert-in-kamerun",
-"text": "Bei einem Gedränge in Kameruns Hauptstadt Jaunde sind mindestens 21 Menschen ums Leben gekommen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/f48c654.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-27T15:06:14+00:00",
-"sum": "Bei einem Gedränge in Kameruns Hauptstadt Jaunde sind mindestens 21 Menschen ums Leben gekommen."
 },
 {
 "id": "9cc377f1a259",
