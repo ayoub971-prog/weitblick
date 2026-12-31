@@ -1,20 +1,24 @@
 {
-"updated": "2026-12-31T17:56:02+00:00",
+"updated": "2026-12-31T23:40:08+00:00",
 "ai": false,
 "errors": [
-"finews/Wirtschaft: <urlopen error timed out>"
+"SRF/Schweiz: HTTP Error 403: Forbidden",
+"SRF/Welt: HTTP Error 403: Forbidden",
+"SRF/Wirtschaft: HTTP Error 403: Forbidden",
+"SRF/Sport: HTTP Error 403: Forbidden",
+"finews/Wirtschaft: mismatched tag: line 93, column 2"
 ],
 "items": [
 {
-"id": "28bcb7d4627a",
-"title": "Sinkende Geburtenrate – China, Finnland, Schweiz: So wollen Länder Lust auf Kinder machen",
-"link": "https://www.srf.ch/news/international/sinkende-geburtenrate-china-finnland-schweiz-so-wollen-laender-lust-auf-kinder-machen",
-"text": "Rund um die Welt bekommen Frauen weniger Kinder als früher. Anreize sollen das ändern. Bringt das etwas?",
-"img": "https://www.srf.ch/static/cms/images//320ws/7343e6.webp",
-"source": "SRF",
+"id": "f8195a17a653",
+"title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+"link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+"text": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Aussenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+"img": "https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1920",
+"source": "Tagesschau",
 "topic": "Welt",
-"date": "2026-12-31T17:48:03+00:00",
-"sum": "Rund um die Welt bekommen Frauen weniger Kinder als früher. Anreize sollen das ändern. Bringt das etwas?"
+"date": "2026-12-31T19:18:26+00:00",
+"sum": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Aussenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben."
 },
 {
 "id": "4b3dc4f0d019",
@@ -26,17 +30,6 @@
 "topic": "Tech",
 "date": "2026-12-31T17:30:00+00:00",
 "sum": "Die Redaktionen von heise wünschen ein friedliches und schönes Jahr 2027. Auf dass Ihre Hoffnungen und Wünsche erfüllt werden. Kommen Sie jetzt gut rein!"
-},
-{
-"id": "72baa033fcb7",
-"title": "Vierschanzentournee: Garmisch – Olympiasieger Raimund fordert Deschwanden – Arnet steigert sich",
-"link": "https://www.srf.ch/sport/mehr-sport/skispringen/vierschanzentournee-garmisch-olympiasieger-raimund-fordert-deschwanden-arnet-steigert-sich",
-"text": "Das Schweizer Quintett schafft an der Vierschanzentournee geschlossen die Quali. Sina Arnet zeigt Aufwärtstendenz.",
-"img": "https://www.srf.ch/static/cms/images//320ws/46c48a.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T17:25:20+00:00",
-"sum": "Das Schweizer Quintett schafft an der Vierschanzentournee geschlossen die Quali. Sina Arnet zeigt Aufwärtstendenz."
 },
 {
 "id": "5e7dc9218f03",
@@ -61,39 +54,6 @@
 "sum": "Im Atoll Kiritimati begann 2027 bereits um 11 Uhr deutscher Zeit, wenig später folgten weitere Inseln. In Neuseeland, Australien und anderen Ländern wurde das neue Jahr mit gigantischen Feuerwerk-Shows begrüsst."
 },
 {
-"id": "1555c6def24a",
-"title": "Uno-Abzug im Libanon – Die letzte Patrouille",
-"link": "https://www.srf.ch/news/dialog/uno-abzug-im-libanon-die-letzte-patrouille",
-"text": "Mit dem Jahr endet auch das Uno-Mandat im Südlibanon. Für die Regierung und die Bevölkerung wächst die Unsicherheit.",
-"img": "https://www.srf.ch/static/cms/images//320ws/483d24.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-31T17:02:49+00:00",
-"sum": "Mit dem Jahr endet auch das Uno-Mandat im Südlibanon. Für die Regierung und die Bevölkerung wächst die Unsicherheit."
-},
-{
-"id": "99216d7171ef",
-"title": "Silvesterticker – 2027 rückt nach Westen – jetzt ist das neue Jahr schon in China",
-"link": "https://www.srf.ch/news/schweiz/silvesterticker-2027-rueckt-nach-westen-jetzt-ist-das-neue-jahr-schon-in-china",
-"text": "Das neue Jahr hat in manchen Gegenden der Welt bereits begonnen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/8b1967.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T17:02:16+00:00",
-"sum": "Das neue Jahr hat in manchen Gegenden der Welt bereits begonnen."
-},
-{
-"id": "09a68d1f12ba",
-"title": "Ski-WM, Eishockey-WM etc. – Auf diese Sport-Events können Sie sich 2027 freuen",
-"link": "https://www.srf.ch/sport/mehr-sport/allgemein/ski-wm-eishockey-wm-etc-auf-diese-sport-events-koennen-sie-sich-2027-freuen",
-"text": "In einem Jahr ohne Olympische Spiele und Fussball-WM/EM der Männer gibt es gleichwohl diverse Höhepunkte.",
-"img": "https://www.srf.ch/static/cms/images//320ws/013faa.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T17:00:04+00:00",
-"sum": "In einem Jahr ohne Olympische Spiele und Fussball-WM/EM der Männer gibt es gleichwohl diverse Höhepunkte."
-},
-{
 "id": "60ae34d970db",
 "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
 "link": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
@@ -116,17 +76,6 @@
 "sum": "Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr – womöglich auch personenbezogene."
 },
 {
-"id": "6336031f6286",
-"title": "«Rey de America» – Trotz Final-Eklat: «WM-Bösewicht» Paredes Fussballer des Jahres",
-"link": "https://www.srf.ch/sport/fussball/internationale-ligen/rey-de-america-trotz-final-eklat-wm-boesewicht-paredes-fussballer-des-jahres",
-"text": "Der Argentinier erhält die Auszeichnung als «Rey de America», obwohl er an der WM keine positiven Schlagzeilen schrieb.",
-"img": "https://www.srf.ch/static/cms/images//320ws/f63b66.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T16:37:05+00:00",
-"sum": "Der Argentinier erhält die Auszeichnung als «Rey de America», obwohl er an der WM keine positiven Schlagzeilen schrieb."
-},
-{
 "id": "4007efcdc32c",
 "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
 "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
@@ -136,28 +85,6 @@
 "topic": "Welt",
 "date": "2026-12-31T16:26:13+00:00",
 "sum": "Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. Von R. Barth."
-},
-{
-"id": "1dfbfde4d699",
-"title": "Windiger Jahreswechsel – Sturmtief «Eric» – was kommt in den nächsten Tagen auf uns zu?",
-"link": "https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu",
-"text": "Der Start ins neue Jahr dürfte in vielen Teilen der Schweiz stürmisch ablaufen. Ein Ausblick mit dem SRF-Meteo-Experten.",
-"img": "https://www.srf.ch/static/cms/images//320ws/73364f.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T16:13:02+00:00",
-"sum": "Der Start ins neue Jahr dürfte in vielen Teilen der Schweiz stürmisch ablaufen. Ein Ausblick mit dem SRF-Meteo-Experten."
-},
-{
-"id": "1752b065f3f9",
-"title": "Das Jahr würdig verabschieden – Silvester 2026: Das läuft in den Regionen",
-"link": "https://www.srf.ch/news/gesellschaft/das-jahr-wuerdig-verabschieden-silvester-2026-das-laeuft-in-den-regionen",
-"text": "Feuerwerk am See bestaunen oder böse Geister vertreiben: Eine Auswahl an öffentlichen Silvesterveranstaltungen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/760a62.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T15:51:29+00:00",
-"sum": "Feuerwerk am See bestaunen oder böse Geister vertreiben: Eine Auswahl an öffentlichen Silvesterveranstaltungen."
 },
 {
 "id": "5b3d46b3cd83",
@@ -182,39 +109,6 @@
 "sum": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bisch."
 },
 {
-"id": "85a27f338ae6",
-"title": "Spengler Cup: Final – Trotz viermaligem Rückstand: Die «US Boys» zaubern sich zum Titel",
-"link": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-final-trotz-viermaligem-rueckstand-die-us-boys-zaubern-sich-zum-titel",
-"text": "Die US Collegiate Selects gewinnen dank eines 5:4-Siegs gegen Frölunda die 98. Auflage des Spengler Cups in Davos.",
-"img": "https://www.srf.ch/static/cms/images//320ws/de20c2.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T15:07:50+00:00",
-"sum": "Die US Collegiate Selects gewinnen dank eines 5:4-Siegs gegen Frölunda die 98. Auflage des Spengler Cups in Davos."
-},
-{
-"id": "f8195a17a653",
-"title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-"link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-"text": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Aussenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
-"img": "https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-31T15:05:58+00:00",
-"sum": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Aussenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben."
-},
-{
-"id": "280774ba4206",
-"title": "Die Börsen-Aufreger 2026 – Diese drei Aktien sorgen für Stirnrunzeln",
-"link": "https://www.srf.ch/news/wirtschaft/die-boersen-aufreger-2026-diese-drei-aktien-sorgen-fuer-stirnrunzeln",
-"text": "Partners Group, Rheinmetall und Nvidia bescheren ihren Aktionärinnen und Aktionären für einmal happige Kursverluste.",
-"img": "https://www.srf.ch/static/cms/images//320ws/89a170.webp",
-"source": "SRF",
-"topic": "Wirtschaft",
-"date": "2026-12-31T14:28:35+00:00",
-"sum": "Partners Group, Rheinmetall und Nvidia bescheren ihren Aktionärinnen und Aktionären für einmal happige Kursverluste."
-},
-{
 "id": "586af2614ddb",
 "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
 "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
@@ -224,17 +118,6 @@
 "topic": "Welt",
 "date": "2026-12-31T14:25:33+00:00",
 "sum": "Das Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen. Viele wollen mit einem vollen Tank ins neue Jahr starten, bevor die Preise steigen. Womit müssen Autofahrer rechnen? Was bringt der Spritpreisdeckel? Und wie kann man Sprit sparen?"
-},
-{
-"id": "1017a9712acf",
-"title": "Amtsmissbrauch – Polizist wegen Verkehrskontrolle in der Freizeit verurteilt",
-"link": "https://www.srf.ch/news/schweiz/amtsmissbrauch-polizist-wegen-verkehrskontrolle-in-der-freizeit-verurteilt",
-"text": "Ein Berner Kantonspolizist hat Amtsmissbrauch begangen, urteilt das Gericht in zweiter Instanz.",
-"img": "https://www.srf.ch/static/cms/images//320ws/97d452d.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T14:02:08+00:00",
-"sum": "Ein Berner Kantonspolizist hat Amtsmissbrauch begangen, urteilt das Gericht in zweiter Instanz."
 },
 {
 "id": "86740c84303a",
@@ -281,17 +164,6 @@
 "sum": "Ein US-Bundesrichter lehnte den Antrag von Meta, Google und TikTok auf eine einstweilige Verfügung ab, das kalifornische Gesetz für Soziale Medien zu stoppen."
 },
 {
-"id": "8a71c91c409b",
-"title": "Beziehungen Bern–Rom – Wie Crans-Montana die Schweiz und Italien entzweite",
-"link": "https://www.srf.ch/news/schweiz/beziehungen-bern-rom-wie-crans-montana-die-schweiz-und-italien-entzweite",
-"text": "Das Drama von Crans-Montana belastete die Beziehungen zwischen Bern und Rom schwer.",
-"img": "https://www.srf.ch/static/cms/images//320ws/7ed394d.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T13:36:58+00:00",
-"sum": "Das Drama von Crans-Montana belastete die Beziehungen zwischen Bern und Rom schwer."
-},
-{
 "id": "fa7423453867",
 "title": "Gesundheitswesen: Gematik wurde gehackt - Entwarnung für Patienten",
 "link": "https://www.golem.de/news/gesundheitswesen-gematik-wurde-gehackt-entwarnung-fuer-patienten-2612-216859.html",
@@ -301,28 +173,6 @@
 "topic": "Tech",
 "date": "2026-12-31T13:33:02+00:00",
 "sum": "Bei einem Cyberangriff auf die Gematik sind nach Angaben der Gesellschaft Kontaktdaten abgezogen worden. Die Telematikinfrastruktur ist nicht betroffen. ( Gematik , Gesundheitskarte )"
-},
-{
-"id": "359217c300fc",
-"title": "Bundesratsfoto 2027 – Landesregierung posiert auf der Bahnkarte der Schweiz",
-"link": "https://www.srf.ch/news/schweiz/bundesratsfoto-2027-landesregierung-posiert-auf-der-bahnkarte-der-schweiz",
-"text": "Für seine zweite Amtszeit als Bundespräsident habe sich Ignazio Cassis vom Bundesratsfoto von 2022 inspirieren lassen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/99e31ba.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T13:31:48+00:00",
-"sum": "Für seine zweite Amtszeit als Bundespräsident habe sich Ignazio Cassis vom Bundesratsfoto von 2022 inspirieren lassen."
-},
-{
-"id": "e29dcb0a8424",
-"title": "Silvesternacht – Mit diesen Tipps zünden Sie Feuerwerk sicher",
-"link": "https://www.srf.ch/news/schweiz/silvesternacht-mit-diesen-tipps-zuenden-sie-feuerwerk-sicher",
-"text": "Noch darf privat «geböllert» werden. Worauf man bei Raketen und Co. achten sollte – ein Überblick.",
-"img": "https://www.srf.ch/static/cms/images//320ws/e05d97e.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T13:13:58+00:00",
-"sum": "Noch darf privat «geböllert» werden. Worauf man bei Raketen und Co. achten sollte – ein Überblick."
 },
 {
 "id": "96cf38d66432",
@@ -402,17 +252,6 @@
 "sum": "Der südkoreanische Geheimdienst schätzt Nordkoreas Kryptobeute 2026 auf umgerechnet 6,95 Milliarden US-Dollar, so viel wie nie zuvor. ( Nordkorea , Cyberwar )"
 },
 {
-"id": "5259caa1649f",
-"title": "Massive Schneefälle – Dutzende Lawinentote in Indiens Kaschmir",
-"link": "https://www.srf.ch/news/international/massive-schneefaelle-dutzende-lawinentote-in-indiens-kaschmir",
-"text": "Nach tagelangen Schneefällen sind durch eine Lawine mindestens 65 Menschen gestorben. Ein Dorf wurde verschüttet.",
-"img": "https://www.srf.ch/static/cms/images//320ws/97bd624.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-31T11:55:41+00:00",
-"sum": "Nach tagelangen Schneefällen sind durch eine Lawine mindestens 65 Menschen gestorben. Ein Dorf wurde verschüttet."
-},
-{
 "id": "0937e782743e",
 "title": "Schwer statt spritzig: Wie der Klimawandel den Sekt gefährdet",
 "link": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html",
@@ -479,17 +318,6 @@
 "sum": "Der bislang grösste Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft."
 },
 {
-"id": "98c75fc02fc9",
-"title": "Fall Donzallaz/van de Graaf – Bundesgericht hebt eigenes Urteil wegen Richter-Beziehung auf",
-"link": "https://www.srf.ch/news/schweiz/fall-donzallaz-van-de-graaf-bundesgericht-hebt-eigenes-urteil-wegen-richter-beziehung-auf",
-"text": "Das Gericht entscheidet über ein weiteres Urteil im Zusammenhang mit der Befangenheit von Beatrice van de Graaf.",
-"img": "https://www.srf.ch/static/cms/images//320ws/27b8fc6.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T11:04:45+00:00",
-"sum": "Das Gericht entscheidet über ein weiteres Urteil im Zusammenhang mit der Befangenheit von Beatrice van de Graaf."
-},
-{
 "id": "6663de68b806",
 "title": "SpaceX: Hat das Starship den Heiligen Gral der Raumfahrt gefunden?",
 "link": "https://www.golem.de/news/spacex-hat-das-starship-den-heiligen-gral-der-raumfahrt-gefunden-2612-216840.html",
@@ -510,17 +338,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-31T11:00:00+00:00",
 "sum": "Erst zum zweiten Mal gelang es, einen Schnellläuferstern mit einem Supernova-Überrest in Verbindung zu bringen. In IC 443 weisen zwei Objekte zum urspünglichen Explosionsort."
-},
-{
-"id": "f1b8947b133b",
-"title": "Jahresrückblick 2026 – Aargau bis Zürich: Diese Geschichten prägten 2026 Ihren Kanton",
-"link": "https://www.srf.ch/news/schweiz/jahresrueckblick-2026-aargau-bis-zuerich-diese-geschichten-praegten-2026-ihren-kanton",
-"text": "Crans-Montana, Kerzers, Titlis, Hitzesommer oder Axenstrasse: Hier finden Sie, was 2026 in den Kantonen zu reden gab.",
-"img": "https://www.srf.ch/static/cms/images//320ws/2b2e1d.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T10:49:40+00:00",
-"sum": "Crans-Montana, Kerzers, Titlis, Hitzesommer oder Axenstrasse: Hier finden Sie, was 2026 in den Kantonen zu reden gab."
 },
 {
 "id": "7fb08763c23d",
@@ -554,39 +371,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-31T10:13:00+00:00",
 "sum": "Die Hosts vom Podcast »WTF Talk« blicken auf das Jahr 2026 zurück. 🎙️"
-},
-{
-"id": "b07be3fc9e32",
-"title": "United Cup in Australien – Richtet es Bencic erneut für die Schweiz?",
-"link": "https://www.srf.ch/sport/tennis/united-cup-in-australien-richtet-es-bencic-erneut-fuer-die-schweiz",
-"text": "2026 spielte sich die Schweiz dank Belinda Bencic in den Final des United Cups. Auch heuer liegt die Hauptlast auf ihr.",
-"img": "https://www.srf.ch/static/cms/images//320ws/8cfd37.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T10:10:43+00:00",
-"sum": "2026 spielte sich die Schweiz dank Belinda Bencic in den Final des United Cups. Auch heuer liegt die Hauptlast auf ihr."
-},
-{
-"id": "c52b3d1baaef",
-"title": "In Perth und Sydney – Tennis-Auftakt im Team: Das ist der United Cup 2027",
-"link": "https://www.srf.ch/sport/tennis/in-perth-und-sydney-tennis-auftakt-im-team-das-ist-der-united-cup-2027",
-"text": "Am Neujahrstag wird in Australien die neue Saison lanciert. Beim United Cup treten 18 Nationen an, darunter die Schweiz.",
-"img": "https://www.srf.ch/static/cms/images//320ws/193cf6.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T10:10:20+00:00",
-"sum": "Am Neujahrstag wird in Australien die neue Saison lanciert. Beim United Cup treten 18 Nationen an, darunter die Schweiz."
-},
-{
-"id": "fda9fdb57d68",
-"title": "Busunglück in der Türkei – Glatteis auf Strasse: Reisebus stürzt Abhang hinunter – 23 Tote",
-"link": "https://www.srf.ch/news/international/busunglueck-in-der-tuerkei-glatteis-auf-strasse-reisebus-stuerzt-abhang-hinunter-23-tote",
-"text": "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/bcaa91.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-31T10:09:10+00:00",
-"sum": "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen."
 },
 {
 "id": "62b4978a0bb9",
@@ -666,39 +450,6 @@
 "sum": "Der Youtuber MKBHD ist einer der ersten Kunden des Tesla Cybercab. Laut einer eigenen Wette muss er sich eventuell den Kopf rasieren. ( Tesla , Video-Community )"
 },
 {
-"id": "6732f6af5ef5",
-"title": "Im Bassin von Arcachon – Gendarmerie muss Austernfarmen bei Bordeaux schützen",
-"link": "https://www.srf.ch/news/international/im-bassin-von-arcachon-gendarmerie-muss-austernfarmen-bei-bordeaux-schuetzen",
-"text": "Die Gendarmerie verschärft die Kontrollen auf Austernfarmen. Immer wieder kommt es zu tonnenschweren Diebstählen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/d190da.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-31T09:29:26+00:00",
-"sum": "Die Gendarmerie verschärft die Kontrollen auf Austernfarmen. Immer wieder kommt es zu tonnenschweren Diebstählen."
-},
-{
-"id": "e3c5f9450535",
-"title": "Trauer in der Sportwelt – Im Jahr 2026 verstorbene Sport-Persönlichkeiten",
-"link": "https://www.srf.ch/sport/mehr-sport/allgemein/trauer-in-der-sportwelt-im-jahr-2026-verstorbene-sport-persoenlichkeiten",
-"text": "In diesem Jahr mussten wir uns unter anderem von Roland Collombin, Ueli Kestenholz und Kevin Keegan verabschieden.",
-"img": "https://www.srf.ch/static/cms/images//320ws/081e24.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T09:22:52+00:00",
-"sum": "In diesem Jahr mussten wir uns unter anderem von Roland Collombin, Ueli Kestenholz und Kevin Keegan verabschieden."
-},
-{
-"id": "40cc8cac02df",
-"title": "Streit mit Trainer? – Tampa Bay suspendiert NHL-Superstar Kutscherow",
-"link": "https://www.srf.ch/sport/eishockey/nhl/streit-mit-trainer-tampa-bay-suspendiert-nhl-superstar-kutscherow",
-"text": "Tampa Bay suspendiert Nikita Kutscherow ohne Gehaltszahlung – der Grund soll ein Streit mit Trainer Jon Cooper sein.",
-"img": "https://www.srf.ch/static/cms/images//320ws/051131.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T09:16:28+00:00",
-"sum": "Tampa Bay suspendiert Nikita Kutscherow ohne Gehaltszahlung – der Grund soll ein Streit mit Trainer Jon Cooper sein."
-},
-{
 "id": "df9da3c9e8db",
 "title": "Silvesterböller: Ausnahmezustand für Tiere",
 "link": "https://www.spektrum.de/news/silvesterboeller-wenn-voegel-tot-vom-himmel-fallen/2222328",
@@ -741,28 +492,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-31T09:00:00+00:00",
 "sum": "Am 12. Januar herrschen nahezu ideale Bedingungen für die Beobachtung einer streifenden Sternbedeckung – aber nur in einem schmalen Streifen Deutschlands."
-},
-{
-"id": "12f2015d72f9",
-"title": "Ernennung in der Mongolei – Warum ein 11-jähriges Kind für Spannungen mit China sorgt",
-"link": "https://www.srf.ch/kultur/gesellschaft-religion/ernennung-in-der-mongolei-warum-ein-11-jaehriges-kind-fuer-spannungen-mit-china-sorgt",
-"text": "Ein Elfjähriger ist neu buddhistisches Oberhaupt der Mongolei. Warum löst seine Ernennung in China Unmut aus?",
-"img": "https://www.srf.ch/static/cms/images//320ws/f1271bd.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-31T08:59:00+00:00",
-"sum": "Ein Elfjähriger ist neu buddhistisches Oberhaupt der Mongolei. Warum löst seine Ernennung in China Unmut aus?"
-},
-{
-"id": "6ca325a1313c",
-"title": "Johan Manzambi in aller Munde – Er entzückt nicht nur den Prinzen",
-"link": "https://www.srf.ch/sport/fussball/internationale-ligen/johan-manzambi-in-aller-munde-er-entzueckt-nicht-nur-den-prinzen",
-"text": "Keine vier Monate nach seinem Debüt ist Johan Manzambi in England eine grosse Nummer.",
-"img": "https://www.srf.ch/static/cms/images//320ws/ed8a30.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T08:53:53+00:00",
-"sum": "Keine vier Monate nach seinem Debüt ist Johan Manzambi in England eine grosse Nummer."
 },
 {
 "id": "97fad14966c0",
@@ -809,17 +538,6 @@
 "sum": "Forscher schlagen eine Handvoll Charakteristika vor, die es Mikroben erlauben könnten, in der widrigen Umgebung des roten Planeten zu leben."
 },
 {
-"id": "b903cc7208d0",
-"title": "Jahresausblick – Internationales Genf: Was 2027 auf dem Spiel steht",
-"link": "https://www.srf.ch/news/dialog/jahresausblick-internationales-genf-was-2027-auf-dem-spiel-steht",
-"text": "UNO-Reformen, Führungswechsel und KI-Diplomatie machen 2027 zu einem entscheidenden Jahr für das Internationale Genf.",
-"img": "https://www.srf.ch/static/cms/images//320ws/85b479a.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T07:07:51+00:00",
-"sum": "UNO-Reformen, Führungswechsel und KI-Diplomatie machen 2027 zu einem entscheidenden Jahr für das Internationale Genf."
-},
-{
 "id": "8358ab1bef70",
 "title": "Der wievielte Teil der Viertelkreise wird abgedeckt?",
 "link": "https://www.spektrum.de/raetsel/der-wievielte-teil-der-viertelkreise-wird-abgedeckt/2340112",
@@ -829,28 +547,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-31T07:00:00+00:00",
 "sum": "Der wievielte Teil der gelben Viertelkreise wird von dem roten und dem grünen Viertelkreis verdeckt?"
-},
-{
-"id": "0aa51b0cf1c3",
-"title": "News aus den US Sports – Capela nicht treffsicher genug",
-"link": "https://www.srf.ch/sport/mehr-sport/news-aus-den-us-sports-capela-nicht-treffsicher-genug",
-"text": "Hier finden Sie die wichtigsten Meldungen des Tages aus den US Sports.",
-"img": "https://www.srf.ch/static/cms/images//320ws/5d33d6.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T06:45:52+00:00",
-"sum": "Hier finden Sie die wichtigsten Meldungen des Tages aus den US Sports."
-},
-{
-"id": "4d3b90dfa24e",
-"title": "NHL in der Nacht auf Silvester – Kings verlängern Siegesserie",
-"link": "https://www.srf.ch/sport/eishockey/nhl/nhl-in-der-nacht-auf-silvester-kings-verlaengern-siegesserie",
-"text": "Die Los Angeles Kings mit Stürmer Kevin Fiala beenden das Jahr 2026 erfolgreich.",
-"img": "https://www.srf.ch/static/cms/images//320ws/a4703a1.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T06:26:06+00:00",
-"sum": "Die Los Angeles Kings mit Stürmer Kevin Fiala beenden das Jahr 2026 erfolgreich."
 },
 {
 "id": "36ed06c189e1",
@@ -873,39 +569,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-31T06:12:16+00:00",
 "sum": "Katherine Johnson ist neugierig, willensstark und eine brillante Mathematikerin. Mit diesen Eigenschaften trug sie massgeblich zum erfolgreichen Raumfahrtprogramm der NASA bei. 🎙️"
-},
-{
-"id": "a583795f8c5d",
-"title": "Knaller und Raketen – Feuerwerksinitiative: Drohendes Verbot kurbelt Verkauf an",
-"link": "https://www.srf.ch/news/schweiz/knaller-und-raketen-feuerwerksinitiative-drohendes-verbot-kurbelt-verkauf-an",
-"text": "Im November hat das Stimmvolk Ja gesagt zum Verbot von lautem Feuerwerk. Das Silvestergeschäft trübt dies kaum.",
-"img": "https://www.srf.ch/static/cms/images//320ws/a525d3.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T05:54:44+00:00",
-"sum": "Im November hat das Stimmvolk Ja gesagt zum Verbot von lautem Feuerwerk. Das Silvestergeschäft trübt dies kaum."
-},
-{
-"id": "9bc3d269a9c3",
-"title": "Altjahrswoche am teuersten – 139 Franken für einen Tag – neuer Rekord für Skitickets",
-"link": "https://www.srf.ch/news/wirtschaft/altjahrswoche-am-teuersten-139-franken-fuer-einen-tag-neuer-rekord-fuer-skitickets",
-"text": "Die Altjahrswoche setzt neue Rekorde für die Preise von Ski-Tageskarten. 100 Franken und mehr sind heute salonfähig.",
-"img": "https://www.srf.ch/static/cms/images//320ws/aeca3d.webp",
-"source": "SRF",
-"topic": "Wirtschaft",
-"date": "2026-12-31T05:03:33+00:00",
-"sum": "Die Altjahrswoche setzt neue Rekorde für die Preise von Ski-Tageskarten. 100 Franken und mehr sind heute salonfähig."
-},
-{
-"id": "dd676237ac69",
-"title": "Bedrohung von Banken durch KI – «KI ist zu einem Hauptangriffsvektor geworden»",
-"link": "https://www.srf.ch/news/wirtschaft/bedrohung-von-banken-durch-ki-ki-ist-zu-einem-hauptangriffsvektor-geworden",
-"text": "Oliver Hirschi, Experte für digitale Sicherheit, sagt, wie sicher unser Geld auf den Bankkonten ist.",
-"img": "https://www.srf.ch/static/cms/images//320ws/2529d0.webp",
-"source": "SRF",
-"topic": "Wirtschaft",
-"date": "2026-12-31T05:02:23+00:00",
-"sum": "Oliver Hirschi, Experte für digitale Sicherheit, sagt, wie sicher unser Geld auf den Bankkonten ist."
 },
 {
 "id": "3cccac35f5e6",
@@ -963,83 +626,6 @@
 "sum": "Im Abwasser wurden letztmals vor drei Jahren so viele Coronaviren wie derzeit gemessen. Was man über die neue Variante weiss."
 },
 {
-"id": "f54ac99a4aaf",
-"title": "18. Spieltag Premier League – Aston Villa verspielt gegen Liverpool 2:0 – Ndoye verletzt sich",
-"link": "https://www.srf.ch/sport/fussball/internationale-ligen/18-spieltag-premier-league-aston-villa-verspielt-gegen-liverpool-2-0-ndoye-verletzt-sich",
-"text": "Johan Manzambi holt einen Penalty heraus, die «Villans» verlieren trotzdem. Arsenal zieht davon, Dan Ndoye muss raus.",
-"img": "https://www.srf.ch/static/cms/images//320ws/302fb0.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-30T22:25:45+00:00",
-"sum": "Johan Manzambi holt einen Penalty heraus, die «Villans» verlieren trotzdem. Arsenal zieht davon, Dan Ndoye muss raus."
-},
-{
-"id": "e63aa8010210",
-"title": "Aktienkurs sinkt wegen Aussage – Kunden als «Verrückte» bezeichnet: Gucci-Boss entschuldigt sich",
-"link": "https://www.srf.ch/news/gesellschaft/aktienkurs-sinkt-wegen-aussage-kunden-als-verrueckte-bezeichnet-gucci-boss-entschuldigt-sich",
-"text": "Luca de Meo hatte sich in einem Video über Premium-Kunden ausgelassen. Man «melke diese wie Kühe», sagte er.",
-"img": "https://www.srf.ch/static/cms/images//320ws/3204359.webp",
-"source": "SRF",
-"topic": "Wirtschaft",
-"date": "2026-12-30T21:21:45+00:00",
-"sum": "Luca de Meo hatte sich in einem Video über Premium-Kunden ausgelassen. Man «melke diese wie Kühe», sagte er."
-},
-{
-"id": "31592018a92b",
-"title": "Kupferabbau in Chile – Gift im Fluss: Umweltkrise setzt Präsident Kast unter Druck",
-"link": "https://www.srf.ch/news/international/kupferabbau-in-chile-gift-im-fluss-umweltkrise-setzt-praesident-kast-unter-druck",
-"text": "Die Vergiftung des Rio Mapocho sorgt für Proteste. Diese richten sich nicht nur gegen den Bergbaukonzern Anglo American.",
-"img": "https://www.srf.ch/static/cms/images//320ws/c5f8a0.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-30T20:53:30+00:00",
-"sum": "Die Vergiftung des Rio Mapocho sorgt für Proteste. Diese richten sich nicht nur gegen den Bergbaukonzern Anglo American."
-},
-{
-"id": "6f38cb48c2f5",
-"title": "Kommunistische Bruderstaaten – China-Expertin: «Man kann Kuba und Taiwan nicht gleichsetzen»",
-"link": "https://www.srf.ch/news/international/kommunistische-bruderstaaten-china-expertin-man-kann-kuba-und-taiwan-nicht-gleichsetzen",
-"text": "Simona Grano erläutert, warum China auf den US-Angriff auf Kuba nicht kommunistisch-solidarischer reagiert hat.",
-"img": "https://www.srf.ch/static/cms/images//320ws/715d8d4.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-30T20:26:56+00:00",
-"sum": "Simona Grano erläutert, warum China auf den US-Angriff auf Kuba nicht kommunistisch-solidarischer reagiert hat."
-},
-{
-"id": "8fa3eb6dddd8",
-"title": "Premiere im Skispringen – Wieso Frauen erst jetzt an der Vierschanzentournee teilnehmen",
-"link": "https://www.srf.ch/news/schweiz/premiere-im-skispringen-wieso-frauen-erst-jetzt-an-der-vierschanzentournee-teilnehmen",
-"text": "Wie die Premiere anlief und warum Frauen viel weniger Preisgeld erhalten, sagt der SRF-Sportredaktor Beat Sprecher.",
-"img": "https://www.srf.ch/static/cms/images//320ws/c58c07.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-30T20:21:42+00:00",
-"sum": "Wie die Premiere anlief und warum Frauen viel weniger Preisgeld erhalten, sagt der SRF-Sportredaktor Beat Sprecher."
-},
-{
-"id": "9a6552ff51b0",
-"title": "Von Vermögen bis Lohn – In der Schweiz sprechen Familien kaum übers Geld",
-"link": "https://www.srf.ch/news/wirtschaft/von-vermoegen-bis-lohn-in-der-schweiz-sprechen-familien-kaum-uebers-geld",
-"text": "Knapp jede sechste Familie führt Gespräche übers Vermögen. Dabei sind viele bereit, finanziell zu unterstützen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/d9157e.webp",
-"source": "SRF",
-"topic": "Wirtschaft",
-"date": "2026-12-30T19:28:31+00:00",
-"sum": "Knapp jede sechste Familie führt Gespräche übers Vermögen. Dabei sind viele bereit, finanziell zu unterstützen."
-},
-{
-"id": "08838ed0746f",
-"title": "Nach Cyberangriff – Mobiliar ruft ihre Kunden zur Vorsicht auf",
-"link": "https://www.srf.ch/news/wirtschaft/nach-cyberangriff-mobiliar-ruft-ihre-kunden-zur-vorsicht-auf",
-"text": "Bei der Mobiliar wurden die Daten von 700'000 Kundinnen und Kunden entwendet – darunter sind auch heikle Informationen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/d99b51.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-30T19:11:06+00:00",
-"sum": "Bei der Mobiliar wurden die Daten von 700'000 Kundinnen und Kunden entwendet – darunter sind auch heikle Informationen."
-},
-{
 "id": "6d5cc376e413",
 "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
 "link": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -1095,17 +681,6 @@
 "sum": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her. Ein geleaktes Video kursiert im Internet, und auch die Börse reagiert."
 },
 {
-"id": "8baeb1fc3226",
-"title": "Privatisierung durch US-Druck – Ausverkauf in Kuba",
-"link": "https://www.srf.ch/news/international/privatisierung-durch-us-druck-ausverkauf-in-kuba",
-"text": "Die Sanktionen der USA trocknen Kuba aus. Das treibt die Privatisierung auf der sozialistischen Insel voran.",
-"img": "https://www.srf.ch/static/cms/images//320ws/742c07.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-30T17:59:36+00:00",
-"sum": "Die Sanktionen der USA trocknen Kuba aus. Das treibt die Privatisierung auf der sozialistischen Insel voran."
-},
-{
 "id": "fef7a0cb63d8",
 "title": "Anzeige: Sicherheitsbefunde mit KI auswerten und dokumentieren",
 "link": "https://www.golem.de/news/anzeige-sicherheitsbefunde-mit-ki-auswerten-und-dokumentieren-2612-216806.html",
@@ -1150,17 +725,6 @@
 "sum": "Ihnen gehen vor Mitternacht die Gesprächsthemen aus? Wie wäre es mit ein paar spannenden Fakten zur Zahl 2027? Sie ist prim, sicher, regulär – und steckt voller ungelöster Rätsel."
 },
 {
-"id": "ad26b7d6314b",
-"title": "Finanzprobleme – Betreibungen in Millionenhöhe: Micasa rutscht tiefer in die Krise",
-"link": "https://www.srf.ch/news/wirtschaft/finanzprobleme-betreibungen-in-millionenhoehe-micasa-rutscht-tiefer-in-die-krise",
-"text": "Während die Führung schweigt, hat SRF mit Kunden, Lieferanten und Angestellten des kriselnden Möbelhändlers gesprochen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/22df12.webp",
-"source": "SRF",
-"topic": "Wirtschaft",
-"date": "2026-12-30T15:53:31+00:00",
-"sum": "Während die Führung schweigt, hat SRF mit Kunden, Lieferanten und Angestellten des kriselnden Möbelhändlers gesprochen."
-},
-{
 "id": "886a1ab2043f",
 "title": "Weihnachtseinbrecher bei Google: Was der Diebstahl von Gemini-Code für die KI-Branche bedeutet",
 "link": "https://www.nzz.ch/wissenschaft/weihnachtseinbrecher-bei-google-was-der-diebstahl-von-gemini-code-fuer-die-ki-branche-bedeutet-ld.10104424",
@@ -1181,28 +745,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-30T15:44:15+00:00",
 "sum": "Die Zürcher Staatsanwälte müssen nicht in den Ausstand treten. Das Bundesgericht rügt sie aber wegen mangelnder Transparenz. Der Beizug von Andreas Donatsch als externen Rechtsexperten durch die Ankläger war rechtens."
-},
-{
-"id": "6ae8c21c7508",
-"title": "Schweizer Diplomatie – Nach US-Angriff auf Kuba: Die Schweiz wäre zur Vermittlung bereit",
-"link": "https://www.srf.ch/news/schweiz/schweizer-diplomatie-nach-us-angriff-auf-kuba-die-schweiz-waere-zur-vermittlung-bereit",
-"text": "Die Schweiz vermittelte jahrzehntelang zwischen den USA und Kuba. Könnte sie diese Rolle erneut übernehmen?",
-"img": "https://www.srf.ch/static/cms/images//320ws/52071b.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-30T15:16:29+00:00",
-"sum": "Die Schweiz vermittelte jahrzehntelang zwischen den USA und Kuba. Könnte sie diese Rolle erneut übernehmen?"
-},
-{
-"id": "bc1856c1f8c9",
-"title": "Globale Demografie – Weltbevölkerung wächst auf 8.34 Milliarden Menschen",
-"link": "https://www.srf.ch/news/international/globale-demografie-weltbevoelkerung-waechst-auf-8-34-milliarden-menschen",
-"text": "Mehr als drei Viertel der Menschen leben in Asien und Afrika. In der EU schrumpft die Bevölkerung.",
-"img": "https://www.srf.ch/static/cms/images//320ws/6548cf.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-30T14:34:27+00:00",
-"sum": "Mehr als drei Viertel der Menschen leben in Asien und Afrika. In der EU schrumpft die Bevölkerung."
 },
 {
 "id": "46270a4768c0",
@@ -1238,17 +780,6 @@
 "sum": "Bei Kreuzfahrten ziehen drei Riesen aus Miami weltweit die Fäden. Aber auch TUI aus Deutschland ist ein grosser Anbieter. Nun muss die gesamte Branche mit Einnahmeverlusten rechnen."
 },
 {
-"id": "48c45eb9d04f",
-"title": "Ansturm auf die Skigebiete – Stau statt Skispass: Gstaad zieht die Notbremse",
-"link": "https://www.srf.ch/news/schweiz/ansturm-auf-die-skigebiete-stau-statt-skispass-gstaad-zieht-die-notbremse",
-"text": "Der Ferienverkehr bringt Schweizer Skiorte über die Festtage an ihre Grenzen. Gstaad testet ein neues Verkehrssystem.",
-"img": "https://www.srf.ch/static/cms/images//320ws/c7a896.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-30T13:23:33+00:00",
-"sum": "Der Ferienverkehr bringt Schweizer Skiorte über die Festtage an ihre Grenzen. Gstaad testet ein neues Verkehrssystem."
-},
-{
 "id": "5e34990522e8",
 "title": "Räumliche Orientierung: Computerspiel offenbart Navigationsnetzwerk im Gehirn",
 "link": "https://www.spektrum.de/news/orientierung-computerspiel-offenbart-navigationsnetzwerk-im-gehirn/2360628",
@@ -1282,17 +813,6 @@
 "sum": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub. Die Analyse ist aber umstritten. Als sicher gilt hingegen, dass die Preise in Deutschland erst mal steigen werden. Von Klaus-Rainer Jackisch."
 },
 {
-"id": "7beb6df8e87c",
-"title": "Cyberangriff auf Google – «Auch die Grossen können sich nicht zu 100 Prozent schützen»",
-"link": "https://www.srf.ch/news/international/cyberangriff-auf-google-auch-die-grossen-koennen-sich-nicht-zu-100-prozent-schuetzen",
-"text": "Der Tech-Journalist Reto Vogt sagt, wie es zum erfolgreichen Hackerangriff auf Google kommen konnte.",
-"img": "https://www.srf.ch/static/cms/images//320ws/add6c8.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-30T11:39:44+00:00",
-"sum": "Der Tech-Journalist Reto Vogt sagt, wie es zum erfolgreichen Hackerangriff auf Google kommen konnte."
-},
-{
 "id": "a31da7f1550e",
 "title": "DAX 2026: Die grössten Gewinner und Verlierer des Jahres",
 "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
@@ -1304,28 +824,6 @@
 "sum": "Ein turbulentes Börsenjahr neigt sich dem Ende zu. Während der DAX zulegen konnte, fällt die Bilanz der einzelnen Unternehmen unterschiedlich aus. Wer überzeugte und wer enttäuschte im Jahr 2026? Von Michelle Goddemeier."
 },
 {
-"id": "156fe1fae692",
-"title": "Tour de Ski – Anja Weber führt das Schweizer Team an – Kläbo als Topfavorit",
-"link": "https://www.srf.ch/sport/mehr-sport/langlauf/tour-de-ski-anja-weber-fuehrt-das-schweizer-team-an-klaebo-als-topfavorit",
-"text": "5 Schweizerinnen und 8 Schweizer nehmen die Tour de Ski in Angriff. Die Favoriten kommen aus dem Norden.",
-"img": "https://www.srf.ch/static/cms/images//320ws/28d895.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-30T11:11:51+00:00",
-"sum": "5 Schweizerinnen und 8 Schweizer nehmen die Tour de Ski in Angriff. Die Favoriten kommen aus dem Norden."
-},
-{
-"id": "ad987542a85c",
-"title": "Start am 1. Januar – Die wichtigsten Infos zur Tour de Ski",
-"link": "https://www.srf.ch/sport/mehr-sport/langlauf/start-am-1-januar-die-wichtigsten-infos-zur-tour-de-ski",
-"text": "Ab dem 1. Januar startet die Tour de Ski 2027. Hier liefern wir eine Übersicht zu diesem Langlauf-Highlight.",
-"img": "https://www.srf.ch/static/cms/images//320ws/520151.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-30T11:11:34+00:00",
-"sum": "Ab dem 1. Januar startet die Tour de Ski 2027. Hier liefern wir eine Übersicht zu diesem Langlauf-Highlight."
-},
-{
 "id": "072e68471353",
 "title": "Planeten, Meteore und Finsternisse im Überblick: Die astronomischen Highlights des Jahres 2027",
 "link": "https://www.spektrum.de/news/himmelsereignisse-im-jahr-2027/2331748",
@@ -1335,17 +833,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-30T11:00:00+00:00",
 "sum": "Das Jahr 2027 hält sehenswerte Himmelsereignisse bereit, darunter eine Sonnenfinsternis, eine Mondfinsternis und Begegnungen von Planeten. Ein Ausblick auf die Highlights."
-},
-{
-"id": "b7620178a407",
-"title": "Generationen-Rechner – Rekordtiefe Geburtenrate: 1000 Urgrosseltern, nur 262 Urenkel",
-"link": "https://www.srf.ch/news/schweiz/generationen-rechner-rekordtiefe-geburtenrate-1000-urgrosseltern-nur-262-urenkel",
-"text": "Die Geburtenrate der Schweiz ist so tief wie nie. Was bedeutet das für die Zukunft? Ein Zahlenspiel.",
-"img": "https://www.srf.ch/static/cms/images//320ws/9ac187.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-30T10:42:12+00:00",
-"sum": "Die Geburtenrate der Schweiz ist so tief wie nie. Was bedeutet das für die Zukunft? Ein Zahlenspiel."
 },
 {
 "id": "0d8e4fca93d7",
@@ -1401,17 +888,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-30T07:05:29+00:00",
 "sum": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig."
-},
-{
-"id": "a42bf5c00ab1",
-"title": "Entwaldungsverordnung der EU – Neue EU-Regeln wirbeln den europäischen Kaffeemarkt durcheinander",
-"link": "https://www.srf.ch/news/international/entwaldungsverordnung-der-eu-neue-eu-regeln-wirbeln-den-europaeischen-kaffeemarkt-durcheinander",
-"text": "Ab heute müssen Unternehmen in der EU belegen, dass für ihre Produkte keine Flächen entwaldet wurden. Es drohen Strafen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/fe0d851.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-30T06:09:54+00:00",
-"sum": "Ab heute müssen Unternehmen in der EU belegen, dass für ihre Produkte keine Flächen entwaldet wurden. Es drohen Strafen."
 },
 {
 "id": "08caf9db4dc9",
@@ -1480,17 +956,6 @@
 "sum": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn."
 },
 {
-"id": "38e28d7d02cb",
-"title": "Börsenranking 2026 – Die Schweiz ist mit 3 Konzernen in den Top 100 vertreten",
-"link": "https://www.srf.ch/news/wirtschaft/boersenranking-2026-die-schweiz-ist-mit-3-konzernen-in-den-top-100-vertreten",
-"text": "Im neuen Ranking der 100 wertvollsten börsenkotierten Unternehmen gemäss EY ist die Schweiz dreimal vertreten.",
-"img": "https://www.srf.ch/static/cms/images//320ws/7d0de9.webp",
-"source": "SRF",
-"topic": "Wirtschaft",
-"date": "2026-12-29T20:05:32+00:00",
-"sum": "Im neuen Ranking der 100 wertvollsten börsenkotierten Unternehmen gemäss EY ist die Schweiz dreimal vertreten."
-},
-{
 "id": "cabdd8e3b669",
 "title": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
 "link": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
@@ -1522,17 +987,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-29T10:21:51+00:00",
 "sum": "Zum ersten Mal seit über 50 Jahren flogen Astronauten wieder um den Mond, KI löste mathematische Probleme: 2026 gab es einige wissenschaftliche Highlights. Auch deutsche Wissenschaftler waren beteiligt. Von M. Lang und L. Boucheligua."
-},
-{
-"id": "c436653a1b45",
-"title": "Schweizer Staatsanleihen – Nachhaltigkeits-Rating: Warum die Schweiz hinter Dänemark landet",
-"link": "https://www.srf.ch/news/wirtschaft/schweizer-staatsanleihen-nachhaltigkeits-rating-warum-die-schweiz-hinter-daenemark-landet",
-"text": "Pensionskassen kaufen für Milliarden Schweizer Staatsanleihen. Doch wie nachhaltig wirtschaftet das Land mit dem Geld?",
-"img": "https://www.srf.ch/static/cms/images//320ws/508deeb.webp",
-"source": "SRF",
-"topic": "Wirtschaft",
-"date": "2026-12-29T09:20:43+00:00",
-"sum": "Pensionskassen kaufen für Milliarden Schweizer Staatsanleihen. Doch wie nachhaltig wirtschaftet das Land mit dem Geld?"
 },
 {
 "id": "67a0327cabdd",
