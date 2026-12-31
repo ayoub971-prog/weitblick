@@ -1,8 +1,142 @@
 {
-"updated": "2026-12-30T19:37:51+00:00",
+"updated": "2026-12-31T01:05:23+00:00",
 "ai": false,
-"errors": [],
+"errors": [
+"finews/Wirtschaft: mismatched tag: line 93, column 2"
+],
 "items": [
+{
+"id": "bf638d1fe88b",
+"title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+"link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
+"text": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs grössten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
+"img": "https://images.tagesschau.de/image/e1ed313b-afb0-4824-8f54-ed53d5542fd5/AAABoslJz4Q/AAABnSSvrFg/16x9-big/flucht-mittelmeer-116.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-31T00:03:17+00:00",
+"sum": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs grössten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer."
+},
+{
+"id": "2dd05abe6a20",
+"title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+"link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+"text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+"img": "https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-30T23:00:35+00:00",
+"sum": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik."
+},
+{
+"id": "b9d8ffe15884",
+"title": "Weitere Sport-News – Guerdat triumphiert in Mechelen – Carlsen gewinnt Blitzschach-WM",
+"link": "https://www.srf.ch/sport/mehr-sport/weitere-sport-news-guerdat-triumphiert-in-mechelen-carlsen-gewinnt-blitzschach-wm",
+"text": "Hier finden Sie die weiteren Sport-News des Tages in kompakter Form.",
+"img": "https://www.srf.ch/static/cms/images//320ws/97fa73.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-30T22:49:17+00:00",
+"sum": "Hier finden Sie die weiteren Sport-News des Tages in kompakter Form."
+},
+{
+"id": "f54ac99a4aaf",
+"title": "18. Spieltag Premier League – Aston Villa verspielt gegen Liverpool 2:0 – Ndoye verletzt sich",
+"link": "https://www.srf.ch/sport/fussball/internationale-ligen/18-spieltag-premier-league-aston-villa-verspielt-gegen-liverpool-2-0-ndoye-verletzt-sich",
+"text": "Johan Manzambi holt einen Penalty heraus, die «Villans» verlieren trotzdem. Arsenal zieht davon, Dan Ndoye muss raus.",
+"img": "https://www.srf.ch/static/cms/images//320ws/302fb0.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-30T22:25:45+00:00",
+"sum": "Johan Manzambi holt einen Penalty heraus, die «Villans» verlieren trotzdem. Arsenal zieht davon, Dan Ndoye muss raus."
+},
+{
+"id": "5b22c4147e74",
+"title": "News aus dem Tennis – «Six Kings Slam»: Sechs Millionen Dollar für Lorenzo Musetti",
+"link": "https://www.srf.ch/sport/tennis/tennis-allgemein/news-aus-dem-tennis-six-kings-slam-sechs-millionen-dollar-fuer-lorenzo-musetti",
+"text": "Hier finden Sie die wichtigsten Tennis-Kurzmeldungen des Tages.",
+"img": "https://www.srf.ch/static/cms/images//320ws/13f30d.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-30T21:49:41+00:00",
+"sum": "Hier finden Sie die wichtigsten Tennis-Kurzmeldungen des Tages."
+},
+{
+"id": "620ed9209fb8",
+"title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+"link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+"text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders grosse Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
+"img": "https://images.tagesschau.de/image/948b45ef-2703-4a38-a30f-87df6aa54fc2/AAABoseWIRk/AAABnSSvrFg/16x9-big/pyrotechnik-174.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-30T21:38:30+00:00",
+"sum": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders grosse Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund."
+},
+{
+"id": "300c7e423d4c",
+"title": "1:5 im Spengler-Cup-Halbfinal – Tigers beissen sich an den «College Boys» die Zähne aus",
+"link": "https://www.srf.ch/sport/eishockey/spengler-cup/1-5-im-spengler-cup-halbfinal-tigers-beissen-sich-an-den-college-boys-die-zaehne-aus",
+"text": "Die Langnauer zeigen sich im Halbfinal des Spengler Cup lange stark, aber nicht abgebrüht. Im Gegensatz zum Gegner.",
+"img": "https://www.srf.ch/static/cms/images//320ws/354b8e.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2026-12-30T21:37:09+00:00",
+"sum": "Die Langnauer zeigen sich im Halbfinal des Spengler Cup lange stark, aber nicht abgebrüht. Im Gegensatz zum Gegner."
+},
+{
+"id": "e63aa8010210",
+"title": "Aktienkurs sinkt wegen Aussage – Kunden als «Verrückte» bezeichnet: Gucci-Boss entschuldigt sich",
+"link": "https://www.srf.ch/news/gesellschaft/aktienkurs-sinkt-wegen-aussage-kunden-als-verrueckte-bezeichnet-gucci-boss-entschuldigt-sich",
+"text": "Luca de Meo hatte sich in einem Video über Premium-Kunden ausgelassen. Man «melke diese wie Kühe», sagte er.",
+"img": "https://www.srf.ch/static/cms/images//320ws/3204359.webp",
+"source": "SRF",
+"topic": "Wirtschaft",
+"date": "2026-12-30T21:21:45+00:00",
+"sum": "Luca de Meo hatte sich in einem Video über Premium-Kunden ausgelassen. Man «melke diese wie Kühe», sagte er."
+},
+{
+"id": "7d33856e165b",
+"title": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
+"link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
+"text": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber nochmals heftige Angriffe.",
+"img": "https://images.tagesschau.de/image/1e4eea8b-ab66-4392-9284-d710dabb12dc/AAABosiS6HU/AAABnSSvrFg/16x9-big/ukraine-waffenruhe-154.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2026-12-30T21:17:57+00:00",
+"sum": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber nochmals heftige Angriffe."
+},
+{
+"id": "31592018a92b",
+"title": "Kupferabbau in Chile – Gift im Fluss: Umweltkrise setzt Präsident Kast unter Druck",
+"link": "https://www.srf.ch/news/international/kupferabbau-in-chile-gift-im-fluss-umweltkrise-setzt-praesident-kast-unter-druck",
+"text": "Die Vergiftung des Rio Mapocho sorgt für Proteste. Diese richten sich nicht nur gegen den Bergbaukonzern Anglo American.",
+"img": "https://www.srf.ch/static/cms/images//320ws/c5f8a0.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-30T20:53:30+00:00",
+"sum": "Die Vergiftung des Rio Mapocho sorgt für Proteste. Diese richten sich nicht nur gegen den Bergbaukonzern Anglo American."
+},
+{
+"id": "6f38cb48c2f5",
+"title": "Kommunistische Bruderstaaten – China-Expertin: «Man kann Kuba und Taiwan nicht gleichsetzen»",
+"link": "https://www.srf.ch/news/international/kommunistische-bruderstaaten-china-expertin-man-kann-kuba-und-taiwan-nicht-gleichsetzen",
+"text": "Simona Grano erläutert, warum China auf den US-Angriff auf Kuba nicht kommunistisch-solidarischer reagiert hat.",
+"img": "https://www.srf.ch/static/cms/images//320ws/715d8d4.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2026-12-30T20:26:56+00:00",
+"sum": "Simona Grano erläutert, warum China auf den US-Angriff auf Kuba nicht kommunistisch-solidarischer reagiert hat."
+},
+{
+"id": "8fa3eb6dddd8",
+"title": "Premiere im Skispringen – Wieso Frauen erst jetzt an der Vierschanzentournee teilnehmen",
+"link": "https://www.srf.ch/news/schweiz/premiere-im-skispringen-wieso-frauen-erst-jetzt-an-der-vierschanzentournee-teilnehmen",
+"text": "Wie die Premiere anlief und warum Frauen viel weniger Preisgeld erhalten, sagt der SRF-Sportredaktor Beat Sprecher.",
+"img": "https://www.srf.ch/static/cms/images//320ws/c58c07.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2026-12-30T20:21:42+00:00",
+"sum": "Wie die Premiere anlief und warum Frauen viel weniger Preisgeld erhalten, sagt der SRF-Sportredaktor Beat Sprecher."
+},
 {
 "id": "116563e166dd",
 "title": "News aus dem Wintersport – Gestürzter Langmo muss die Tournee abbrechen",
@@ -235,17 +369,6 @@
 "sum": "Die Financial Times hat Finanzexperten befragt und ausprobiert, wie KI beim Umgang mit Geld helfen kann. Unsere heutige Leseempfehlung. Von Claer Barrett ( Finanzen , KI )"
 },
 {
-"id": "24695bd39ccd",
-"title": "Weitere Sport-News – Guerdat triumphiert in Mechelen",
-"link": "https://www.srf.ch/sport/mehr-sport/weitere-sport-news-guerdat-triumphiert-in-mechelen",
-"text": "Hier finden Sie die weiteren Sport-News des Tages in kompakter Form.",
-"img": "https://www.srf.ch/static/cms/images//320ws/97fa73.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-30T16:54:14+00:00",
-"sum": "Hier finden Sie die weiteren Sport-News des Tages in kompakter Form."
-},
-{
 "id": "8b6a10ad1864",
 "title": "Facebook sperrt „Aktivistmuss“ mit 267.000 Followern",
 "link": "https://www.heise.de/news/Facebook-sperrt-Aktivistmuss-mit-267-000-Followern-11573789.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -266,17 +389,6 @@
 "topic": "Sport",
 "date": "2026-12-30T16:45:13+00:00",
 "sum": "Der erste Finalist steht fest: Frölunda Göteborg schlägt Ilves Tampere 4:0 und löst das Finalticket."
-},
-{
-"id": "620ed9209fb8",
-"title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-"link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-"text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders grosse Funde machten die Ermittler nahe Stuttgart und in Dortmund.",
-"img": "https://images.tagesschau.de/image/948b45ef-2703-4a38-a30f-87df6aa54fc2/AAABoseWIRk/AAABnSSvrFg/16x9-big/pyrotechnik-174.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-30T16:40:39+00:00",
-"sum": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders grosse Funde machten die Ermittler nahe Stuttgart und in Dortmund."
 },
 {
 "id": "a81a3e48a59f",
@@ -488,24 +600,13 @@
 "sum": "Mehr als drei Viertel der Menschen leben in Asien und Afrika. In der EU schrumpft die Bevölkerung."
 },
 {
-"id": "d21e994f7080",
-"title": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-"link": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
-"text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
-"img": "https://images.tagesschau.de/image/b290cb91-ec5b-4422-a3de-d5d172cd06a2/AAABoseD6HU/AAABnSSvrFg/16x9-big/gefangenenaustausch-134.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-30T14:29:43+00:00",
-"sum": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben."
-},
-{
 "id": "46270a4768c0",
 "title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
 "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
 "text": "Ein Börsenjahr mit vielen Überraschungen geht zu Ende. Der DAX hat sich zum Schluss noch einmal kräftig nach oben gearbeitet. Für 2027 erwarten Experten weitere Kursgewinne, allerdings in moderatem Umfang.",
 "img": "https://images.tagesschau.de/image/1cd7783b-220b-4d14-9b74-536f856c926b/AAABnjsd-94/AAABnSSvrFg/16x9-big/dax-220.jpg?width=1920",
 "source": "Tagesschau",
-"topic": "Welt",
+"topic": "Wirtschaft",
 "date": "2026-12-30T14:15:59+00:00",
 "sum": "Ein Börsenjahr mit vielen Überraschungen geht zu Ende. Der DAX hat sich zum Schluss noch einmal kräftig nach oben gearbeitet. Für 2027 erwarten Experten weitere Kursgewinne, allerdings in moderatem Umfang."
 },
@@ -574,17 +675,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-30T14:00:00+00:00",
 "sum": "2P/Encke legt im Januar stark an Helligkeit zu. Seine Bahn führt ihn in einigen Grad Abstand am Kugelsternhaufen Messier 2 vorbei, ein lohnendes Fotomotiv!"
-},
-{
-"id": "09dffb82d2db",
-"title": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
-"link": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
-"text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
-"img": "https://images.tagesschau.de/image/c9239252-ad19-4b96-a836-00c3a97ab7f8/AAABosc84g8/AAABnSSvrFg/16x9-big/meloni-240.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2026-12-30T13:56:25+00:00",
-"sum": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano."
 },
 {
 "id": "883c0496865d",
@@ -807,17 +897,6 @@
 "sum": "Trotz eingeschränkter Funktionen und Sicherheitsdefiziten geht die digitale Brieftasche D-You an den Start. Doch die Nutzung ist mir noch zu riskant. Ein IMHO von Friedhelm Greis ( EUDI-Wallet , Datenschutz )"
 },
 {
-"id": "156fe1fae692",
-"title": "Tour de Ski – Anja Weber führt das Schweizer Team an – Kläbo als Topfavorit",
-"link": "https://www.srf.ch/sport/mehr-sport/langlauf/tour-de-ski-anja-weber-fuehrt-das-schweizer-team-an-klaebo-als-topfavorit",
-"text": "5 Schweizerinnen und 8 Schweizer nehmen die Tour de Ski in Angriff. Die Favoriten kommen aus dem Norden.",
-"img": "https://www.srf.ch/static/cms/images//320ws/28d895.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-30T11:11:51+00:00",
-"sum": "5 Schweizerinnen und 8 Schweizer nehmen die Tour de Ski in Angriff. Die Favoriten kommen aus dem Norden."
-},
-{
 "id": "ad987542a85c",
 "title": "Start am 1. Januar – Die wichtigsten Infos zur Tour de Ski",
 "link": "https://www.srf.ch/sport/mehr-sport/langlauf/start-am-1-januar-die-wichtigsten-infos-zur-tour-de-ski",
@@ -827,17 +906,6 @@
 "topic": "Sport",
 "date": "2026-12-30T11:11:34+00:00",
 "sum": "Ab dem 1. Januar startet die Tour de Ski 2027. Hier liefern wir eine Übersicht zu diesem Langlauf-Highlight."
-},
-{
-"id": "4229ed3b6c1b",
-"title": "Fall CBH: Bundesverwaltungsgericht stützt die Finma",
-"link": "https://www.finews.ch/news/banken/75217-cbh-finma-bundesverwaltungsgericht-geldwaescherei-urteil",
-"text": "Die Genfer CBH Compagnie Bancaire Helvetique blitzt vor Bundesverwaltungsgericht ab. Dieses heisst die meisten von der Finma ergriffenen Massnahmen gut.",
-"img": "https://www.finews.ch/images/news/2026/02/banque_cbh.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-30T11:03:47+00:00",
-"sum": "Die Genfer CBH Compagnie Bancaire Helvetique blitzt vor Bundesverwaltungsgericht ab. Dieses heisst die meisten von der Finma ergriffenen Massnahmen gut."
 },
 {
 "id": "072e68471353",
@@ -895,17 +963,6 @@
 "sum": "An Silvester herrscht für Handchirurgen Hochbetrieb. Viele Handverletzungen sind selbst verschuldet, erklärt eine Ärztin. Besonders häufig betroffen sei vor allem eine Gruppe."
 },
 {
-"id": "40a6563b72ae",
-"title": "Cyberangriff auf Mobiliar trifft Hunderttausende von Kunden",
-"link": "https://www.finews.ch/news/versicherungen/75214-cyberangriff-mobiliar-offline-kundendaten",
-"text": "Von der Cyberattacke auf die Mobiliar sind viel mehr Versicherte betroffen als bisher angenommen. Die Angreifer hatten Zugang zu den Daten von 700'000 Kunden.",
-"img": "https://www.finews.ch/images/news/2026/12/Mobiliar-skizze-online-offline-de.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-30T09:16:17+00:00",
-"sum": "Von der Cyberattacke auf die Mobiliar sind viel mehr Versicherte betroffen als bisher angenommen. Die Angreifer hatten Zugang zu den Daten von 700'000 Kunden."
-},
-{
 "id": "37c58128594b",
 "title": "Anonymes Sextreffen – Kritik an Berner Behörden nach HIV-Zeugenaufruf",
 "link": "https://www.srf.ch/news/schweiz/anonymes-sextreffen-kritik-an-berner-behoerden-nach-hiv-zeugenaufruf",
@@ -915,28 +972,6 @@
 "topic": "Schweiz",
 "date": "2026-12-30T08:49:03+00:00",
 "sum": "Nach einem Sextreffen suchte die Berner Polizei Zeugen. Fachstellen kritisieren den Aufruf nun als unüberlegt."
-},
-{
-"id": "d07d964bc3e4",
-"title": "Testen Sie Ihr Wissen – 12 Fragen: Was bleibt Ihnen vom Sportjahr 2026 in Erinnerung?",
-"link": "https://www.srf.ch/sport/mehr-sport/testen-sie-ihr-wissen-12-fragen-was-bleibt-ihnen-vom-sportjahr-2026-in-erinnerung",
-"text": "Testen Sie Ihr Wissen hier in unserem Sport-Quiz. Es erwarten Sie 12 Fragen: für jeden Monat im 2026 eine.",
-"img": "https://www.srf.ch/static/cms/images//320ws/785179.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-30T08:43:13+00:00",
-"sum": "Testen Sie Ihr Wissen hier in unserem Sport-Quiz. Es erwarten Sie 12 Fragen: für jeden Monat im 2026 eine."
-},
-{
-"id": "010ebf3f19ae",
-"title": "Julius Bär schliesst Vergleich für Madoff-Altlast ab",
-"link": "https://www.finews.ch/news/banken/75212-bernie-madoff-julius-baer-vergleich-fairfield",
-"text": "Die Bank Bär hat für ihre Kunden einen Vergleich mit dem Konkursverwalter des US-Milliardenbetrügers Bernie Madoff ausgehandelt.",
-"img": "https://www.finews.ch/images/news/Standard-Bilder/Julius_Baer_Shutterstock.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-30T08:15:06+00:00",
-"sum": "Die Bank Bär hat für ihre Kunden einen Vergleich mit dem Konkursverwalter des US-Milliardenbetrügers Bernie Madoff ausgehandelt."
 },
 {
 "id": "b300c376781a",
@@ -1003,17 +1038,6 @@
 "topic": "Schweiz",
 "date": "2026-12-30T06:29:29+00:00",
 "sum": "Alois Huber gibt sein Amt als Vizepräsident des Schweizer Bauernverbands per Ende Jahr ab – bleibt aber im Parlament."
-},
-{
-"id": "7fc7e4b96a77",
-"title": "NHL in der Nacht auf Mittwoch – Hischier-Tor bringt Devils nichts – Nashville schlägt Tampa",
-"link": "https://www.srf.ch/sport/eishockey/nhl/nhl-in-der-nacht-auf-mittwoch-hischier-tor-bringt-devils-nichts-nashville-schlaegt-tampa",
-"text": "Nico Hischier bringt sein Team in Utah in Führung, am Ende setzt es aber dennoch eine Niederlage ab.",
-"img": "https://www.srf.ch/static/cms/images//320ws/323f960.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-30T06:23:46+00:00",
-"sum": "Nico Hischier bringt sein Team in Utah in Führung, am Ende setzt es aber dennoch eine Niederlage ab."
 },
 {
 "id": "707065843eb1",
@@ -1159,17 +1183,6 @@
 "sum": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn."
 },
 {
-"id": "3c069fae241e",
-"title": "Im Halbfinal warten die Tigers – «College Boys» fegen auch Adler vom Eis – und sorgen sich um Hage",
-"link": "https://www.srf.ch/sport/eishockey/spengler-cup/im-halbfinal-warten-die-tigers-college-boys-fegen-auch-adler-vom-eis-und-sorgen-sich-um-hage",
-"text": "Die Collegiate Selects gewinnen den Pre-Halbfinal am Spengler Cup gegen Mannheim 8:1. Michael Hage wird brutal gecheckt.",
-"img": "https://www.srf.ch/static/cms/images//320ws/dbd60c.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-29T21:54:07+00:00",
-"sum": "Die Collegiate Selects gewinnen den Pre-Halbfinal am Spengler Cup gegen Mannheim 8:1. Michael Hage wird brutal gecheckt."
-},
-{
 "id": "38e28d7d02cb",
 "title": "Börsenranking 2026 – Die Schweiz ist mit 3 Konzernen in den Top 100 vertreten",
 "link": "https://www.srf.ch/news/wirtschaft/boersenranking-2026-die-schweiz-ist-mit-3-konzernen-in-den-top-100-vertreten",
@@ -1247,17 +1260,6 @@
 "sum": "Ein unbekannter Anrufer erklärte, dass auf dem Eisfeld in Lachen zwei Sprengsätze platziert seien. Er forderte Bargeld."
 },
 {
-"id": "89900aa165e4",
-"title": "US-Angriff auf Kuba – Fünf Dinge, die man über Kuba wissen sollte",
-"link": "https://www.srf.ch/news/international/us-angriff-auf-kuba-fuenf-dinge-die-man-ueber-kuba-wissen-sollte",
-"text": "Kuba ist einer der letzten sozialistischen Staaten weltweit. Welche Bedeutung das Land hat und wie es funktioniert.",
-"img": "https://www.srf.ch/static/cms/images//320ws/130b05.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-29T16:35:29+00:00",
-"sum": "Kuba ist einer der letzten sozialistischen Staaten weltweit. Welche Bedeutung das Land hat und wie es funktioniert."
-},
-{
 "id": "8c35faab3690",
 "title": "Elektromobilität in der Stadt – Zürich will mehr E-Autos, baut aber zu wenig Ladestationen",
 "link": "https://www.srf.ch/news/schweiz/elektromobilitaet-in-der-stadt-zuerich-will-mehr-e-autos-baut-aber-zu-wenig-ladestationen",
@@ -1267,17 +1269,6 @@
 "topic": "Schweiz",
 "date": "2026-12-29T16:23:07+00:00",
 "sum": "Seit 18 Monaten baut Zürich keine neuen E-Ladestationen auf öffentlichem Grund. Die GLP kritisiert den Stadtrat."
-},
-{
-"id": "238010900e78",
-"title": "Ende der Regierung Sánchez – Spanien: Felipe VI. beauftragt Núñez Feijóo mit Regierungsbildung",
-"link": "https://www.srf.ch/news/international/ende-der-regierung-sanchez-spanien-felipe-vi-beauftragt-nunez-feijoo-mit-regierungsbildung",
-"text": "Der konservative Politiker hat die Nominierung durch den König angenommen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/81cc35.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-29T15:19:43+00:00",
-"sum": "Der konservative Politiker hat die Nominierung durch den König angenommen."
 },
 {
 "id": "a1cd00f0f846",
@@ -1300,17 +1291,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-29T15:01:11+00:00",
 "sum": "Ursprünglich wollte der Insolvenzverwalter noch vor Weihnachten Klarheit über die Zukunft der Galeria-Standorte. Nun soll der Januar die Entscheidung bringen. Erste Übernahmeangebote von Investoren werden geprüft."
-},
-{
-"id": "ed82408c94db",
-"title": "Ein Schiff voller Freude – «Dieses Erlebnis nehmen wir mit in den Himmel»",
-"link": "https://www.srf.ch/sendungen/unterhaltungssendungen/ein-schiff-voller-freude-dieses-erlebnis-nehmen-wir-mit-in-den-himmel",
-"text": "50 Menschen aus einem Pflegeheim erleben dank «Happy Day» einen Ausflug, der noch lange in Erinnerung bleibt.",
-"img": "https://www.srf.ch/static/cms/images//320ws/16bf58.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-29T14:36:37+00:00",
-"sum": "50 Menschen aus einem Pflegeheim erleben dank «Happy Day» einen Ausflug, der noch lange in Erinnerung bleibt."
 },
 {
 "id": "0ef270a6b29d",
@@ -1388,17 +1368,6 @@
 "topic": "Wissenschaft",
 "date": "2026-12-29T10:00:00+00:00",
 "sum": "Verbrennungen, Amputationen, schwere Augenverletzungen: die typischen Folgen einer Silvesternacht. Wer besonders gefährdet ist – und wie andere Länder ihre Bürger schützen."
-},
-{
-"id": "4fe59aa499df",
-"title": "Primärmarkt für Frankenanleihen: Welche Bank hatte 2026 die Nase vorn?",
-"link": "https://www.finews.ch/news/finanzplatz/75209-leaguetable-primaermarkt-emissionsgeschaeft-anleihenmarkt-schweizerkapitalmarkt-inlandsegment-auslandsegment-pfandbriefe-hyperscaler",
-"text": "Am Ende des Rekordjahrs am Schweizer Kapitalmarkt ziehen die Banken Bilanz. Sie tun dies auf unterschiedliche Weise, wie ein Blick die Ranglisten der Federführer nach Emissionsvolumen verrät. Es gibt nicht die eine League Table, sondern mehrere Spielarten davon.",
-"img": "https://www.finews.ch/images/news/2026/12/Podest_Sieger_Shutter.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-29T09:27:28+00:00",
-"sum": "Am Ende des Rekordjahrs am Schweizer Kapitalmarkt ziehen die Banken Bilanz. Sie tun dies auf unterschiedliche Weise, wie ein Blick die Ranglisten der Federführer nach Emissionsvolumen verrät. Es gibt nicht die eine League Table, sondern mehrere Spielarten davon."
 },
 {
 "id": "c436653a1b45",
@@ -1500,17 +1469,6 @@
 "sum": "Ein neues Symbol auf Whatsapp sorgt für Stirnrunzeln. Was Muse alles kann und wie gefährlich er ist – ein Überblick."
 },
 {
-"id": "106e648d7c92",
-"title": "Rekordjahr am Anleihenmarkt: Solide Basis für künftiges Emissionsgeschäft",
-"link": "https://www.finews.ch/news/finanzplatz/75206-anleihenmarkt-rueckzahlungen-rueckzahlungskalender-schweizerkapitalmarkt-zkb-patrick-hasenboehler-emissionsgeschaeft-inlandsegment-auslandsegment",
-"text": "Noch nie wurden so viele Frankenobligationen begeben, noch nie waren so viele Anleihen ausstehend. Weil Schuldner fällige Anleihen häufig wieder am Schweizer Kapitalmarkt refinanzieren, dürfte das den Primärmarkt auf Jahre hinaus stützen. Die Zürcher Kantonalbank liefert in ihrem Rückzahlungskalender die Zahlen dazu.",
-"img": "https://www.finews.ch/images/news/2026/12/Schweizer-Fahne-Shutter.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-28T13:23:34+00:00",
-"sum": "Noch nie wurden so viele Frankenobligationen begeben, noch nie waren so viele Anleihen ausstehend. Weil Schuldner fällige Anleihen häufig wieder am Schweizer Kapitalmarkt refinanzieren, dürfte das den Primärmarkt auf Jahre hinaus stützen. Die Zürcher Kantonalbank liefert in ihrem Rückzahlungskalender die Zahlen dazu."
-},
-{
 "id": "9e4c9da29ee3",
 "title": "Beziehungen USA-Schweiz – Trump stichelt gegen die Schweiz – diesmal wegen des Leitzinses",
 "link": "https://www.srf.ch/news/international/beziehungen-usa-schweiz-trump-stichelt-gegen-die-schweiz-diesmal-wegen-des-leitzinses",
@@ -1520,28 +1478,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-28T10:23:49+00:00",
 "sum": "SRF-Wirtschaftsredaktorin Lucia Theiler sagt, warum der US-Präsident mit seiner Kritik daneben liegt."
-},
-{
-"id": "387a831a9fdc",
-"title": "Die besondere Beziehung zwischen SIX und OTC Markets",
-"link": "https://www.finews.ch/news/finanzplatz/75204-six-otcmarkets-europaischeinitiative-wachstumsunternehmen-jonathan-dickson-handelsliquiditaet-whitepaper-handelsplatz",
-"text": "Die US-Börse beteiligt sich an der jüngsten Wachstumsinitiative der SIX Group. Das liegt durchaus im Interesse des Schweizer Finanzplatzes. OTC Markets hilft europäischen Unternehmen dabei, einen breiteren Kreis von US-Investoren anzusprechen – was im Idealfall dazu führt, dass sie sich wieder vermehrt an der Heimbörse und nicht an der Nyse oder der Nasdaq kotieren lassen.",
-"img": "https://www.finews.ch/images/news/2026/12/Johnathan-Dickson-OTC-Markets.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-28T09:30:05+00:00",
-"sum": "Die US-Börse beteiligt sich an der jüngsten Wachstumsinitiative der SIX Group. Das liegt durchaus im Interesse des Schweizer Finanzplatzes. OTC Markets hilft europäischen Unternehmen dabei, einen breiteren Kreis von US-Investoren anzusprechen – was im Idealfall dazu führt, dass sie sich wieder vermehrt an der Heimbörse und nicht an der Nyse oder der Nasdaq kotieren lassen."
-},
-{
-"id": "320481fa5eff",
-"title": "Primärmarkt im Jahr 2026: Die Devise heisst mehr und kürzer",
-"link": "https://www.finews.ch/news/finanzplatz/75200-primaermarkt-dezember-emissionsgeschaeft-schweizerkapitalmarkt-anleihenmarkt-zkb-raiffeisen-jahresrueckblick-auslandsegment-inlandsegment-hyperscaler",
-"text": "Der Schweizer Kapitalmarkt ist in guter Verfassung. Noch nie sind so viele frische Obligationen emittiert worden wie 2026, noch nie waren so viele Anleihen ausstehend. Besonders vital präsentiert sich das Auslandsegment, dank der «Frischzellenzufuhr» durch zwei Hyperscaler.",
-"img": "https://www.finews.ch/images/news/2026/12/SIX-Bond-Event-2026-Sibbern.jpg",
-"source": "finews",
-"topic": "Wirtschaft",
-"date": "2026-12-28T05:27:14+00:00",
-"sum": "Der Schweizer Kapitalmarkt ist in guter Verfassung. Noch nie sind so viele frische Obligationen emittiert worden wie 2026, noch nie waren so viele Anleihen ausstehend. Besonders vital präsentiert sich das Auslandsegment, dank der «Frischzellenzufuhr» durch zwei Hyperscaler."
 },
 {
 "id": "0a1d48ab44c0",
