@@ -1,10 +1,613 @@
 {
-"updated": "2027-01-02T06:33:11+00:00",
+"updated": "2027-01-02T15:23:24+00:00",
 "ai": false,
-"errors": [
-"finews/Wirtschaft: mismatched tag: line 93, column 2"
-],
+"errors": [],
 "items": [
+{
+"id": "ec9f7191b26e",
+"title": "Neue Angriffe gegen den Iran – Angriffe, Blockaden, Waffenruhe – die Chronologie des Iran-Kriegs",
+"link": "https://www.srf.ch/news/international/neue-angriffe-gegen-den-iran-angriffe-blockaden-waffenruhe-die-chronologie-des-iran-kriegs",
+"text": "Am 28. Februar 2026 griffen Israel und die USA den Iran an. Ein Rückblick auf die Ereignisse seit Beginn des Krieges.",
+"img": "https://www.srf.ch/static/cms/images//320ws/d93cf97.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2027-01-02T15:20:04+00:00",
+"sum": "Am 28. Februar 2026 griffen Israel und die USA den Iran an. Ein Rückblick auf die Ereignisse seit Beginn des Krieges."
+},
+{
+"id": "1dff73d2eb0a",
+"title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+"link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
+"text": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise.",
+"img": "https://images.tagesschau.de/image/a9d33043-ab17-4b78-a9e6-1dfec4800940/AAABotYFJ7U/AAABnSSvrFg/16x9-big/friedrich-merz-574.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T15:12:04+00:00",
+"sum": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise."
+},
+{
+"id": "11ecd7667be5",
+"title": "Sorge vor hohen Energiepreisen - Reiche will sich auf EU-Ebene absprechen",
+"link": "https://www.tagesschau.de/wirtschaft/verbraucher/iran-usa-israel-energiepreise-sorge-100.html",
+"text": "Nach den Angriffen auf Iran gibt es Warnungen vor einem erneuten Energiepreisschock und weiter steigenden Kraftstoffpreisen. Ministerin Reiche will sich schnell mit den EU-Partnern beraten.",
+"img": "https://images.tagesschau.de/image/7f537002-403e-4756-965d-eed4fb1ba8cd/AAABotbK4z4/AAABnSSvrFg/16x9-big/katherina-reiche-180.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T15:09:03+00:00",
+"sum": "Nach den Angriffen auf Iran gibt es Warnungen vor einem erneuten Energiepreisschock und weiter steigenden Kraftstoffpreisen. Ministerin Reiche will sich schnell mit den EU-Partnern beraten."
+},
+{
+"id": "6697e77be52c",
+"title": "Tour de Ski: 2. Etappe – Svahn schlägt zurück – Kläbo doppelt nach",
+"link": "https://www.srf.ch/sport/mehr-sport/langlauf/tour-de-ski-2-etappe-svahn-schlaegt-zurueck-klaebo-doppelt-nach",
+"text": "Die Schwedin Linn Svahn und der Norweger Johannes Hösflot Kläbo setzen sich im Massenstart über 20 km durch.",
+"img": "https://www.srf.ch/static/cms/images//320ws/8be177.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2027-01-02T15:01:25+00:00",
+"sum": "Die Schwedin Linn Svahn und der Norweger Johannes Hösflot Kläbo setzen sich im Massenstart über 20 km durch."
+},
+{
+"id": "8ff587059104",
+"title": "Operation Covenant of Truth: USA und Israel greifen Iran erneut an",
+"link": "https://www.golem.de/news/operation-covenant-of-truth-usa-und-israel-greifen-iran-erneut-an-2701-216875.html",
+"text": "Trump kündigt Angriffe auf Iran an. Vieles zu Zielen, Schäden und möglichen Toten in der Führung ist bislang unbestätigt. ( Militär , Politik )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216875&page=1&ts=1798901522",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T14:52:02+00:00",
+"sum": "Trump kündigt Angriffe auf Iran an. Vieles zu Zielen, Schäden und möglichen Toten in der Führung ist bislang unbestätigt. ( Militär , Politik )"
+},
+{
+"id": "cc8aa03cff91",
+"title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+"link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+"text": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik.",
+"img": "https://images.tagesschau.de/image/bce74c20-170a-4d4e-8669-f46ac1f7b070/AAABotYvKDI/AAABnSSvrFg/16x9-big/israel-1454.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T14:50:50+00:00",
+"sum": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik."
+},
+{
+"id": "b2233fadb34a",
+"title": "Mesa 1: Metall-3D-Drucker druckt Kupfer und Stahl ohne Laser",
+"link": "https://www.golem.de/news/mesa-1-metall-3d-drucker-druckt-kupfer-und-stahl-ohne-laser-2701-216864.html",
+"text": "Der Mesa 1 druckt Metall ohne Laser, sondern erzeugt auch noch die Einmal-Gussform selbst. ( 3D-Drucker , Kickstarter )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216864&page=1&ts=1798900261",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T14:31:01+00:00",
+"sum": "Der Mesa 1 druckt Metall ohne Laser, sondern erzeugt auch noch die Einmal-Gussform selbst. ( 3D-Drucker , Kickstarter )"
+},
+{
+"id": "f720adee1744",
+"title": "Angriffe auf Iran – Expertin: «Man hat das Gefühl, es fängt immer wieder von vorn an»",
+"link": "https://www.srf.ch/news/international/nahost/angriffe-auf-iran-expertin-man-hat-das-gefuehl-es-faengt-immer-wieder-von-vorn-an",
+"text": "Die USA und Israel greifen abermals im Iran an. Nahost-Expertin Gudrun Harrer zu den Dimensionen und Erfolgsaussichten.",
+"img": "https://www.srf.ch/static/cms/images//320ws/5e7929.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2027-01-02T14:10:47+00:00",
+"sum": "Die USA und Israel greifen abermals im Iran an. Nahost-Expertin Gudrun Harrer zu den Dimensionen und Erfolgsaussichten."
+},
+{
+"id": "d50de5ca614b",
+"title": "CCC warnt: Digitale Brieftasche d-you ist da",
+"link": "https://www.golem.de/news/ccc-warnt-digitale-brieftasche-d-you-ist-da-2701-216874.html",
+"text": "Digitale Ausweise und Nachweise lassen sich ab sofort der d-you-App auf dem Smartphone speichern und vorzeigen, doch es gibt Kritik. ( CCC , Datenschutz )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216874&page=1&ts=1798898461",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T14:01:01+00:00",
+"sum": "Digitale Ausweise und Nachweise lassen sich ab sofort der d-you-App auf dem Smartphone speichern und vorzeigen, doch es gibt Kritik. ( CCC , Datenschutz )"
+},
+{
+"id": "42b5b7b11279",
+"title": "heise+ | Fünf Open-Source-Passwortmanager im Vergleich",
+"link": "https://www.heise.de/ratgeber/Fuenf-Open-Source-Passwortmanager-im-Vergleich-11172914.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+"text": "Das Angebot an Passwortmanagern schrumpft deutlich, wenn man Quelloffenheit voraussetzt. Wir vergleichen fünf Stück, die kaum unterschiedlicher sein könnten.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2027-01-02T14:00:00+00:00",
+"sum": "Das Angebot an Passwortmanagern schrumpft deutlich, wenn man Quelloffenheit voraussetzt. Wir vergleichen fünf Stück, die kaum unterschiedlicher sein könnten."
+},
+{
+"id": "01d8ffc52443",
+"title": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
+"link": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
+"text": "Das US-Militär hat bei den Angriffen gegen Iran auch den grössten konventionellen Sprengkörper in seinem Arsenal eingesetzt: die Bombe vom Typ \"GBU-43\", die auch \"Mutter aller Bomben\" genannt wird. Wie funktioniert sie?",
+"img": "https://images.tagesschau.de/image/c851d3f6-a700-472a-83f5-c5a14ac548e9/AAABotUSoLU/AAABnSSvrFg/16x9-big/angriff-iran-104.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T13:56:17+00:00",
+"sum": "Das US-Militär hat bei den Angriffen gegen Iran auch den grössten konventionellen Sprengkörper in seinem Arsenal eingesetzt: die Bombe vom Typ \"GBU-43\", die auch \"Mutter aller Bomben\" genannt wird. Wie funktioniert sie?"
+},
+{
+"id": "0d1469d73dc2",
+"title": "Die etwas anderen News – Ein Neujahrsmärchen für die gebeutelte Schweiz",
+"link": "https://www.srf.ch/news/schweiz/satire-und-comedy/die-etwas-anderen-news-ein-neujahrsmaerchen-fuer-die-gebeutelte-schweiz",
+"text": "2027 wird alles besser: Die Prämien sinken, die Mieten purzeln und die AHV ist gerettet. Oder?",
+"img": "https://www.srf.ch/static/cms/images//320ws/824306.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2027-01-02T13:55:07+00:00",
+"sum": "2027 wird alles besser: Die Prämien sinken, die Mieten purzeln und die AHV ist gerettet. Oder?"
+},
+{
+"id": "ddd8e87da18f",
+"title": "4 Sportarten im Hauptfokus – Das SRF-Liveprogramm über die Festtage",
+"link": "https://www.srf.ch/sport/mehr-sport/allgemein/4-sportarten-im-hauptfokus-das-srf-liveprogramm-ueber-die-festtage-1",
+"text": "Ski Alpin, Ski Nordisch & Biathlon: Auch im neuen Jahr ist von Beginn weg viel los.",
+"img": "https://www.srf.ch/static/cms/images//320ws/f7f301.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2027-01-02T13:53:54+00:00",
+"sum": "Ski Alpin, Ski Nordisch & Biathlon: Auch im neuen Jahr ist von Beginn weg viel los."
+},
+{
+"id": "d88a38e1eb4f",
+"title": "VDA: Fast jedes zweite neue deutsche Auto fährt 2027 elektrisch",
+"link": "https://www.heise.de/news/VDA-Fast-jedes-zweite-neue-deutsche-Auto-faehrt-2027-elektrisch-11574356.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Knapp jeder zweite Pkw aus deutscher Produktion könnte 2027 laut VDA ein E-Auto sein. Gleichzeitig sinkt die Inlandsproduktion.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2027-01-02T13:40:00+00:00",
+"sum": "Knapp jeder zweite Pkw aus deutscher Produktion könnte 2027 laut VDA ein E-Auto sein. Gleichzeitig sinkt die Inlandsproduktion."
+},
+{
+"id": "7dbad8015c55",
+"title": "Fussball aus den Topligen – 1. Saisontor für Sow – Genua verliert trotzdem",
+"link": "https://www.srf.ch/sport/fussball/internationale-ligen/fussball-aus-den-topligen-1-saisontor-fuer-sow-genua-verliert-trotzdem",
+"text": "Hier finden Sie die wichtigsten Meldungen aus Europas Topligen.",
+"img": "https://www.srf.ch/static/cms/images//320ws/713277.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2027-01-02T13:38:50+00:00",
+"sum": "Hier finden Sie die wichtigsten Meldungen aus Europas Topligen."
+},
+{
+"id": "fdd3b153f8eb",
+"title": "heise-Angebot: c’t-Webinar: Wärmepumpentechnik für Einsteiger",
+"link": "https://www.heise.de/news/c-t-Webinar-Waermepumpentechnik-fuer-Einsteiger-11560067.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Mehrere Angebote, verschiedene Effizienzangaben: Das Webinar vermittelt herstellerunabhängig benötigtes Wissen, um Wärmepumpen-Angebote fundiert zu prüfen.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2027-01-02T13:30:00+00:00",
+"sum": "Mehrere Angebote, verschiedene Effizienzangaben: Das Webinar vermittelt herstellerunabhängig benötigtes Wissen, um Wärmepumpen-Angebote fundiert zu prüfen."
+},
+{
+"id": "0df6ccf2a5c6",
+"title": "Ziele erreichen: Die Illusion der Willenskraft",
+"link": "https://www.spektrum.de/news/warum-sie-ihre-ziele-auch-ohne-starke-willenskraft-erreichen/2296546",
+"text": "Oft geben wir mangelnder Selbstkontrolle die Schuld an gescheiterten Vorsätzen – doch so einfach ist es nicht. Wie man mit mehr Leichtigkeit an seinen Zielen dranbleibt.",
+"img": "https://static.spektrum.de/fm/912/thumbnails/AdobeStock_1322458011.jpeg.8319980.jpeg?f=1280x720",
+"source": "Spektrum",
+"topic": "Wissenschaft",
+"date": "2027-01-02T13:30:00+00:00",
+"sum": "Oft geben wir mangelnder Selbstkontrolle die Schuld an gescheiterten Vorsätzen – doch so einfach ist es nicht. Wie man mit mehr Leichtigkeit an seinen Zielen dranbleibt."
+},
+{
+"id": "1bce006ce933",
+"title": "App \"d-you\" startet - Ab heute dient das Handy auch als digitaler Ausweis",
+"link": "https://www.tagesschau.de/inland/gesellschaft/digitaler-ausweis-d-you-100.html",
+"text": "Das Smartphone ist für die meisten Menschen immer dabei. Es soll nun auch als Ausweis dienen. Ab heute lässt sich die dafür nötige App \"d-you\" downloaden. Bis zum Ende der Plastikkarte dauert es aber noch.",
+"img": "https://images.tagesschau.de/image/484e2da4-e04e-4251-ac86-014407addc51/AAABotZ01ig/AAABnSSvrFg/16x9-big/smartphone-d-you-app-102.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T13:28:35+00:00",
+"sum": "Das Smartphone ist für die meisten Menschen immer dabei. Es soll nun auch als Ausweis dienen. Ab heute lässt sich die dafür nötige App \"d-you\" downloaden. Bis zum Ende der Plastikkarte dauert es aber noch."
+},
+{
+"id": "f2da84d206f8",
+"title": "Optimus Gen 3: Fake-Verdacht gegen Fussball spielende Tesla-Roboter",
+"link": "https://www.golem.de/news/optimus-gen-3-fake-verdacht-gegen-fussball-spielende-tesla-roboter-2701-216873.html",
+"text": "Tesla zeigt Optimus Gen 3 beim Fussball und verspricht volle Autonomie. Im Netz halten viele die Bewegungen der Roboter für zu menschlich. ( Tesla Optimus , Roboter )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216873&page=1&ts=1798896241",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T13:24:01+00:00",
+"sum": "Tesla zeigt Optimus Gen 3 beim Fussball und verspricht volle Autonomie. Im Netz halten viele die Bewegungen der Roboter für zu menschlich. ( Tesla Optimus , Roboter )"
+},
+{
+"id": "903c043aff3c",
+"title": "Linux 7.4: Neues für KI, GPUs und eBPF",
+"link": "https://www.heise.de/hintergrund/Linux-7-4-Neues-fuer-KI-GPUs-und-eBPF-11574364.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Linux-Kernel 7.4 kommt mit HDMI 2.1 auf AMD-Grafikkarten, stellt sich für KI auf und schraubt an Scheduler und eBPF.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2027-01-02T13:10:00+00:00",
+"sum": "Linux-Kernel 7.4 kommt mit HDMI 2.1 auf AMD-Grafikkarten, stellt sich für KI auf und schraubt an Scheduler und eBPF."
+},
+{
+"id": "54aff0dce2df",
+"title": "Internationale Fussball-News – Benitez übernimmt bei Ipswich Town",
+"link": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-benitez-uebernimmt-bei-ipswich-town",
+"text": "Hier finden Sie die wichtigsten Neuigkeiten aus dem internationalen Fussball.",
+"img": "https://www.srf.ch/static/cms/images//320ws/42eb01.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2027-01-02T13:08:14+00:00",
+"sum": "Hier finden Sie die wichtigsten Neuigkeiten aus dem internationalen Fussball."
+},
+{
+"id": "25477e5cdee1",
+"title": "Riesenslalom in Kranjska Gora – Orecchioni fährt in wildem Rennen überraschend zum Sieg",
+"link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-kranjska-gora-orecchioni-faehrt-in-wildem-rennen-ueberraschend-zum-sieg",
+"text": "Die Franzosen feiern in Kranjska Gora einen Doppelsieg. Loïc Meillard kann seine Halbzeitführung nicht nutzen.",
+"img": "https://www.srf.ch/static/cms/images//320ws/89dbcb.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2027-01-02T13:02:16+00:00",
+"sum": "Die Franzosen feiern in Kranjska Gora einen Doppelsieg. Loïc Meillard kann seine Halbzeitführung nicht nutzen."
+},
+{
+"id": "a8a1165809a7",
+"title": "Sicherheitsbeschränkungen für KI-Modelle: Google begrenzt Kryptoanalyse mit Gemini",
+"link": "https://www.golem.de/news/sicherheitsbeschraenkungen-fuer-ki-modelle-google-begrenzt-kryptoanalyse-mit-gemini-2701-216872.html",
+"text": "Neue Gemini-Filter sollen Angriffe auf Kryptografieverfahren stoppen, könnten aber auch legitime Forschung sperren. ( KI , Google )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216872&page=1&ts=1798894202",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T12:50:02+00:00",
+"sum": "Neue Gemini-Filter sollen Angriffe auf Kryptografieverfahren stoppen, könnten aber auch legitime Forschung sperren. ( KI , Google )"
+},
+{
+"id": "950bfa0f039d",
+"title": "Luftangriffe auf den Iran – USA und Israel greifen Iran an – das ist bekannt",
+"link": "https://www.srf.ch/news/international/luftangriffe-auf-den-iran-usa-und-israel-greifen-iran-an-das-ist-bekannt",
+"text": "Die USA und Israel haben in der Nacht auf Samstag Ziele im Iran angegriffen. Der Iran reagiert mit Vergeltungsangriffen.",
+"img": "https://www.srf.ch/static/cms/images//320ws/3f67eb.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2027-01-02T12:29:53+00:00",
+"sum": "Die USA und Israel haben in der Nacht auf Samstag Ziele im Iran angegriffen. Der Iran reagiert mit Vergeltungsangriffen."
+},
+{
+"id": "57f7a0df1a47",
+"title": "Klausur in Kloster Seeon: CSU will härtere Strafen und ein Kopftuchverbot",
+"link": "https://www.tagesschau.de/inland/innenpolitik/csu-klausur-strafen-kopftuchverbot-100.html",
+"text": "Die CSU im Bundestag startet mit der Forderung nach härteren Strafen bei Landfriedensbruch, Spionage und Sabotage ins politische Jahr. Zudem setzt sie auf ein Kopftuchverbot an Schulen für Mädchen unter 14.",
+"img": "https://images.tagesschau.de/image/c545acbf-c0a9-4046-a3dd-a183dbf2c3ba/AAABotZCBcU/AAABnSSvrFg/16x9-big/csu-logo-111.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T12:29:00+00:00",
+"sum": "Die CSU im Bundestag startet mit der Forderung nach härteren Strafen bei Landfriedensbruch, Spionage und Sabotage ins politische Jahr. Zudem setzt sie auf ein Kopftuchverbot an Schulen für Mädchen unter 14."
+},
+{
+"id": "f068fade5871",
+"title": "Bilanz der Rettungsflugwacht – Rega verzeichnet über 500 Einsätze über die Festtage",
+"link": "https://www.srf.ch/news/schweiz/bilanz-der-rettungsflugwacht-rega-verzeichnet-ueber-500-einsaetze-ueber-die-festtage",
+"text": "Vor allem Wintersportunfälle sowie schwere Erkrankungen forderten die Rettungscrews in der gesamten Schweiz.",
+"img": "https://www.srf.ch/static/cms/images//320ws/e7f6b6.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2027-01-02T12:28:37+00:00",
+"sum": "Vor allem Wintersportunfälle sowie schwere Erkrankungen forderten die Rettungscrews in der gesamten Schweiz."
+},
+{
+"id": "cb74082d07f6",
+"title": "US-Chipgesetz gegen China tritt in Kraft",
+"link": "https://www.heise.de/news/US-Chipgesetz-gegen-China-tritt-in-Kraft-11574390.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Die neuen Exportregeln der USA für KI-Chips können nach Worten von US-Präsident Trump das Verhältnis zu Peking zerrütten. Dennoch gelten sie jetzt.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2027-01-02T12:27:00+00:00",
+"sum": "Die neuen Exportregeln der USA für KI-Chips können nach Worten von US-Präsident Trump das Verhältnis zu Peking zerrütten. Dennoch gelten sie jetzt."
+},
+{
+"id": "3fbc4df3045a",
+"title": "Bericht: Internet im Iran stark gedrosselt",
+"link": "https://www.heise.de/news/Bericht-Internet-im-Iran-stark-gedrosselt-11574334.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Nach dem Wiederaufflammen des Krieges meldet Netblocks einen fast vollständigen Internetausfall im Iran. Was die Einschränkungen für die Bevölkerung bedeuten.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2027-01-02T12:25:00+00:00",
+"sum": "Nach dem Wiederaufflammen des Krieges meldet Netblocks einen fast vollständigen Internetausfall im Iran. Was die Einschränkungen für die Bevölkerung bedeuten."
+},
+{
+"id": "95fe69c02050",
+"title": "France Titres: Paris kappt Onlinedienste nach Cyberangriff",
+"link": "https://www.golem.de/news/france-titres-paris-kappt-onlinedienste-nach-cyberangriff-2701-216868.html",
+"text": "Nach einem Cyberangriff sind Frankreichs Ausweisportale offline. Inzwischen prüfen die Behörden auch einen möglichen Datenabfluss. ( Datenleck , Security )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216868&page=1&ts=1798892161",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T12:16:01+00:00",
+"sum": "Nach einem Cyberangriff sind Frankreichs Ausweisportale offline. Inzwischen prüfen die Behörden auch einen möglichen Datenabfluss. ( Datenleck , Security )"
+},
+{
+"id": "014d3ad0efee",
+"title": "Biathlon-Staffel in Pokljuka – Schweizerinnen verpassen Podest knapp – Tschechen überraschen",
+"link": "https://www.srf.ch/sport/mehr-sport/biathlon/biathlon-staffel-in-pokljuka-schweizerinnen-verpassen-podest-knapp-tschechen-ueberraschen",
+"text": "Die Schweizer Biathlon-Staffel muss sich mit Rang 4 begnügen. Die Siege gehen nach Frankreich und Tschechien.",
+"img": "https://www.srf.ch/static/cms/images//320ws/6da4ba.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2027-01-02T12:09:33+00:00",
+"sum": "Die Schweizer Biathlon-Staffel muss sich mit Rang 4 begnügen. Die Siege gehen nach Frankreich und Tschechien."
+},
+{
+"id": "7ab742e894e1",
+"title": "heise+ | Digitale Brieftasche: Was Sie mit d-you machen können",
+"link": "https://www.heise.de/ratgeber/Digitale-Brieftasche-Was-Sie-mit-d-you-machen-koennen-11565670.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+"text": "Paket abholen, Anträge bei Behörden, Altersnachweis: Wir erklären, welche Anwendungsfälle jetzt oder bald starten – und warum wichtige Use-Cases auf Eis liegen.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2027-01-02T12:03:00+00:00",
+"sum": "Paket abholen, Anträge bei Behörden, Altersnachweis: Wir erklären, welche Anwendungsfälle jetzt oder bald starten – und warum wichtige Use-Cases auf Eis liegen."
+},
+{
+"id": "d54a3612344c",
+"title": "Crowdfunding für optisches Laufwerk: Brenner für 100-GB- und M-Discs auf Kickstarter",
+"link": "https://www.golem.de/news/crowdfunding-fuer-optisches-laufwerk-brenner-fuer-100-gb-und-m-discs-auf-kickstarter-2701-216871.html",
+"text": "Die Entwickler bezeichnen den Blu-ray-Brenner als 9-in-1-Gerät, das SD-Karten lesen und Smartphones laden kann. ( Blu-ray-Brenner , Kickstarter )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216871&page=1&ts=1798890662",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T11:51:02+00:00",
+"sum": "Die Entwickler bezeichnen den Blu-ray-Brenner als 9-in-1-Gerät, das SD-Karten lesen und Smartphones laden kann. ( Blu-ray-Brenner , Kickstarter )"
+},
+{
+"id": "d76e86af4462",
+"title": "Game Jam: Asmongold lobt 100.000 US-Dollar für bessere Spiele als Concord aus",
+"link": "https://www.golem.de/news/game-jam-asmongold-lobt-100-000-us-dollar-fuer-bessere-spiele-als-concord-aus-2701-216870.html",
+"text": "In nur 28 Tagen sollen mit KI konkurrenzfähige Spiele entstehen. Auch der frühere Chef von Sony Online Entertainment macht mit. ( Spiele-Entwicklung , Sony )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216870&page=1&ts=1798889101",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T11:25:01+00:00",
+"sum": "In nur 28 Tagen sollen mit KI konkurrenzfähige Spiele entstehen. Auch der frühere Chef von Sony Online Entertainment macht mit. ( Spiele-Entwicklung , Sony )"
+},
+{
+"id": "b2947a3bd1b8",
+"title": "Anthropic: Claude gibt Infos jahrelang an Sift weiter",
+"link": "https://www.golem.de/news/anthropic-claude-gibt-infos-jahrelang-an-sift-weiter-2701-216865.html",
+"text": "2,5 Jahre lang sind Chat-Titel aus Claude-Chats an den Betrugspräventionsanbieter Sift geflossen. Anthropic bestätigt die Übermittlung und lässt nachprüfen. ( Anthropic , KI )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216865&page=1&ts=1798887541",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T10:59:01+00:00",
+"sum": "2,5 Jahre lang sind Chat-Titel aus Claude-Chats an den Betrugspräventionsanbieter Sift geflossen. Anthropic bestätigt die Übermittlung und lässt nachprüfen. ( Anthropic , KI )"
+},
+{
+"id": "1881940c1260",
+"title": "Nahost-Expertin Scheller zu Angriffen auf Iran: \"Keine klaren Ziele formuliert\"",
+"link": "https://www.tagesschau.de/ausland/asien/angriffe-iran-interview-scheller-100.html",
+"text": "Was politisch und strategisch mit den neuen Angriffen auf Iran erreicht werden soll, sei völlig unklar, sagt Nahost-Expertin Scheller. Zumal US-Präsident Trump und Israels Premier Eisenkot aus unterschiedlichen Motiven handelten.",
+"img": "https://images.tagesschau.de/image/d4291f8f-3bb7-4a12-affe-273c364e0fed/AAABotX-r8U/AAABnSSvrFg/16x9-big/iran-angriffe-106.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T10:57:38+00:00",
+"sum": "Was politisch und strategisch mit den neuen Angriffen auf Iran erreicht werden soll, sei völlig unklar, sagt Nahost-Expertin Scheller. Zumal US-Präsident Trump und Israels Premier Eisenkot aus unterschiedlichen Motiven handelten."
+},
+{
+"id": "fbb8da4d5d80",
+"title": "Böenspitzen von über 160 km/h – Sturm «Eric» verursacht Stromausfälle und hunderte Einsätze",
+"link": "https://www.srf.ch/news/schweiz/boeenspitzen-von-ueber-160-km-h-sturm-eric-verursacht-stromausfaelle-und-hunderte-einsaetze",
+"text": "Der Wintersturm «Eric» hat am Neujahrstag und in der Nacht auf Samstag in zahlreichen Kantonen gewütet. Die Übersicht.",
+"img": "https://www.srf.ch/static/cms/images//320ws/7815be4.webp",
+"source": "SRF",
+"topic": "Schweiz",
+"date": "2027-01-02T10:49:17+00:00",
+"sum": "Der Wintersturm «Eric» hat am Neujahrstag und in der Nacht auf Samstag in zahlreichen Kantonen gewütet. Die Übersicht."
+},
+{
+"id": "04c871850e6f",
+"title": "Server mit AMD Epyc 9006 Venice: Asus-Server verteilt 192 PCIe-Leitungen über Kupferkabel",
+"link": "https://www.golem.de/news/server-mit-amd-epyc-9006-venice-asus-server-verteilt-192-pcie-leitungen-ueber-kupferkabel-2701-216869.html",
+"text": "Statt klassischer PCIe-Steckplätze verwendet das Asus-K16-SP8-DD32-Mainboard MCIO- und MXIO-Anschlüsse. ( Mainboard , Prozessor )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216869&page=1&ts=1798885502",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T10:25:02+00:00",
+"sum": "Statt klassischer PCIe-Steckplätze verwendet das Asus-K16-SP8-DD32-Mainboard MCIO- und MXIO-Anschlüsse. ( Mainboard , Prozessor )"
+},
+{
+"id": "8fa7f0db2218",
+"title": "D-You-Wallet der Bundesregierung offiziell gestartet",
+"link": "https://www.heise.de/news/D-You-Wallet-der-Bundesregierung-offiziell-gestartet-11574342.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "Die umstrittene offizielle digitale Brieftasche der Bundesregierung ist seit dem Morgen in den iOS- und Android-App Stores verfügbar.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2027-01-02T10:22:00+00:00",
+"sum": "Die umstrittene offizielle digitale Brieftasche der Bundesregierung ist seit dem Morgen in den iOS- und Android-App Stores verfügbar."
+},
+{
+"id": "e06ad6c48c14",
+"title": "Unwetter im Süden - Schwerer Sturm und Schnee zu Jahresbeginn",
+"link": "https://www.tagesschau.de/wetter/deutschland/unwetter-schnee-sueddeutschland-100.html",
+"text": "Umgestürzte Bäume, blockierte Strassen, gestörter Bahnverkehr - im Süden Deutschlands stürmte es. Feuerwehr und Polizei rückten zu Hunderten Einsätzen aus.",
+"img": "https://images.tagesschau.de/image/5b810b3f-8ec2-4104-a8c2-69f4cb4918f4/AAABotXZrQY/AAABnSSvrFg/16x9-big/baum-unwetter-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T10:02:22+00:00",
+"sum": "Umgestürzte Bäume, blockierte Strassen, gestörter Bahnverkehr - im Süden Deutschlands stürmte es. Feuerwehr und Polizei rückten zu Hunderten Einsätzen aus."
+},
+{
+"id": "b4d3aa84c2d2",
+"title": "Kernel-Patch für AMD Zen 1 bis Zen 4: Linux beschleunigt Speicherfreigabe auf AMD-CPUs",
+"link": "https://www.golem.de/news/kernel-patch-fuer-amd-zen-1-bis-zen-4-linux-beschleunigt-speicherfreigabe-auf-amd-cpus-2701-216867.html",
+"text": "Nur 67 gelöschte Codezeilen bringen in einem Einzeltest bis zu acht Prozent mehr Leistung, doch nicht alle Ryzen-Nutzer profitieren. ( Linux , Prozessor )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216867&page=1&ts=1798883042",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T09:44:02+00:00",
+"sum": "Nur 67 gelöschte Codezeilen bringen in einem Einzeltest bis zu acht Prozent mehr Leistung, doch nicht alle Ryzen-Nutzer profitieren. ( Linux , Prozessor )"
+},
+{
+"id": "08e9bf2b9c9f",
+"title": "News aus der Super League – Ullmann verlässt GC – Mutationen auch bei St. Gallen und Vaduz",
+"link": "https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-ullmann-verlaesst-gc-mutationen-auch-bei-st-gallen-und-vaduz",
+"text": "Hier finden Sie die wichtigsten Neuigkeiten aus dem Schweizer Fussball.",
+"img": "https://www.srf.ch/static/cms/images//320ws/ea18f7.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2027-01-02T09:23:41+00:00",
+"sum": "Hier finden Sie die wichtigsten Neuigkeiten aus dem Schweizer Fussball."
+},
+{
+"id": "c5eafab374f8",
+"title": "Google Gemini: Diebstahl von KI-Code lässt das FBI einschreiten",
+"link": "https://www.golem.de/news/google-gemini-diebstahl-von-ki-code-laesst-das-fbi-einschreiten-2701-216866.html",
+"text": "Google meldet einen schweren Cyberangriff, bei dem Code aus zwei Gemini-Modellen kopiert wurde. Nun ermittelt das FBI. ( Gemini , Google )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216866&page=1&ts=1798881362",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T09:16:02+00:00",
+"sum": "Google meldet einen schweren Cyberangriff, bei dem Code aus zwei Gemini-Modellen kopiert wurde. Nun ermittelt das FBI. ( Gemini , Google )"
+},
+{
+"id": "48fbb045cc96",
+"title": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+"link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
+"text": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6. Januar der Spritpreisdeckel. Aber Koalitionspolitiker warnen schon, Autofahrer sollten sich aber nicht zu viele Hoffnungen machen.",
+"img": "https://images.tagesschau.de/image/32237548-06b3-484b-b959-d8a5096995b9/AAABotWlRDU/AAABnSSvrFg/16x9-big/tankstelle-464.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T09:05:07+00:00",
+"sum": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6. Januar der Spritpreisdeckel. Aber Koalitionspolitiker warnen schon, Autofahrer sollten sich aber nicht zu viele Hoffnungen machen."
+},
+{
+"id": "354073d78863",
+"title": "Darts-WM in London – Engländer im «Ally Pally» unter sich",
+"link": "https://www.srf.ch/sport/mehr-sport/darts-wm-in-london-englaender-im-ally-pally-unter-sich",
+"text": "Vier Engländer machen den Titel an der Darts-WM unter sich aus. Eine Übersicht der Halbfinalisten.",
+"img": "https://www.srf.ch/static/cms/images//320ws/cef1cd1.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2027-01-02T09:02:28+00:00",
+"sum": "Vier Engländer machen den Titel an der Darts-WM unter sich aus. Eine Übersicht der Halbfinalisten."
+},
+{
+"id": "8e1d6d11e223",
+"title": "(g+) DIY-Projekt mit dem ESP32: Eine Messstation für Luftqualität, Licht und Lärm selbst bauen",
+"link": "https://www.golem.de/news/diy-projekt-mit-dem-esp32-eine-messstation-fuer-luftqualitaet-licht-und-laerm-selbst-bauen-2701-216844.html",
+"text": "Fünf Sensoren für fünf bis 15 Euro und ein ESP32: Damit messen wir sieben Umweltgrössen und zeigen, worauf es bei der Erfassung der Daten ankommt. Eine Anleitung von Michael Bröde ( DIY - Do it yourself , Server )",
+"img": "https://cpx.golem.de/cpx.php?class=17&aid=216844&page=1&ts=1798880401",
+"source": "Golem",
+"topic": "Tech",
+"date": "2027-01-02T09:00:01+00:00",
+"sum": "Fünf Sensoren für fünf bis 15 Euro und ein ESP32: Damit messen wir sieben Umweltgrössen und zeigen, worauf es bei der Erfassung der Daten ankommt. Eine Anleitung von Michael Bröde ( DIY - Do it yourself , Server )"
+},
+{
+"id": "b753323ea97c",
+"title": "heise-Angebot: iX-Workshop: IT-Umgebungen mit Microsoft Defender XDR vor Angriffen schützen",
+"link": "https://www.heise.de/news/iX-Workshop-IT-Umgebungen-mit-Microsoft-Defender-XDR-vor-Angriffen-schuetzen-11550541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+"text": "XDR ist ein unverzichtbarer Bestandteil moderner Sicherheitsstrategien ‒ Prävention, Erkennung und Abwehr von Cyberangriffen mit Microsoft Defender XDR.",
+"img": "",
+"source": "heise",
+"topic": "Tech",
+"date": "2027-01-02T09:00:00+00:00",
+"sum": "XDR ist ein unverzichtbarer Bestandteil moderner Sicherheitsstrategien ‒ Prävention, Erkennung und Abwehr von Cyberangriffen mit Microsoft Defender XDR."
+},
+{
+"id": "77b2b652a74e",
+"title": "Neue Führung im US-Kongress - Hakeem Jeffries schreibt Geschichte",
+"link": "https://www.tagesschau.de/ausland/amerika/usa-kongress-jeffries-100.html",
+"text": "Der neue US-Kongress tritt morgen zusammen - und schreibt gleich Geschichte. Das Repräsentantenhaus wählt Hakeem Jeffries zum Sprecher. Er ist dann einer der mächtigsten US-Politiker - und der erste Schwarze in diesem Amt. Von Carsten Kühntopp.",
+"img": "https://images.tagesschau.de/image/63806f78-26b5-4db3-afed-44686d967b93/AAABotWBo5w/AAABnSSvrFg/16x9-big/hakeem-jeffries-112.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T08:26:12+00:00",
+"sum": "Der neue US-Kongress tritt morgen zusammen - und schreibt gleich Geschichte. Das Repräsentantenhaus wählt Hakeem Jeffries zum Sprecher. Er ist dann einer der mächtigsten US-Politiker - und der erste Schwarze in diesem Amt. Von Carsten Kühntopp."
+},
+{
+"id": "f6347dde6087",
+"title": "Sports Awards 2026 – 6 Auszeichnungen werden vergeben – das sind die Nominierten",
+"link": "https://www.srf.ch/sport/mehr-sport/sports-awards/sports-awards-2026-6-auszeichnungen-werden-vergeben-das-sind-die-nominierten",
+"text": "Am Sonntag werden die herausragenden Sportpersönlichkeiten 2026 in sechs Kategorien der «Sports Awards» geehrt.",
+"img": "https://www.srf.ch/static/cms/images//320ws/1cdfc2.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2027-01-02T08:18:36+00:00",
+"sum": "Am Sonntag werden die herausragenden Sportpersönlichkeiten 2026 in sechs Kategorien der «Sports Awards» geehrt."
+},
+{
+"id": "9ac8f9e616f1",
+"title": "Vorsicht, Denkfalle! : Sind psychische Probleme ansteckend?",
+"link": "https://www.spektrum.de/kolumne/psychische-gesundheit-die-risiken-von-selbstdiagnosen/2352676",
+"text": "Seelische Nöte offen anzusprechen, ist wichtig. Doch der Trend zur Selbstdiagnose hat auch unerwünschte Nebenwirkungen, erklärt unser Psychologiekolumnist.",
+"img": "https://static.spektrum.de/fm/912/thumbnails/GettyImages-2244033967.jpg.8433376.jpg?f=1280x720",
+"source": "Spektrum",
+"topic": "Wissenschaft",
+"date": "2027-01-02T08:00:00+00:00",
+"sum": "Seelische Nöte offen anzusprechen, ist wichtig. Doch der Trend zur Selbstdiagnose hat auch unerwünschte Nebenwirkungen, erklärt unser Psychologiekolumnist."
+},
+{
+"id": "ea860a81a96a",
+"title": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+"link": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+"text": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Automatisierungs- und Robotersteuer. Von Laura Bisch.",
+"img": "https://images.tagesschau.de/image/d0478ce9-3682-42e4-8d29-1e8ad04f6970/AAABm8DHM8M/AAABnSSvrFg/16x9-big/fertigungsstrasse-vw-101.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T07:59:46+00:00",
+"sum": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Automatisierungs- und Robotersteuer. Von Laura Bisch."
+},
+{
+"id": "1b36e00abc60",
+"title": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+"link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
+"text": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht. Die Rente reicht oft nicht für die Grundbedürfnisse. Von Gabriele Dunkel und Yasemin Öymen.",
+"img": "https://images.tagesschau.de/image/99b53b4b-cbfd-451d-bdf2-2528f521e6a6/AAABotU3hfY/AAABnSSvrFg/16x9-big/markt-istanbul-106.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T07:02:27+00:00",
+"sum": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht. Die Rente reicht oft nicht für die Grundbedürfnisse. Von Gabriele Dunkel und Yasemin Öymen."
+},
+{
+"id": "9937a1da17bf",
+"title": "Livestream: Aktuelle Informationen und Hintergründe zu den Angriffen",
+"link": "https://www.tagesschau.de/tagesschau-live-phoenix-livestream-100.html",
+"text": "Die USA und Israel haben erneut Iran angegriffen - das Land antwortet mit Gegenangriffen in der ganzen Region. Tagesschau live sendet bei Phoenix aktuelle Informationen, Hintergründe und Analysen.",
+"img": "https://images.tagesschau.de/image/65d16cd5-1a18-41c1-a197-45adc1fa6592/AAABop6aVnA/AAABnSSvrFg/16x9-big/logo-tagesschau-live-100.jpg?width=1920",
+"source": "Tagesschau",
+"topic": "Welt",
+"date": "2027-01-02T07:00:19+00:00",
+"sum": "Die USA und Israel haben erneut Iran angegriffen - das Land antwortet mit Gegenangriffen in der ganzen Region. Tagesschau live sendet bei Phoenix aktuelle Informationen, Hintergründe und Analysen."
+},
+{
+"id": "6a8aba03e4f3",
+"title": "Wie viele Münzen kann die Box enthalten?",
+"link": "https://www.spektrum.de/raetsel/wie-viele-muenzen-kann-die-box-enthalten/2356465",
+"text": "Wie viele 1- und 2-Euro-Münzen können sich in der Box befinden?",
+"img": "https://static.spektrum.de/fm/912/thumbnails/iStock-512460138_MarianVejcik.jpg.7628616.jpg?f=1280x720",
+"source": "Spektrum",
+"topic": "Wissenschaft",
+"date": "2027-01-02T07:00:00+00:00",
+"sum": "Wie viele 1- und 2-Euro-Münzen können sich in der Box befinden?"
+},
+{
+"id": "399cb7731ebc",
+"title": "NHL in der Nacht auf Samstag – Predators ringen Panthers nieder – Devils verlieren weiter",
+"link": "https://www.srf.ch/sport/eishockey/nhl/nhl-in-der-nacht-auf-samstag-predators-ringen-panthers-nieder-devils-verlieren-weiter",
+"text": "Josi und Niederreiter skoren für Nashville. New Jersey hilft selbst ein Meier-Tor nichts.",
+"img": "https://www.srf.ch/static/cms/images//320ws/83ed82c.webp",
+"source": "SRF",
+"topic": "Sport",
+"date": "2027-01-02T06:42:42+00:00",
+"sum": "Josi und Niederreiter skoren für Nashville. New Jersey hilft selbst ein Meier-Tor nichts."
+},
+{
+"id": "6dad161b54e9",
+"title": "Angriffe auf den Iran – Teheran zeigt sich entschlossen, die Krise auszusitzen",
+"link": "https://www.srf.ch/news/international/angriffe-auf-den-iran-teheran-zeigt-sich-entschlossen-die-krise-auszusitzen",
+"text": "Nach US-israelischen Angriffen feuert Iran Raketen ab. Ein Regimewandel in Teheran scheint dennoch kaum erreichbar.",
+"img": "https://www.srf.ch/static/cms/images//320ws/67ea24.webp",
+"source": "SRF",
+"topic": "Welt",
+"date": "2027-01-02T06:33:48+00:00",
+"sum": "Nach US-israelischen Angriffen feuert Iran Raketen ab. Ein Regimewandel in Teheran scheint dennoch kaum erreichbar."
+},
 {
 "id": "db461cebecf7",
 "title": "Vorschau Spielejahr: Mit GTA 6 geht es 2027 so richtig los",
@@ -15,28 +618,6 @@
 "topic": "Tech",
 "date": "2027-01-02T06:30:01+00:00",
 "sum": "Mit Metro 2039, Fable und Tomb Raider startet das Jahr 2027. Hinzu kommen GTA Online, neue Konsolen und die Rückkehr eines alten Hexers. Von Peter Steinlechner ( GTA 6 , Tomb Raider )"
-},
-{
-"id": "7c2f0d9950bf",
-"title": "Liveblog: ++ Israel startet neue Angriffswelle in Iran ++",
-"link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-"text": "Die israelische Armee hat nach eigenen Angaben eine neue Angriffswelle auf Ziele in Iran gestartet. Das Militär meldet zudem weitere Raketen aus Iran, die israelische Luftabwehr sei im Einsatz.",
-"img": "https://images.tagesschau.de/image/abb7ab79-4efb-447e-9d8e-06a65755a941/AAABotTq0Gk/AAABnSSvrFg/16x9-big/teheran-312.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-02T06:25:07+00:00",
-"sum": "Die israelische Armee hat nach eigenen Angaben eine neue Angriffswelle auf Ziele in Iran gestartet. Das Militär meldet zudem weitere Raketen aus Iran, die israelische Luftabwehr sei im Einsatz."
-},
-{
-"id": "399cb7731ebc",
-"title": "NHL in der Nacht auf Samstag – Predators ringen Panthers nieder – Devils verlieren weiter",
-"link": "https://www.srf.ch/sport/eishockey/nhl/nhl-in-der-nacht-auf-samstag-predators-ringen-panthers-nieder-devils-verlieren-weiter",
-"text": "Josi und Niederreiter skoren für Nashville. New Jersey hilft selbst ein Meier-Tor nichts.",
-"img": "https://www.srf.ch/static/cms/images//320ws/83ed82c.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2027-01-02T06:20:46+00:00",
-"sum": "Josi und Niederreiter skoren für Nashville. New Jersey hilft selbst ein Meier-Tor nichts."
 },
 {
 "id": "4a108c97e123",
@@ -54,7 +635,7 @@
 "title": "Das ändert sich 2027 in der Klimapolitik",
 "link": "https://www.tagesschau.de/inland/innenpolitik/klimapolitik-ausblick-2027-100.html",
 "text": "Nach langem Streit hat die Bundesregierung wichtige Entscheidungen für 2027 getroffen: Die Stromsteuer soll sinken, Solaranlagen werden doch weiter gefördert. Wer seine Heizung austauschen möchte, muss einiges beachten. Von Lara Shehada.",
-"img": "https://images.tagesschau.de/image/4ecc3271-244e-48de-bc20-fea12e0265c7/AAABlgzZ8us/AAABnSSvrFg/16x9-big/erneuerbare-energien-107.jpg?width=1920",
+"img": "https://images.tagesschau.de/image/4ecc3271-244e-48de-bc20-fea12e0265c7/AAABotUaB4w/AAABnSSvrFg/16x9-big/erneuerbare-energien-107.jpg?width=1920",
 "source": "Tagesschau",
 "topic": "Welt",
 "date": "2027-01-02T06:15:52+00:00",
@@ -116,17 +697,6 @@
 "sum": "Wäre die Schweiz eine Insel, könnte der Wolf erneut aussterben."
 },
 {
-"id": "c2e4a3dec1eb",
-"title": "USA und Israel greifen Iran an",
-"link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-"text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Grossstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
-"img": "https://images.tagesschau.de/image/c851d3f6-a700-472a-83f5-c5a14ac548e9/AAABotUSoLU/AAABnSSvrFg/16x9-big/angriff-iran-104.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-02T06:02:59+00:00",
-"sum": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Grossstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel."
-},
-{
 "id": "31af758b77d3",
 "title": "Phosphor und kaum Sauerstoff – Der Zugersee soll belüftet werden – die Umsetzung stockt",
 "link": "https://www.srf.ch/news/schweiz/phosphor-und-kaum-sauerstoff-der-zugersee-soll-belueftet-werden-die-umsetzung-stockt",
@@ -138,17 +708,6 @@
 "sum": "Dem Zugersee geht es schlecht. Eine künstliche Seebelüftung soll Abhilfe schaffen."
 },
 {
-"id": "0584f0494738",
-"title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
-"link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
-"text": "Die Feuerpause war brüchig - seit heute Nacht ist die Waffenruhe zwischen Russland und der Ukraine auch offiziell beendet. Die ukrainische Flugabwehr löste umgehend Raketenalarm aus.",
-"img": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-02T05:47:44+00:00",
-"sum": "Die Feuerpause war brüchig - seit heute Nacht ist die Waffenruhe zwischen Russland und der Ukraine auch offiziell beendet. Die ukrainische Flugabwehr löste umgehend Raketenalarm aus."
-},
-{
 "id": "e3871e3eab42",
 "title": "Ein Jahr Digital Independence Day – live vom 40C3 | c’t uplink",
 "link": "https://www.heise.de/news/Ein-Jahr-Digital-Independence-Day-live-vom-40C3-c-t-uplink-11574185.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -158,17 +717,6 @@
 "topic": "Tech",
 "date": "2027-01-02T05:30:00+00:00",
 "sum": "Seit einem Jahr helfen Freiwillige beim Umstieg auf unabhängige Software und Dienste. Im c’t uplink live vom 40C3 berichten sie von ihren Erfahrungen."
-},
-{
-"id": "2af2c2283fc3",
-"title": "Luftangriffe auf den Iran – USA und Israel haben den Iran angegriffen – das ist bekannt",
-"link": "https://www.srf.ch/news/international/luftangriffe-auf-den-iran-usa-und-israel-haben-den-iran-angegriffen-das-ist-bekannt",
-"text": "Die USA und Israel haben in der Nacht auf Samstag Ziele im Iran angegriffen. Der Iran reagiert mit Vergeltungsangriffen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/cf5a64a.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2027-01-02T05:10:17+00:00",
-"sum": "Die USA und Israel haben in der Nacht auf Samstag Ziele im Iran angegriffen. Der Iran reagiert mit Vergeltungsangriffen."
 },
 {
 "id": "2d9fb3466aab",
@@ -196,23 +744,12 @@
 "id": "f8116017aa33",
 "title": "USA und Israel mit Angriff – Trump will Irans Kollaps",
 "link": "https://www.srf.ch/news/international/usa-und-israel-mit-angriff-trump-will-irans-kollaps",
-"text": "In der Nacht auf Samstag haben die USA und Israel den Iran angegriffen. Pascal Weber mit der Analyse.",
+"text": "Trump sitzt in der Eskalationsfalle: Die neuen Angriffe gegen den Iran sollen zum Befreiungsschlag werden.",
 "img": "https://www.srf.ch/static/cms/images//320ws/697a3a.webp",
 "source": "SRF",
 "topic": "Welt",
 "date": "2027-01-02T04:27:40+00:00",
-"sum": "In der Nacht auf Samstag haben die USA und Israel den Iran angegriffen. Pascal Weber mit der Analyse."
-},
-{
-"id": "149653999e1a",
-"title": "Fussball aus den Topligen – Okafor trifft bei Leeds-Sieg",
-"link": "https://www.srf.ch/sport/fussball/internationale-ligen/fussball-aus-den-topligen-okafor-trifft-bei-leeds-sieg",
-"text": "Hier finden Sie die wichtigsten Meldungen aus Europas Topligen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/9335ae.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2027-01-01T21:58:24+00:00",
-"sum": "Hier finden Sie die wichtigsten Meldungen aus Europas Topligen."
+"sum": "Trump sitzt in der Eskalationsfalle: Die neuen Angriffe gegen den Iran sollen zum Befreiungsschlag werden."
 },
 {
 "id": "0a62cfda7ff4",
@@ -224,39 +761,6 @@
 "topic": "Schweiz",
 "date": "2027-01-01T21:12:22+00:00",
 "sum": "Am 1. Januar jährte sich die Brandkatastrophe von Crans-Montana zum ersten Mal. Der Ticker zum Nachlesen."
-},
-{
-"id": "e7606e26dcf9",
-"title": "Erste Böenspitzen von 150 km/h – Sturmtief «Eric»: Strassensperrungen und Stromausfälle",
-"link": "https://www.srf.ch/news/schweiz/erste-boeenspitzen-von-150-km-h-sturmtief-eric-strassensperrungen-und-stromausfaelle",
-"text": "Der Wintersturm bringt einen turbulenten Jahresstart. Mehrere Kantone raten, offenes Gelände und den Wald zu meiden.",
-"img": "https://www.srf.ch/static/cms/images//320ws/a57026.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2027-01-01T21:04:17+00:00",
-"sum": "Der Wintersturm bringt einen turbulenten Jahresstart. Mehrere Kantone raten, offenes Gelände und den Wald zu meiden."
-},
-{
-"id": "301ebd5510e0",
-"title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
-"link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
-"text": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
-"img": "https://images.tagesschau.de/image/5c1ff9f9-5840-4cd3-95f3-c107e1bd5da2/AAABotJc4mY/AAABnSSvrFg/16x9-big/sturm-564.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-01T19:52:14+00:00",
-"sum": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen."
-},
-{
-"id": "31b770a086a4",
-"title": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
-"link": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html",
-"text": "Kommende Woche trifft sich die CSU zu ihrer traditionellen Klausur - und da soll es auch um die Autoindustrie gehen. Um den Verkauf heimischer E-Autos voranzubringen, will die CSU die staatliche Förderung am Produktionsstandort ausrichten.",
-"img": "https://images.tagesschau.de/image/edcfa4a5-0cb3-43eb-a0de-1b84369f0ee4/AAABotLFnUA/AAABnSSvrFg/16x9-big/e-auto-268.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-01T19:41:36+00:00",
-"sum": "Kommende Woche trifft sich die CSU zu ihrer traditionellen Klausur - und da soll es auch um die Autoindustrie gehen. Um den Verkauf heimischer E-Autos voranzubringen, will die CSU die staatliche Förderung am Produktionsstandort ausrichten."
 },
 {
 "id": "2ed0705c339d",
@@ -292,17 +796,6 @@
 "sum": "Vor der Tournee stürzte Gregor Deschwanden beim Training, nun schrieb er in Garmisch Schweizer Skisprung-Geschichte."
 },
 {
-"id": "678e8ca67ca2",
-"title": "Riesenslalom Kranjska Gora – Hächler: Mit Balance und Lockerheit auch im «Riesen» zum Coup?",
-"link": "https://www.srf.ch/sport/ski-alpin/riesenslalom-kranjska-gora-haechler-mit-balance-und-lockerheit-auch-im-riesen-zum-coup",
-"text": "Im Bormio-Super-G katapultierte sich der Zuger in die Weltspitze. Nun soll im Riesenslalom der nächste Schritt folgen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/81c89e.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2027-01-01T18:31:24+00:00",
-"sum": "Im Bormio-Super-G katapultierte sich der Zuger in die Weltspitze. Nun soll im Riesenslalom der nächste Schritt folgen."
-},
-{
 "id": "6ee2036baad1",
 "title": "Lutry nach der Brandnacht – «Auf ein solches Ereignis kann sich niemand vorbereiten»",
 "link": "https://www.srf.ch/news/schweiz/lutry-nach-der-brandnacht-auf-ein-solches-ereignis-kann-sich-niemand-vorbereiten",
@@ -312,28 +805,6 @@
 "topic": "Schweiz",
 "date": "2027-01-01T18:00:25+00:00",
 "sum": "Ein Jahr nach der Katastrophe in Crans-Montana befindet sich Lutry zwischen Trauer, Überforderung und Solidarität."
-},
-{
-"id": "ef190623b2f6",
-"title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
-"link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
-"text": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
-"img": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-01T17:45:53+00:00",
-"sum": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake"
-},
-{
-"id": "7de7483ad78e",
-"title": "Debatte über Böllerverbot auch zu Neujahr",
-"link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
-"text": "Buntes Feuerwerk und friedliche Feiern, aber auch Verletzungen durch Böller und Angriffe auf Einsatzkräfte - die Silvester-Bilanz fällt gemischt aus. Und auch zu Neujahr wird weiter über ein Böllerverbot diskutiert, das andere Länder haben.",
-"img": "https://images.tagesschau.de/image/a21cba9c-daea-4c68-b304-4cdf32cab6fb/AAABotJUw9A/AAABnSSvrFg/16x9-big/silvester-502.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-01T17:38:20+00:00",
-"sum": "Buntes Feuerwerk und friedliche Feiern, aber auch Verletzungen durch Böller und Angriffe auf Einsatzkräfte - die Silvester-Bilanz fällt gemischt aus. Und auch zu Neujahr wird weiter über ein Böllerverbot diskutiert, das andere Länder haben."
 },
 {
 "id": "d06dd1f0ca81",
@@ -380,17 +851,6 @@
 "sum": "Das neue National-League-Jahr beginnt am Samstag mit einer Vollrunde und einigen offenen Fragen."
 },
 {
-"id": "fab0db458e55",
-"title": "News aus der National League – Zug-Goalie Croce leidet an Pfeifferschem Drüsenfieber",
-"link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/news-aus-der-national-league-zug-goalie-croce-leidet-an-pfeifferschem-druesenfieber",
-"text": "Hier finden Sie die wichtigsten Kurzmeldungen des Tages aus dem Schweizer Eishockey-Geschehen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/75f1c4.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2027-01-01T16:56:59+00:00",
-"sum": "Hier finden Sie die wichtigsten Kurzmeldungen des Tages aus dem Schweizer Eishockey-Geschehen."
-},
-{
 "id": "51386f658c53",
 "title": "United Cup in Australien – Die Schweiz wendet das Blatt gegen Polen",
 "link": "https://www.srf.ch/sport/tennis/tennis-allgemein/united-cup-in-australien-die-schweiz-wendet-das-blatt-gegen-polen",
@@ -411,28 +871,6 @@
 "topic": "Sport",
 "date": "2027-01-01T16:32:30+00:00",
 "sum": "Das Neujahrsspringen in Garmisch-Partenkirchen muss wegen Windes abgebrochen werden. Gregor Deschwanden gewinnt dadurch."
-},
-{
-"id": "4bd05894d95a",
-"title": "Tabak-Kaufverbot für jüngere Jahrgänge in Grossbritannien",
-"link": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html",
-"text": "In Grossbritannien ist ein Gesetz in Kraft getreten, mit dem langfristig eine rauchfreie Gesellschaft geschaffen werden soll. Seit heute gilt ein Tabak-Kaufverbot für alle Menschen, die am oder nach dem 1. Januar 2009 geboren wurden.",
-"img": "https://images.tagesschau.de/image/678223d5-1093-46db-84ea-b8dc5fe790f8/AAABoUQAmWw/AAABnSSvrFg/16x9-big/zigaretten-170.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-01T16:09:13+00:00",
-"sum": "In Grossbritannien ist ein Gesetz in Kraft getreten, mit dem langfristig eine rauchfreie Gesellschaft geschaffen werden soll. Seit heute gilt ein Tabak-Kaufverbot für alle Menschen, die am oder nach dem 1. Januar 2009 geboren wurden."
-},
-{
-"id": "606662f370c0",
-"title": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
-"link": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
-"text": "Kaliforniens Gouverneur Newsom wollte alle Todesurteile im Bundesstaat in lebenslange Haftstrafen umwandeln lassen. Doch das Oberste Gericht erteilte dem Vorhaben eine Absage.",
-"img": "https://images.tagesschau.de/image/9f1362a7-4314-478c-9c50-6cb0f6dec695/AAABotGqFyg/AAABnSSvrFg/16x9-big/kalifornien-oberster-gerichtshof-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-01T15:20:02+00:00",
-"sum": "Kaliforniens Gouverneur Newsom wollte alle Todesurteile im Bundesstaat in lebenslange Haftstrafen umwandeln lassen. Doch das Oberste Gericht erteilte dem Vorhaben eine Absage."
 },
 {
 "id": "d2d66814b33a",
@@ -463,7 +901,7 @@
 "text": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
 "img": "https://images.tagesschau.de/image/45316ec9-56bb-4802-a6ac-c9864388de5a/AAABotGwsuY/AAABnSSvrFg/16x9-big/kasse-supermarkt-110.jpg?width=1920",
 "source": "Tagesschau",
-"topic": "Welt",
+"topic": "Wirtschaft",
 "date": "2027-01-01T14:54:06+00:00",
 "sum": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung."
 },
@@ -501,17 +939,6 @@
 "sum": "Der Handelsstreit zwischen Kanada und den USA geht 2027 mit unverminderter Härte weiter. Die Demokraten wollen gegen Trumps Zölle vorgehen; ob sie Erfolg haben, ist offen."
 },
 {
-"id": "2382c889c0fc",
-"title": "OK-Präsident zieht Bilanz – Gianola: «Die Teams wollen unbedingt an den Spengler Cup kommen»",
-"link": "https://www.srf.ch/sport/eishockey/spengler-cup/ok-praesident-zieht-bilanz-gianola-die-teams-wollen-unbedingt-an-den-spengler-cup-kommen",
-"text": "Der Spengler Cup begeisterte auch bei seiner 98. Ausgabe. Grosse Veränderungen am Erfolgsrezept sind nicht angedacht.",
-"img": "https://www.srf.ch/static/cms/images//320ws/ec5279.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2027-01-01T13:42:25+00:00",
-"sum": "Der Spengler Cup begeisterte auch bei seiner 98. Ausgabe. Grosse Veränderungen am Erfolgsrezept sind nicht angedacht."
-},
-{
 "id": "8f6dba46c3c0",
 "title": "Midterms im November verloren – Trotz Wahlschlappe: Trump macht weiter wie bisher",
 "link": "https://www.srf.ch/news/international/usa/midterms-im-november-verloren-trotz-wahlschlappe-trump-macht-weiter-wie-bisher",
@@ -521,50 +948,6 @@
 "topic": "Welt",
 "date": "2027-01-01T13:40:13+00:00",
 "sum": "Der US-Präsident scheint die neue politische Realität in Washington ignorieren zu wollen – wenigstens bis jetzt."
-},
-{
-"id": "ecfe1f32cc80",
-"title": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
-"link": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
-"text": "Erst Venezuela, jetzt Kuba: Unter der Trump-Regierung versuchen die USA, in Lateinamerika ihren Einfluss massiv auszubauen. Politologe Tobias Lambert erklärt beide Fälle - und wie sich Venezuela seit dem Politikwechsel entwickelt hat.",
-"img": "https://images.tagesschau.de/image/1d61ae7b-ea8f-4936-ad14-8f7f6533585e/AAABotFmkbg/AAABnSSvrFg/16x9-big/delcy-rodriguez-110.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-01T13:35:37+00:00",
-"sum": "Erst Venezuela, jetzt Kuba: Unter der Trump-Regierung versuchen die USA, in Lateinamerika ihren Einfluss massiv auszubauen. Politologe Tobias Lambert erklärt beide Fälle - und wie sich Venezuela seit dem Politikwechsel entwickelt hat."
-},
-{
-"id": "090f7af33fd8",
-"title": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
-"link": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten an einen Dienstleister. Wie viele Nutzer betroffen sind, sagt Anthropic nicht.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2027-01-01T13:25:00+00:00",
-"sum": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten an einen Dienstleister. Wie viele Nutzer betroffen sind, sagt Anthropic nicht."
-},
-{
-"id": "deb47e97a82d",
-"title": "News aus der Super League – «Spielpraxis sammeln»: GC gibt Verteidiger-Talent leihweise ab",
-"link": "https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-spielpraxis-sammeln-gc-gibt-verteidiger-talent-leihweise-ab",
-"text": "Hier finden Sie die wichtigsten Neuigkeiten aus dem Schweizer Fussball.",
-"img": "https://www.srf.ch/static/cms/images//320ws/3f1159.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2027-01-01T13:21:41+00:00",
-"sum": "Hier finden Sie die wichtigsten Neuigkeiten aus dem Schweizer Fussball."
-},
-{
-"id": "61db71332d05",
-"title": "Tesla zeigt Optimus 3: Bis Fussballbundesliga-Niveau ist's noch ein Stück",
-"link": "https://www.heise.de/news/Tesla-zeigt-Optimus-3-Bis-Fussballbundesliga-Niveau-ist-s-noch-ein-Stueck-11574159.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Tesla hat Videos veröffentlicht, in denen Modelle des humanoiden Roboters Optimus Gen 3 Fussball spielen. Die Bewegungen wirken recht geschmeidig.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2027-01-01T13:17:00+00:00",
-"sum": "Tesla hat Videos veröffentlicht, in denen Modelle des humanoiden Roboters Optimus Gen 3 Fussball spielen. Die Bewegungen wirken recht geschmeidig."
 },
 {
 "id": "5672cac02a96",
@@ -611,17 +994,6 @@
 "sum": "Der amerikanische Präsident verursacht mit seinen umstrittenen Zöllen weltweit Turbulenzen. Die neuesten Entwicklungen."
 },
 {
-"id": "2ba681115910",
-"title": "Windiges Neujahr – Sturmtief «Eric» – was kommt ab heute auf uns zu?",
-"link": "https://www.srf.ch/news/schweiz/windiges-neujahr-sturmtief-eric-was-kommt-ab-heute-auf-uns-zu",
-"text": "Der Start ins neue Jahr dürfte in vielen Teilen der Schweiz stürmisch ablaufen. Ein Ausblick mit dem SRF-Meteo-Experten.",
-"img": "https://www.srf.ch/static/cms/images//320ws/6b0686.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2027-01-01T13:01:06+00:00",
-"sum": "Der Start ins neue Jahr dürfte in vielen Teilen der Schweiz stürmisch ablaufen. Ein Ausblick mit dem SRF-Meteo-Experten."
-},
-{
 "id": "0c6a38def1a7",
 "title": "Mobilität: Bahn will mit KI das Durchsagechaos an Bahnhöfen beenden",
 "link": "https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html",
@@ -631,61 +1003,6 @@
 "topic": "Tech",
 "date": "2027-01-01T12:37:02+00:00",
 "sum": "Bei Störungen prasseln oft zahlreiche Ansagen auf Bahnreisende ein. Bahn-Chefin Palla will das mit individuellen Informationen per KI ändern. ( Deutsche Bahn , KI )"
-},
-{
-"id": "20f0ea2febd7",
-"title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-"link": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
-"text": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
-"img": "",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-01T12:15:57+00:00",
-"sum": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet."
-},
-{
-"id": "1c0dd5446e44",
-"title": "Katholische Kirche: Papst Leo XIV. ruft an Neujahr zu Frieden auf",
-"link": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html",
-"text": "Frieden bleibt das Leitmotiv von Leo XIV.: Bei einer Messe im Petersdom appelliert der Papst, die Spaltung in einer konfliktreichen Welt zu überwinden. Mahnende Worte findet er erneut zum technologischen Fortschritt.",
-"img": "https://images.tagesschau.de/image/5a09820f-006a-4a50-ac30-9b18a957c746/AAABotEeKNQ/AAABnSSvrFg/16x9-big/papst-leo-angelus-gebet-102.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Welt",
-"date": "2027-01-01T12:14:58+00:00",
-"sum": "Frieden bleibt das Leitmotiv von Leo XIV.: Bei einer Messe im Petersdom appelliert der Papst, die Spaltung in einer konfliktreichen Welt zu überwinden. Mahnende Worte findet er erneut zum technologischen Fortschritt."
-},
-{
-"id": "84436a6ec3b6",
-"title": "Netz: Ausgerechnet 4chan verbietet Pornos mit realen Menschen",
-"link": "https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html",
-"text": "Ein neues Gesetz in Kalifornien dürfte das für seine ungefilterte Internetkultur bekannte Imageboard 4chan zum Umdenken gezwungen haben. ( Jugendschutz , Zensur )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216863&page=1&ts=1798804681",
-"source": "Golem",
-"topic": "Tech",
-"date": "2027-01-01T11:58:01+00:00",
-"sum": "Ein neues Gesetz in Kalifornien dürfte das für seine ungefilterte Internetkultur bekannte Imageboard 4chan zum Umdenken gezwungen haben. ( Jugendschutz , Zensur )"
-},
-{
-"id": "70d2d80cb49a",
-"title": "NSA: US-Behörden wollen verbreitete Kryptografieverfahren schneller abschaffen",
-"link": "https://www.golem.de/news/nsa-us-behoerden-wollen-verbreitete-kryptografieverfahren-schneller-abschaffen-2701-216861.html",
-"text": "Die USA erhöhen das Tempo beim Umstieg auf quantensichere Verschlüsselung. Das könnte auch Folgen für Kryptowährungen haben. ( NSA , Datenschutz )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216861&page=1&ts=1798802581",
-"source": "Golem",
-"topic": "Tech",
-"date": "2027-01-01T11:23:01+00:00",
-"sum": "Die USA erhöhen das Tempo beim Umstieg auf quantensichere Verschlüsselung. Das könnte auch Folgen für Kryptowährungen haben. ( NSA , Datenschutz )"
-},
-{
-"id": "e783ce934f20",
-"title": "Tour de Ski: 1. Etappe, Sprint – Grond bei schwierigen Bedingungen 10. – Kläbo mit Saisonpremiere",
-"link": "https://www.srf.ch/sport/mehr-sport/langlauf/tour-de-ski-1-etappe-sprint-grond-bei-schwierigen-bedingungen-10-klaebo-mit-saisonpremiere",
-"text": "Einzig Valerio Grond überzeugt zum Auftakt der Tour de Ski im Sprint in Les Rousses. Es gewinnen Kläbo und Dahlqvist.",
-"img": "https://www.srf.ch/static/cms/images//320ws/21e113.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2027-01-01T11:07:45+00:00",
-"sum": "Einzig Valerio Grond überzeugt zum Auftakt der Tour de Ski im Sprint in Les Rousses. Es gewinnen Kläbo und Dahlqvist."
 },
 {
 "id": "7377f84a31af",
@@ -721,17 +1038,6 @@
 "sum": "Nach der Abschaffung vor 14 Jahren ist der Doppelname wieder möglich. Wie werden sich Ehepaare künftig nennen?"
 },
 {
-"id": "deef634fe3ae",
-"title": "Theoretische Physik: OpenAI findet Hinweise auf unendlich viele mögliche Zukünfte",
-"link": "https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html",
-"text": "Eine KI von OpenAI liefert potenziell bahnbrechende Erkenntnisse zu Einsteins Relativitätstheorie und weiteren grossen Rätseln der Wissenschaft. ( OpenAI , KI )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216860&page=1&ts=1798800602",
-"source": "Golem",
-"topic": "Tech",
-"date": "2027-01-01T10:50:02+00:00",
-"sum": "Eine KI von OpenAI liefert potenziell bahnbrechende Erkenntnisse zu Einsteins Relativitätstheorie und weiteren grossen Rätseln der Wissenschaft. ( OpenAI , KI )"
-},
-{
 "id": "c8883d030159",
 "title": "Beliebte illegale Droge – Warum immer mehr Kokain nach Europa gelangt",
 "link": "https://www.srf.ch/news/dialog/beliebte-illegale-droge-warum-immer-mehr-kokain-nach-europa-gelangt",
@@ -754,28 +1060,6 @@
 "sum": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle."
 },
 {
-"id": "49a7db113fd8",
-"title": "(g+) Docker Compose Maker: Mit wenigen Klicks zum eigenen Docker-Stack",
-"link": "https://www.golem.de/news/docker-compose-maker-mit-wenigen-klicks-zum-eigenen-docker-stack-2701-216850.html",
-"text": "Unser Autor setzt einen Familienserver mit fünf Diensten auf und zeigt, welche Einstellungen noch von Hand nötig sind. Eine Anleitung von Ferdinand Thommes ( Docker , Linux )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216850&page=1&ts=1798794001",
-"source": "Golem",
-"topic": "Tech",
-"date": "2027-01-01T09:00:01+00:00",
-"sum": "Unser Autor setzt einen Familienserver mit fünf Diensten auf und zeigt, welche Einstellungen noch von Hand nötig sind. Eine Anleitung von Ferdinand Thommes ( Docker , Linux )"
-},
-{
-"id": "e377fe437d47",
-"title": "heise-Angebot: iX-Workshop: Grundlagen und Prinzipien eines modernen IT-Managements",
-"link": "https://www.heise.de/news/iX-Workshop-Grundlagen-und-Prinzipien-eines-modernen-IT-Managements-11550529.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Dieser iX-Workshop vermittelt Best Practices zum Auf- oder Ausbau einer effektiven und erfolgreichen IT-Strategie.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2027-01-01T09:00:00+00:00",
-"sum": "Dieser iX-Workshop vermittelt Best Practices zum Auf- oder Ausbau einer effektiven und erfolgreichen IT-Strategie."
-},
-{
 "id": "1f84c8fcd42a",
 "title": "14 Monate Antarktis: Was die sauberste Luft verrät (Helene Hoffmann -",
 "link": "https://www.spektrum.de/video/14-monate-antarktis-was-die-sauberste-luft-verraet-helene-hoffmann/2360793",
@@ -787,17 +1071,6 @@
 "sum": "Eis, wilde Natur und Abenteuer – genau das hatte sich Physikerin Helene Hofmann von ihrer Doktorarbeit in der Glaziologie erhofft. Stattdessen verbrachte sie un"
 },
 {
-"id": "1750ccac9177",
-"title": "Neu in .NET 11.0 [4]: Der Aufbau von .NET 11.0",
-"link": "https://www.heise.de/blog/Neu-in-NET-11-0-4-Der-Aufbau-von-NET-11-0-11569383.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Die asynchrone Runtime, die CoreCLR für Android, iOS und Mac Catalyst und eine Projektvorlage für MCP-Server sind neu in .NET 11.0.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2027-01-01T08:00:00+00:00",
-"sum": "Die asynchrone Runtime, die CoreCLR für Android, iOS und Mac Catalyst und eine Projektvorlage für MCP-Server sind neu in .NET 11.0."
-},
-{
 "id": "72acb151fdbb",
 "title": "Jahresrückblick 2026 • Projekte • Einnahmen • Ausgaben • Wie gehts wei",
 "link": "https://www.spektrum.de/video/jahresrueckblick-2026-projekte-einnahmen-ausgaben-wie-gehts-wei/2360787",
@@ -807,17 +1080,6 @@
 "topic": "Wissenschaft",
 "date": "2027-01-01T07:13:32+00:00",
 "sum": "Kennzahlen, Einnahmen, Ausgaben, Interna und persönliche Worte zu Urknall, Weltall und das Leben (UWudL). Josef M. Gassner gibt einen Rückblick auf das Jahr 2026"
-},
-{
-"id": "8a9f5bd039fc",
-"title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
-"link": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Mit einer VR-Brille soll Staubsaugen Spass machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2027-01-01T07:08:00+00:00",
-"sum": "Mit einer VR-Brille soll Staubsaugen Spass machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert."
 },
 {
 "id": "78156c845cc4",
@@ -851,17 +1113,6 @@
 "topic": "Wirtschaft",
 "date": "2027-01-01T06:42:01+00:00",
 "sum": "In der Nacht zum 1. Januar 2002 wurde in Deutschland und elf weiteren Staaten erstmals Euro-Bargeld ausgegeben. Heute ist die Gemeinschaftswährung nicht mehr wegzudenken. Von Klaus-Rainer Jackisch."
-},
-{
-"id": "fd30e4132f81",
-"title": "The Audacity bei MagentaTV: Grosse Egos im Silicon Valley - was gibt's sonst Neues?",
-"link": "https://www.golem.de/news/the-audacity-bei-magentatv-grosse-egos-im-silicon-valley-was-gibt-s-sonst-neues-2701-216579.html",
-"text": "Wenn es um die Tech-Elite geht, hat die Realität die Satire längst eingeholt. So wird das skrupellose Treiben der Unsympathen in The Audacity zur reinen Geduldsprobe. Von Peter Osteried ( Filme & Serien , Streaming )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216579&page=1&ts=1798785002",
-"source": "Golem",
-"topic": "Tech",
-"date": "2027-01-01T06:30:02+00:00",
-"sum": "Wenn es um die Tech-Elite geht, hat die Realität die Satire längst eingeholt. So wird das skrupellose Treiben der Unsympathen in The Audacity zur reinen Geduldsprobe. Von Peter Osteried ( Filme & Serien , Streaming )"
 },
 {
 "id": "f1068c925eac",
@@ -952,28 +1203,6 @@
 "sum": "Die US-Regierung plant, die Zölle auf Autos und Autoteile aus Kanada von 25 auf 35 Prozent anzuheben."
 },
 {
-"id": "d71a4ff8d555",
-"title": "WM in Edmonton – Es wartet Finnland: U20-Nati spielt sich für Viertelfinal in Form",
-"link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/wm-in-edmonton-es-wartet-finnland-u20-nati-spielt-sich-fuer-viertelfinal-in-form",
-"text": "Der Schweizer Eishockey-Nachwuchs gewinnt sein letztes Gruppenspiel gegen Lettland mit 7:3. Nun warten die Finnen.",
-"img": "https://www.srf.ch/static/cms/images//320ws/9fa891.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T21:03:09+00:00",
-"sum": "Der Schweizer Eishockey-Nachwuchs gewinnt sein letztes Gruppenspiel gegen Lettland mit 7:3. Nun warten die Finnen."
-},
-{
-"id": "c1ae06386c42",
-"title": "David Vocat – Feuerwehrchef von Crans-Montana tritt zurück",
-"link": "https://www.srf.ch/news/schweiz/david-vocat-feuerwehrchef-von-crans-montana-tritt-zurueck",
-"text": "Ein Jahr nach der Tragödie kündigt der Feuerwehrchef von Crans-Montana seinen Rücktritt an.",
-"img": "https://www.srf.ch/static/cms/images//320ws/9ec498.webp",
-"source": "SRF",
-"topic": "Schweiz",
-"date": "2026-12-31T20:30:29+00:00",
-"sum": "Ein Jahr nach der Tragödie kündigt der Feuerwehrchef von Crans-Montana seinen Rücktritt an."
-},
-{
 "id": "5259caa1649f",
 "title": "Massive Schneefälle – Dutzende Lawinentote in Indiens Kaschmir",
 "link": "https://www.srf.ch/news/international/massive-schneefaelle-dutzende-lawinentote-in-indiens-kaschmir",
@@ -996,28 +1225,6 @@
 "sum": "Rund um die Welt bekommen Frauen weniger Kinder als früher. Anreize sollen das ändern. Bringt das etwas?"
 },
 {
-"id": "4b3dc4f0d019",
-"title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
-"link": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Die Redaktionen von heise wünschen ein friedliches und schönes Jahr 2027. Auf dass Ihre Hoffnungen und Wünsche erfüllt werden. Kommen Sie jetzt gut rein!",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-31T17:30:00+00:00",
-"sum": "Die Redaktionen von heise wünschen ein friedliches und schönes Jahr 2027. Auf dass Ihre Hoffnungen und Wünsche erfüllt werden. Kommen Sie jetzt gut rein!"
-},
-{
-"id": "5e7dc9218f03",
-"title": "Top 10: Die beste Gaming-Maus im Test – schon ab 30 Euro gut",
-"link": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-gaming-maus-im-test-schon-ab-30-euro-gut/116hh77?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Kabellose Gaming-Mäuse sollen leicht und präzise sein und gleichzeitig viele Zusatztasten bieten. Wir zeigen die besten unter ihnen.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-31T17:15:00+00:00",
-"sum": "Kabellose Gaming-Mäuse sollen leicht und präzise sein und gleichzeitig viele Zusatztasten bieten. Wir zeigen die besten unter ihnen."
-},
-{
 "id": "1555c6def24a",
 "title": "Uno-Abzug im Libanon – Die letzte Patrouille",
 "link": "https://www.srf.ch/news/dialog/uno-abzug-im-libanon-die-letzte-patrouille",
@@ -1029,17 +1236,6 @@
 "sum": "Mit dem Jahr endet auch das Uno-Mandat im Südlibanon. Für die Regierung und die Bevölkerung wächst die Unsicherheit."
 },
 {
-"id": "a14cc0755fde",
-"title": "Auch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
-"link": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr – womöglich auch personenbezogene.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-31T16:44:00+00:00",
-"sum": "Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr – womöglich auch personenbezogene."
-},
-{
 "id": "5b3d46b3cd83",
 "title": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
 "link": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
@@ -1049,17 +1245,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-31T15:47:30+00:00",
 "sum": "Für deutsche Autobauer war es kein gutes Jahr. Hohe Kosten, sinkende Umsätze, und chinesische Hersteller gewannen Marktanteile. Eigene Fehler verschärfen die Krise - bis 2030 droht weiterer Stellenabbau. Von Heidi Radvilas."
-},
-{
-"id": "85a27f338ae6",
-"title": "Spengler Cup: Final – Trotz viermaligem Rückstand: Die «US Boys» zaubern sich zum Titel",
-"link": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-final-trotz-viermaligem-rueckstand-die-us-boys-zaubern-sich-zum-titel",
-"text": "Die US Collegiate Selects gewinnen dank eines 5:4-Siegs gegen Frölunda die 98. Auflage des Spengler Cups in Davos.",
-"img": "https://www.srf.ch/static/cms/images//320ws/de20c2.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T15:07:50+00:00",
-"sum": "Die US Collegiate Selects gewinnen dank eines 5:4-Siegs gegen Frölunda die 98. Auflage des Spengler Cups in Davos."
 },
 {
 "id": "280774ba4206",
@@ -1095,61 +1280,6 @@
 "sum": "Der erdnahe Asteroid 1993 EA zieht im Januar dicht an Kastor in den Zwillingen vorbei. Gleichzeitig wandert Euterpe gemeinsam mit Jupiter durch den Löwen."
 },
 {
-"id": "93afb9194749",
-"title": "US-Jugendschutz: Richter stellt sich gegen Tech-Konzerne",
-"link": "https://www.heise.de/news/Tech-Konzerne-scheitern-mit-Eilantrag-gegen-Jugendschutzgesetz-11574033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-"text": "Ein US-Bundesrichter lehnte den Antrag von Meta, Google und TikTok auf eine einstweilige Verfügung ab, das kalifornische Gesetz für Soziale Medien zu stoppen.",
-"img": "",
-"source": "heise",
-"topic": "Tech",
-"date": "2026-12-31T13:41:00+00:00",
-"sum": "Ein US-Bundesrichter lehnte den Antrag von Meta, Google und TikTok auf eine einstweilige Verfügung ab, das kalifornische Gesetz für Soziale Medien zu stoppen."
-},
-{
-"id": "fa7423453867",
-"title": "Gesundheitswesen: Gematik wurde gehackt - Entwarnung für Patienten",
-"link": "https://www.golem.de/news/gesundheitswesen-gematik-wurde-gehackt-entwarnung-fuer-patienten-2612-216859.html",
-"text": "Bei einem Cyberangriff auf die Gematik sind nach Angaben der Gesellschaft Kontaktdaten abgezogen worden. Die Telematikinfrastruktur ist nicht betroffen. ( Gematik , Gesundheitskarte )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216859&page=1&ts=1798723982",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-31T13:33:02+00:00",
-"sum": "Bei einem Cyberangriff auf die Gematik sind nach Angaben der Gesellschaft Kontaktdaten abgezogen worden. Die Telematikinfrastruktur ist nicht betroffen. ( Gematik , Gesundheitskarte )"
-},
-{
-"id": "93c28bfb70bc",
-"title": "(g+) Security: KI beschleunigt die Schwachstellensuche und setzt Admins unter Druck",
-"link": "https://www.golem.de/news/security-ki-beschleunigt-die-schwachstellensuche-und-setzt-admins-unter-druck-2612-216828.html",
-"text": "KI hat in einem Labor mit 40 virtuellen Routern bei der Fehlersuche geholfen. Admins können schon vor dem nächsten Patch handeln - wir erklären, wie. Ein Ratgebertext von Steffen Zahn ( Router-Lücke , PHP )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216828&page=1&ts=1798720202",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-31T12:30:02+00:00",
-"sum": "KI hat in einem Labor mit 40 virtuellen Routern bei der Fehlersuche geholfen. Admins können schon vor dem nächsten Patch handeln - wir erklären, wie. Ein Ratgebertext von Steffen Zahn ( Router-Lücke , PHP )"
-},
-{
-"id": "d8129f6c3ab7",
-"title": "USA: Trump setzt Importverbot für chinesische Autos in Kraft",
-"link": "https://www.golem.de/news/usa-trump-setzt-importverbot-fuer-chinesische-autos-in-kraft-2612-216858.html",
-"text": "Mindestens 15 Jahre darf China keine Autos in den USA verkaufen - mit Option auf endlose Verlängerung. ( Politik , Donald Trump )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216858&page=1&ts=1798720022",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-31T12:27:02+00:00",
-"sum": "Mindestens 15 Jahre darf China keine Autos in den USA verkaufen - mit Option auf endlose Verlängerung. ( Politik , Donald Trump )"
-},
-{
-"id": "e921f95fd785",
-"title": "Südkorea: Nordkorea soll Kryptowerte für sieben Milliarden US-Dollar erbeutet haben",
-"link": "https://www.golem.de/news/suedkorea-nordkorea-soll-kryptowerte-fuer-sieben-milliarden-us-dollar-erbeutet-haben-2612-216857.html",
-"text": "Der südkoreanische Geheimdienst schätzt Nordkoreas Kryptobeute 2026 auf umgerechnet 6,95 Milliarden US-Dollar, so viel wie nie zuvor. ( Nordkorea , Cyberwar )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216857&page=1&ts=1798719121",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-31T12:12:01+00:00",
-"sum": "Der südkoreanische Geheimdienst schätzt Nordkoreas Kryptobeute 2026 auf umgerechnet 6,95 Milliarden US-Dollar, so viel wie nie zuvor. ( Nordkorea , Cyberwar )"
-},
-{
 "id": "0937e782743e",
 "title": "Schwer statt spritzig: Wie der Klimawandel den Sekt gefährdet",
 "link": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html",
@@ -1159,50 +1289,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-31T11:55:13+00:00",
 "sum": "Heisse Sommer werden zum Problem für Sektproduzenten. Wollen sie weiterhin Sekt in der gewohnten Qualität herstellen, müssen sie sich anpassen - im Weinberg und im Keller. Von M. Holzreiter und D. Bartoschek."
-},
-{
-"id": "84c06f40232d",
-"title": "57 Sekunden: KI knackt 15 Jahre alten Weltrekord in Super Mario Bros.",
-"link": "https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html",
-"text": "Der TAS-Speedrun in Super Mario Bros. von 4:54:032 Minuten wurde nicht nur unterboten, sondern fiel auf 57 Sekunden. ( Claude , KI )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216856&page=1&ts=1798717622",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-31T11:47:02+00:00",
-"sum": "Der TAS-Speedrun in Super Mario Bros. von 4:54:032 Minuten wurde nicht nur unterboten, sondern fiel auf 57 Sekunden. ( Claude , KI )"
-},
-{
-"id": "a6a5a5198827",
-"title": "Künstliche Intelligenz: Für Metas KI-Chef sind Menschen \"behindert\" und \"dumm\"",
-"link": "https://www.golem.de/news/kuenstliche-intelligenz-fuer-metas-ki-chef-sind-menschen-behindert-und-dumm-2612-216854.html",
-"text": "Alexandr Wang erregte wegen düsterer Prognosen zu KI Aufmerksamkeit. Nun entschuldigt sich Metas KI-Chef ein bisschen. ( KI , Mark Zuckerberg )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216854&page=1&ts=1798715641",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-31T11:14:01+00:00",
-"sum": "Alexandr Wang erregte wegen düsterer Prognosen zu KI Aufmerksamkeit. Nun entschuldigt sich Metas KI-Chef ein bisschen. ( KI , Mark Zuckerberg )"
-},
-{
-"id": "6663de68b806",
-"title": "SpaceX: Hat das Starship den Heiligen Gral der Raumfahrt gefunden?",
-"link": "https://www.golem.de/news/spacex-hat-das-starship-den-heiligen-gral-der-raumfahrt-gefunden-2612-216840.html",
-"text": "SpaceX will mit nur einem Flug schnelle und vollständige Wiederverwendung gezeigt haben und schweigt über Probleme und Geschäftsmodelle. Eine Analyse von Frank Wunderlich-Pfeiffer ( Starship , Rechenzentrum )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216840&page=1&ts=1798714802",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-31T11:00:02+00:00",
-"sum": "SpaceX will mit nur einem Flug schnelle und vollständige Wiederverwendung gezeigt haben und schweigt über Probleme und Geschäftsmodelle. Eine Analyse von Frank Wunderlich-Pfeiffer ( Starship , Rechenzentrum )"
-},
-{
-"id": "b1142e82a791",
-"title": "Supernova-Überrest: Was ist los im Quallennebel?",
-"link": "https://www.spektrum.de/news/supernova-ueberrest-was-ist-los-im-quallennebel/2337418",
-"text": "Erst zum zweiten Mal gelang es, einen Schnellläuferstern mit einem Supernova-Überrest in Verbindung zu bringen. In IC 443 weisen zwei Objekte zum urspünglichen Explosionsort.",
-"img": "https://static.spektrum.de/fm/912/thumbnails/IC_443_2024_01_zuschnitt.jpg.8434091.jpg?f=1280x720",
-"source": "Spektrum",
-"topic": "Wissenschaft",
-"date": "2026-12-31T11:00:00+00:00",
-"sum": "Erst zum zweiten Mal gelang es, einen Schnellläuferstern mit einem Supernova-Überrest in Verbindung zu bringen. In IC 443 weisen zwei Objekte zum urspünglichen Explosionsort."
 },
 {
 "id": "f1b8947b133b",
@@ -1216,28 +1302,6 @@
 "sum": "Crans-Montana, Kerzers, Titlis, Hitzesommer oder Axenstrasse: Hier finden Sie, was 2026 in den Kantonen zu reden gab."
 },
 {
-"id": "e55ce0da99c6",
-"title": "Die Katastrophe am Tay",
-"link": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-die-katastrophe-am-tay/2360732",
-"text": "In dieser Folge des Podcasts »Geschichten aus der Geschichte« geht es um eine Geschichte über eine Eisenbahnbrücke, einen Sturm und drei Hexen. 🎙️",
-"img": "https://static.spektrum.de/fm/912/thumbnails/iStock-116066296_TT.jpg.3643959.jpg?f=1280x720",
-"source": "Spektrum",
-"topic": "Wissenschaft",
-"date": "2026-12-31T10:13:00+00:00",
-"sum": "In dieser Folge des Podcasts »Geschichten aus der Geschichte« geht es um eine Geschichte über eine Eisenbahnbrücke, einen Sturm und drei Hexen. 🎙️"
-},
-{
-"id": "7caaa4acf6a0",
-"title": "Jahresrückblick 2026",
-"link": "https://www.spektrum.de/podcast/wtf-talk-jahresrueckblick-2026/2360730",
-"text": "Die Hosts vom Podcast »WTF Talk« blicken auf das Jahr 2026 zurück. 🎙️",
-"img": "https://static.spektrum.de/fm/912/thumbnails/GettyImages-1350091028.jpeg.8322080.jpeg?f=1280x720",
-"source": "Spektrum",
-"topic": "Wissenschaft",
-"date": "2026-12-31T10:13:00+00:00",
-"sum": "Die Hosts vom Podcast »WTF Talk« blicken auf das Jahr 2026 zurück. 🎙️"
-},
-{
 "id": "fda9fdb57d68",
 "title": "Busunglück in der Türkei – Glatteis auf Strasse: Reisebus stürzt Abhang hinunter – 23 Tote",
 "link": "https://www.srf.ch/news/international/busunglueck-in-der-tuerkei-glatteis-auf-strasse-reisebus-stuerzt-abhang-hinunter-23-tote",
@@ -1249,17 +1313,6 @@
 "sum": "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen."
 },
 {
-"id": "62b4978a0bb9",
-"title": "SpaceX: Grok soll heimlich mit Claude trainiert worden sein",
-"link": "https://www.golem.de/news/spacex-grok-soll-heimlich-mit-claude-trainiert-worden-sein-2612-216849.html",
-"text": "SpaceX soll seinen Chatbot Grok unerlaubt mit KI-Modellen von Anthropic trainiert haben. Nach einer Beschwerde wurde der Zugang gesperrt. ( Anthropic , KI )",
-"img": "https://cpx.golem.de/cpx.php?class=17&aid=216849&page=1&ts=1798711741",
-"source": "Golem",
-"topic": "Tech",
-"date": "2026-12-31T10:09:01+00:00",
-"sum": "SpaceX soll seinen Chatbot Grok unerlaubt mit KI-Modellen von Anthropic trainiert haben. Nach einer Beschwerde wurde der Zugang gesperrt. ( Anthropic , KI )"
-},
-{
 "id": "6732f6af5ef5",
 "title": "Im Bassin von Arcachon – Gendarmerie muss Austernfarmen bei Bordeaux schützen",
 "link": "https://www.srf.ch/news/international/im-bassin-von-arcachon-gendarmerie-muss-austernfarmen-bei-bordeaux-schuetzen",
@@ -1269,17 +1322,6 @@
 "topic": "Welt",
 "date": "2026-12-31T09:29:26+00:00",
 "sum": "Die Gendarmerie verschärft die Kontrollen auf Austernfarmen. Immer wieder kommt es zu tonnenschweren Diebstählen."
-},
-{
-"id": "e3c5f9450535",
-"title": "Trauer in der Sportwelt – Im Jahr 2026 verstorbene Sport-Persönlichkeiten",
-"link": "https://www.srf.ch/sport/mehr-sport/allgemein/trauer-in-der-sportwelt-im-jahr-2026-verstorbene-sport-persoenlichkeiten",
-"text": "In diesem Jahr mussten wir uns unter anderem von Roland Collombin, Ueli Kestenholz und Kevin Keegan verabschieden.",
-"img": "https://www.srf.ch/static/cms/images//320ws/081e24.webp",
-"source": "SRF",
-"topic": "Sport",
-"date": "2026-12-31T09:22:52+00:00",
-"sum": "In diesem Jahr mussten wir uns unter anderem von Roland Collombin, Ueli Kestenholz und Kevin Keegan verabschieden."
 },
 {
 "id": "9bc3d269a9c3",
@@ -1381,17 +1423,6 @@
 "sum": "Die Vergiftung des Rio Mapocho sorgt für Proteste. Diese richten sich nicht nur gegen den Bergbaukonzern Anglo American."
 },
 {
-"id": "6f38cb48c2f5",
-"title": "Kommunistische Bruderstaaten – China-Expertin: «Man kann Kuba und Taiwan nicht gleichsetzen»",
-"link": "https://www.srf.ch/news/international/kommunistische-bruderstaaten-china-expertin-man-kann-kuba-und-taiwan-nicht-gleichsetzen",
-"text": "Simona Grano erläutert, warum China auf den US-Angriff auf Kuba nicht kommunistisch-solidarischer reagiert hat.",
-"img": "https://www.srf.ch/static/cms/images//320ws/715d8d4.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-30T20:26:56+00:00",
-"sum": "Simona Grano erläutert, warum China auf den US-Angriff auf Kuba nicht kommunistisch-solidarischer reagiert hat."
-},
-{
 "id": "9a6552ff51b0",
 "title": "Von Vermögen bis Lohn – In der Schweiz sprechen Familien kaum übers Geld",
 "link": "https://www.srf.ch/news/wirtschaft/von-vermoegen-bis-lohn-in-der-schweiz-sprechen-familien-kaum-uebers-geld",
@@ -1436,28 +1467,6 @@
 "sum": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen. Jetzt will der Betreiber Snap bis zu eine halbe Milliarde Dollar zahlen, um Klagen in den USA beizulegen. Zudem soll es neue Regeln für die Nutzung der App geben."
 },
 {
-"id": "8caa2175d845",
-"title": "Gucci-Chefs sprechen abfällig über Kundschaft",
-"link": "https://www.tagesschau.de/wirtschaft/unternehmen/gucci-lucademeo-100.html",
-"text": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her. Ein geleaktes Video kursiert im Internet, und auch die Börse reagiert.",
-"img": "https://images.tagesschau.de/image/965126d1-82a6-42ae-91bf-5fedcee70df6/AAABosf86kY/AAABnSSvrFg/16x9-big/gucci-122.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Wirtschaft",
-"date": "2026-12-30T18:21:58+00:00",
-"sum": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her. Ein geleaktes Video kursiert im Internet, und auch die Börse reagiert."
-},
-{
-"id": "8baeb1fc3226",
-"title": "Privatisierung durch US-Druck – Ausverkauf in Kuba",
-"link": "https://www.srf.ch/news/international/privatisierung-durch-us-druck-ausverkauf-in-kuba",
-"text": "Die Sanktionen der USA trocknen Kuba aus. Das treibt die Privatisierung auf der sozialistischen Insel voran.",
-"img": "https://www.srf.ch/static/cms/images//320ws/742c07.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-30T17:59:36+00:00",
-"sum": "Die Sanktionen der USA trocknen Kuba aus. Das treibt die Privatisierung auf der sozialistischen Insel voran."
-},
-{
 "id": "ad26b7d6314b",
 "title": "Finanzprobleme – Betreibungen in Millionenhöhe: Micasa rutscht tiefer in die Krise",
 "link": "https://www.srf.ch/news/wirtschaft/finanzprobleme-betreibungen-in-millionenhoehe-micasa-rutscht-tiefer-in-die-krise",
@@ -1489,83 +1498,6 @@
 "topic": "Wirtschaft",
 "date": "2026-12-30T15:44:15+00:00",
 "sum": "Die Zürcher Staatsanwälte müssen nicht in den Ausstand treten. Das Bundesgericht rügt sie aber wegen mangelnder Transparenz. Der Beizug von Andreas Donatsch als externen Rechtsexperten durch die Ankläger war rechtens."
-},
-{
-"id": "6ae8c21c7508",
-"title": "Schweizer Diplomatie – Nach US-Angriff auf Kuba: Die Schweiz wäre zur Vermittlung bereit",
-"link": "https://www.srf.ch/news/schweiz/schweizer-diplomatie-nach-us-angriff-auf-kuba-die-schweiz-waere-zur-vermittlung-bereit",
-"text": "Die Schweiz vermittelte jahrzehntelang zwischen den USA und Kuba. Könnte sie diese Rolle erneut übernehmen?",
-"img": "https://www.srf.ch/static/cms/images//320ws/52071b.webp",
-"source": "SRF",
-"topic": "Welt",
-"date": "2026-12-30T15:16:29+00:00",
-"sum": "Die Schweiz vermittelte jahrzehntelang zwischen den USA und Kuba. Könnte sie diese Rolle erneut übernehmen?"
-},
-{
-"id": "46270a4768c0",
-"title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
-"link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
-"text": "Ein Börsenjahr mit vielen Überraschungen geht zu Ende. Der DAX hat sich zum Schluss noch einmal kräftig nach oben gearbeitet. Für 2027 erwarten Experten weitere Kursgewinne, allerdings in moderatem Umfang.",
-"img": "https://images.tagesschau.de/image/1cd7783b-220b-4d14-9b74-536f856c926b/AAABnjsd-94/AAABnSSvrFg/16x9-big/dax-220.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Wirtschaft",
-"date": "2026-12-30T14:15:59+00:00",
-"sum": "Ein Börsenjahr mit vielen Überraschungen geht zu Ende. Der DAX hat sich zum Schluss noch einmal kräftig nach oben gearbeitet. Für 2027 erwarten Experten weitere Kursgewinne, allerdings in moderatem Umfang."
-},
-{
-"id": "b8e9816b00f1",
-"title": "Im Winter zieht es viele Touristen für eine Kreuzfahrt in die Karibik – doch wegen des Kuba-Konflikts droht die Nachfrage einzubrechen",
-"link": "https://www.nzz.ch/wirtschaft/kuba-konflikt-bei-karibik-kreuzfahrten-drohen-einnahmeverluste-ld.10104320",
-"text": "Bei Kreuzfahrten ziehen drei Riesen aus Miami weltweit die Fäden. Aber auch TUI aus Deutschland ist ein grosser Anbieter. Nun muss die gesamte Branche mit Einnahmeverlusten rechnen.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/30/9ea6f71d-3477-45b3-9a98-ff3f505df0a8.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3729,3729,x1109,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-30T13:27:23+00:00",
-"sum": "Bei Kreuzfahrten ziehen drei Riesen aus Miami weltweit die Fäden. Aber auch TUI aus Deutschland ist ein grosser Anbieter. Nun muss die gesamte Branche mit Einnahmeverlusten rechnen."
-},
-{
-"id": "9d463f76d8a9",
-"title": "Kommt jetzt der Preisschock an den deutschen Zapfsäulen? Verbände raten zum Tanken, bevor es zu spät sei",
-"link": "https://www.nzz.ch/wirtschaft/kommt-jetzt-der-preisschock-an-den-deutschen-zapfsaeulen-verbaende-raten-zum-tanken-bevor-es-zu-spaet-sei-ld.10104336",
-"text": "Trotz neuem Spritpreisdeckel könnten die Preise für Benzin und Diesel in Deutschland zum Jahreswechsel wieder kräftig steigen. Selbst die Wirtschaftsministerin dämpft die Erwartungen.",
-"img": "https://img-msp-prod.nzz.ch/2026/12/28/1a102e4e-b8fc-418e-aa6b-3dff532dccb0.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2835,2835,x1208,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-30T12:53:01+00:00",
-"sum": "Trotz neuem Spritpreisdeckel könnten die Preise für Benzin und Diesel in Deutschland zum Jahreswechsel wieder kräftig steigen. Selbst die Wirtschaftsministerin dämpft die Erwartungen."
-},
-{
-"id": "7b6ac7635bff",
-"title": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
-"link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
-"text": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub. Die Analyse ist aber umstritten. Als sicher gilt hingegen, dass die Preise in Deutschland erst mal steigen werden. Von Klaus-Rainer Jackisch.",
-"img": "https://images.tagesschau.de/image/c6dbcf99-9f97-462c-bd1c-648eefe18e0d/AAABosX0h9M/AAABnSSvrFg/16x9-big/obst-gemueseabteilung-100.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Wirtschaft",
-"date": "2026-12-30T12:14:26+00:00",
-"sum": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub. Die Analyse ist aber umstritten. Als sicher gilt hingegen, dass die Preise in Deutschland erst mal steigen werden. Von Klaus-Rainer Jackisch."
-},
-{
-"id": "a31da7f1550e",
-"title": "DAX 2026: Die grössten Gewinner und Verlierer des Jahres",
-"link": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
-"text": "Ein turbulentes Börsenjahr neigt sich dem Ende zu. Während der DAX zulegen konnte, fällt die Bilanz der einzelnen Unternehmen unterschiedlich aus. Wer überzeugte und wer enttäuschte im Jahr 2026? Von Michelle Goddemeier.",
-"img": "https://images.tagesschau.de/image/50074d5b-f085-4f1f-8bc1-e86b5fc68d5e/AAABlesRZC4/AAABnSSvrFg/16x9-big/boerse-398.jpg?width=1920",
-"source": "Tagesschau",
-"topic": "Wirtschaft",
-"date": "2026-12-30T11:18:37+00:00",
-"sum": "Ein turbulentes Börsenjahr neigt sich dem Ende zu. Während der DAX zulegen konnte, fällt die Bilanz der einzelnen Unternehmen unterschiedlich aus. Wer überzeugte und wer enttäuschte im Jahr 2026? Von Michelle Goddemeier."
-},
-{
-"id": "0d8e4fca93d7",
-"title": "MELDUNGEN WIRTSCHAFT - Julius Bär schliesst Vergleich mit Madoff-Geschädigten",
-"link": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
-"text": "Die neuesten Meldungen aus der Wirtschaft.",
-"img": "https://img-msp-prod.nzz.ch/2026/06/29/08f3fc24-e138-40c6-bde9-82bf7b8fe3fd.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
-"source": "NZZ",
-"topic": "Wirtschaft",
-"date": "2026-12-30T09:59:47+00:00",
-"sum": "Die neuesten Meldungen aus der Wirtschaft."
 }
 ]
 }
